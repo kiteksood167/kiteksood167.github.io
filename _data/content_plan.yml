@@ -9,14 +9,6 @@
 # - No Launches or news entries. At most 1 Global entry a week.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# Accessories had no post since Oct 29. Builds on /fast-charging-explained/ and /best-power-banks-india/. Check each charger's wattage, PD/PPS support and price on Amazon.in on the day. Owner questions: which charger he uses for phone and laptop, any cheap charger that failed him.
-- date: 2026-11-27
-  audience: India
-  category: Accessories
-  title: "Best 65W GaN Chargers in India (2026): One Charger for Phone and Laptop"
-  slug: best-65w-gan-chargers-india
-  image: best-65w-gan-chargers-india.jpg
-
 # Use official brand warranty-check pages (Apple, Samsung, Xiaomi, OnePlus, Realme, Vivo/iQOO, Motorola) as sources. Link /check-new-phone-genuine-before-accepting-delivery/ and /sell-old-phone-safely-india-steps/. Owner questions: has he ever claimed warranty, what happened, what he checks when buying.
 - date: 2026-11-30
   audience: India
