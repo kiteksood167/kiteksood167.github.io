@@ -98,7 +98,7 @@ If you need a laptop for coding, light video editing or several heavy apps at on
 - **Asus Vivobook Go 15 (2026)** with Ryzen 5 40, 16GB and 512GB: about **₹64,500**
 - **Lenovo IdeaPad Slim 3** with Ryzen 5 7520U, 16GB and 512GB: about **₹65,745**
 
-These were November 7 prices, so re-check them. If you want to play games too, see our [gaming laptops under ₹70,000](/best-gaming-laptops-under-70000/) list. If that's out of reach, the 16GB Acer Aspire 3 at the top of this list is the best compromise. Our [laptop buying guide for college students](/laptop-buying-guide-for-college-students/) explains what each spec means.
+These were November 7 prices, so re-check them. If you want to play games too, see our [gaming laptops under ₹70,000](/best-gaming-laptops-under-70000/) list. If that's out of reach, the 16GB Acer Aspire 3 at the top of this list is the best compromise. Our [laptop buying guide for college students](/laptop-buying-guide-for-college-students/) explains what each spec means. If your laptop charges over USB-C, one good charger can top up both it and your phone; our [65W GaN charger guide](/best-65w-gan-chargers-india/) explains which ones work.
 
 ## Our take
 

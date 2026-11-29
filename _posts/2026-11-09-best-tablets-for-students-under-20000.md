@@ -2,6 +2,8 @@
 title: "Best Tablets for Students in India Under ₹20,000"
 description: "The best student tablets under ₹20,000 in November 2026: Redmi Pad 2, Lenovo Idea Tab, OnePlus Pad Lite and OPPO Pad SE, with prices and who each suits."
 date: 2026-11-09 08:49:00 +0530
+last_modified_at: 2026-11-29 09:57:00 +0530
+update_note: "Redmi Pad 2 now costs around ₹21,000 after Xiaomi's November 19 price hike; OnePlus Pad Lite price updated."
 category: Tablets
 also_in: [Guides]
 affiliate: true
@@ -20,6 +22,10 @@ sources:
     url: "https://m.gsmarena.com/oneplus_pad_lite_launched_in_india-amp-68739.php"
   - name: "Fonearena: OPPO Pad SE launched in India, price and specifications"
     url: "https://www.fonearena.com/blog/457840/oppo-pad-se-price-india-specifications.html"
+  - name: "PaidFreeDroid: Xiaomi tablet price hike in India, November 2026"
+    url: "https://paidfreedroid.com/2026/11/xiaomi-tablet-price-hike-india-november-2026-pad-8-redmi-pad-2-pro-revised-rates.html"
+  - name: "91mobiles: Xiaomi Pad 8, Redmi Pad 2 Pro and Redmi Pad 2 prices hiked in India"
+    url: "https://www.91mobiles.com/hub/xiaomi-pad-8-redmi-pad-2-pro-india-prices-hiked/"
   - name: "Prices: Amazon.in, Flipkart and brand store listings, November 2026"
 ---
 
@@ -33,24 +39,24 @@ We haven't tested these tablets ourselves. The picks are based on official specs
 
 | Tablet | Price (Nov 2026) | Screen | Chip | RAM / storage | Battery | Pen |
 |---|---|---|---|---|---|---|
-| **Redmi Pad 2** (Wi-Fi) | around ₹17,500 | 11" 2.5K, 90Hz | Helio G100 Ultra | 4GB / 128GB | 9,000mAh, 18W | Optional (₹3,999) |
+| **Redmi Pad 2** (Wi-Fi) | around ₹21,000 | 11" 2.5K, 90Hz | Helio G100 Ultra | 4GB / 128GB | 9,000mAh, 18W | Optional (₹3,999) |
 | **Lenovo Idea Tab** (Wi-Fi) | around ₹18,000 to ₹21,000 | 11" 2.5K, 90Hz | Dimensity 6300 | 6GB / 128GB | 7,040mAh, 20W | Bundled on some listings |
-| **OnePlus Pad Lite** (Wi-Fi) | around ₹19,000 | 11" Full HD, 90Hz | Helio G100 | 6GB / 128GB | 9,340mAh, 33W | Not a focus |
+| **OnePlus Pad Lite** (Wi-Fi) | around ₹20,000 | 11" Full HD, 90Hz | Helio G100 | 6GB / 128GB | 9,340mAh, 33W | Not a focus |
 | **OPPO Pad SE** (LTE) | around ₹17,000 | 11" Full HD, 90Hz | Helio G100 | 8GB / 128GB | 9,340mAh, 33W | Not a focus |
 
 Prices move every week, and the same tablet is often sold in four or five versions. Always check the exact RAM, storage and Wi-Fi or LTE version before you pay. If you're not sure which specs matter for study, our [tablet buying guide](/tablet-buying-guide-india/) explains the eight that do.
 
 ## Why prices are higher in 2026
 
-Memory chips have become much more expensive this year, and tablets haven't escaped. In July 2026, Xiaomi raised the price of every Redmi Pad 2 version by ₹1,000, according to Beebom, so the base Wi-Fi model went from ₹16,999 to ₹17,999. The Redmi Pad 2 launched at ₹13,999 in June 2025. The OnePlus Pad Lite has also climbed from its launch price, and some good tablets from last year, such as the Moto Pad 60 Neo, are now listed above this budget outside of sales.
+Memory chips have become much more expensive this year, and tablets haven't escaped. In July 2026, Xiaomi raised the price of every Redmi Pad 2 version by ₹1,000, according to Beebom, so the base Wi-Fi model went from ₹16,999 to ₹17,999. The Redmi Pad 2 launched at ₹13,999 in June 2025. The OnePlus Pad Lite has also climbed from its launch price, and some good tablets from last year, such as the Moto Pad 60 Neo, are now listed above this budget outside of sales. Xiaomi raised Redmi Pad 2 prices again from November 19, 2026, by ₹1,000 to ₹2,000 depending on the version, according to PaidFreeDroid and 91mobiles, so the base Wi-Fi model now lists at ₹20,999.
 
 ## 1. Redmi Pad 2: best all-rounder for most students
 
 The **Redmi Pad 2** is the easiest recommendation. Its 11-inch **2.5K (2560 x 1600)** screen is sharper than the Full HD panels on the OnePlus and OPPO, which helps when you're reading small text in PDFs and textbooks. It runs on the **MediaTek Helio G100 Ultra**, has a big **9,000mAh battery**, four speakers with Dolby Atmos, and a **3.5mm headphone jack**, which is handy for wired earphones during classes.
 
-It also supports the **Redmi Smart Pen** with 4,096 pressure levels, so you can write notes and annotate PDFs. The pen is sold separately for about ₹3,999, so budget for it if you want handwriting. Two small catches: charging tops out at 18W, and the charger in the box is only 15W, so a full charge takes a while. The base model also has just 4GB of RAM; if you can stretch to the 8GB Wi-Fi version (listed at ₹19,999), it will handle more apps at once.
+It also supports the **Redmi Smart Pen** with 4,096 pressure levels, so you can write notes and annotate PDFs. The pen is sold separately for about ₹3,999, so budget for it if you want handwriting. Two small catches: charging tops out at 18W, and the charger in the box is only 15W, so a full charge takes a while. The base model also has just 4GB of RAM; if you can stretch to the 8GB Wi-Fi version (now listed at ₹23,999), it will handle more apps at once. After the November hike, even the base model is about ₹1,000 over this budget, so wait for a bank offer or sale price if ₹20,000 is a hard limit.
 
-{% include buy.html name="Redmi Pad 2 (Wi-Fi)" query="Redmi Pad 2 Wi-Fi 128GB tablet" note="Around ₹17,500; the 8GB version is around ₹20,000" %}
+{% include buy.html name="Redmi Pad 2 (Wi-Fi)" query="Redmi Pad 2 Wi-Fi 128GB tablet" note="Around ₹21,000 (November 2026); the 8GB version is around ₹24,000" %}
 
 ## 2. Lenovo Idea Tab: best for handwritten notes and long support
 
@@ -69,7 +75,7 @@ Its biggest advantage is software support. Lenovo promised two Android upgrades 
 
 The **OnePlus Pad Lite** is built for watching. It has the biggest battery here at **9,340mAh** with faster **33W** charging, four speakers, and OnePlus's clean OxygenOS software. That makes it a strong choice for recorded lectures, YouTube classes and streaming after study hours.
 
-The trade-off is the screen: it's an 11-inch **Full HD (1920 x 1200)** panel, which is fine for video but not as crisp as the 2.5K screens above for reading. The **Helio G100** chip is in the same class as the Redmi's. OnePlus launched it in July 2025 at ₹15,999 for the 6GB/128GB Wi-Fi model; it now sells for around ₹19,000. Pen support is not what this tablet is about, so if handwriting matters most, choose the Redmi or Lenovo.
+The trade-off is the screen: it's an 11-inch **Full HD (1920 x 1200)** panel, which is fine for video but not as crisp as the 2.5K screens above for reading. The **Helio G100** chip is in the same class as the Redmi's. OnePlus launched it in July 2025 at ₹15,999 for the 6GB/128GB Wi-Fi model; it now sells for around ₹20,000 (November 2026). Pen support is not what this tablet is about, so if handwriting matters most, choose the Redmi or Lenovo.
 
 ## 4. OPPO Pad SE: best value with mobile data
 
@@ -127,4 +133,4 @@ Yes. It's very convenient for students to study and do daily work on a tablet. M
 
 ## The bottom line
 
-Under ₹20,000, the **Redmi Pad 2** (around ₹17,500) is the best tablet for most students thanks to its 2.5K screen and 9,000mAh battery. Choose the **Lenovo Idea Tab** if you want a pen for notes and longer software support, the **OnePlus Pad Lite** (around ₹19,000) for the best battery for video classes, or the **OPPO Pad SE** (around ₹17,000) if you need 8GB of RAM and mobile data on a tight budget. Prices have risen in 2026, so watch for bank offers during sales, but don't settle for a 64GB or 4-year-old tablet just because it's cheaper.
+Under ₹20,000, the **Redmi Pad 2** (around ₹21,000 after the November price hike, so look for a bank offer) is the best tablet for most students thanks to its 2.5K screen and 9,000mAh battery. Choose the **Lenovo Idea Tab** if you want a pen for notes and longer software support, the **OnePlus Pad Lite** (around ₹20,000) for the best battery for video classes, or the **OPPO Pad SE** (around ₹17,000) if you need 8GB of RAM and mobile data on a tight budget. Prices have risen in 2026, so watch for bank offers during sales, but don't settle for a 64GB or 4-year-old tablet just because it's cheaper.

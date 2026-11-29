@@ -2,6 +2,7 @@
 title: "Tablet Buying Guide: 8 Specs That Actually Matter"
 description: "Buying a tablet in India? The 8 specs that matter, from display and RAM to battery, updates and Wi-Fi vs SIM, plus good 8GB/128GB tablets to consider."
 date: 2026-11-20 08:55:00 +0530
+last_modified_at: 2026-11-29 10:00:00 +0530
 category: Tablets
 also_in: [Guides]
 tags: [tablets, tablet buying guide, android tablets, redmi pad 2, redmi pad 2 pro, oneplus pad go 2, xiaomi pad 8, india]
@@ -22,6 +23,8 @@ sources:
     url: "https://www.fonearena.com/blog/472507/redmi-pad-2-pro-price-india-specifications-redmi-pad-2-pro-5g.html"
   - name: "Android Authority: Widevine DRM explained"
     url: "https://www.androidauthority.com/widevine-explained-821935/"
+  - name: "PaidFreeDroid: Xiaomi tablet price hike in India, November 2026"
+    url: "https://paidfreedroid.com/2026/11/xiaomi-tablet-price-hike-india-november-2026-pad-8-redmi-pad-2-pro-revised-rates.html"
   - name: "Prices: Amazon.in, Flipkart and brand store listings, November 2026"
 ---
 
@@ -91,15 +94,15 @@ Tablet prices in India have gone up several times in 2026 because memory chips c
 
 ### Redmi Pad 2 (8GB/128GB, Wi-Fi): best on a budget
 
-An 11-inch 2.5K screen, a 9,000mAh battery, four speakers and pen support for around ₹20,000. It uses the entry-level Helio G100 Ultra and charges at only 18W, so it suits reading, video and classes more than gaming.
+An 11-inch 2.5K screen, a 9,000mAh battery, four speakers and pen support for around ₹24,000 (November 2026, after Xiaomi's November 19 price hike; the 4GB version is around ₹21,000). It uses the entry-level Helio G100 Ultra and charges at only 18W, so it suits reading, video and classes more than gaming.
 
-{% include buy.html name="Redmi Pad 2 (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 8GB 128GB Wi-Fi" note="Around ₹20,000; 2.5K screen and 9,000mAh battery" %}
+{% include buy.html name="Redmi Pad 2 (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 8GB 128GB Wi-Fi" note="Around ₹24,000 (Nov 2026); 2.5K screen and 9,000mAh battery" %}
 
 ### Redmi Pad 2 Pro (8GB/128GB, Wi-Fi): best all-rounder
 
-A 12.1-inch 2.5K 120Hz screen, the Snapdragon 7s Gen 4, a huge 12,000mAh battery with 33W charging, and five years of OS updates. It sells for around ₹27,000 to ₹28,000. The pen is sold separately.
+A 12.1-inch 2.5K 120Hz screen, the Snapdragon 7s Gen 4, a huge 12,000mAh battery with 33W charging, and five years of OS updates. After the November 19 hike, the 8GB/128GB Wi-Fi model lists at ₹29,999. The pen is sold separately.
 
-{% include buy.html name="Redmi Pad 2 Pro (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 Pro 8GB 128GB Wi-Fi" note="Around ₹27,000 to ₹28,000; big battery, long updates" %}
+{% include buy.html name="Redmi Pad 2 Pro (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 Pro 8GB 128GB Wi-Fi" note="Around ₹30,000 (Nov 2026); big battery, long updates" %}
 
 ### OnePlus Pad Go 2 (8GB/128GB, Wi-Fi): best for a big, sharp screen
 
@@ -109,9 +112,9 @@ A 12.1-inch 2800 x 1980 screen, the Dimensity 7300 Ultra, a 10,050mAh battery wi
 
 ### Xiaomi Pad 8 (8GB/128GB): best for performance
 
-If you game or edit, the Snapdragon 8s Gen 4 is the fastest chip here, with an 11.2-inch 144Hz screen, a 9,200mAh battery and 45W charging. It has had three price hikes and now sells for around ₹39,000, so only pick it if you'll use the extra power.
+If you game or edit, the Snapdragon 8s Gen 4 is the fastest chip here, with an 11.2-inch 144Hz screen, a 9,200mAh battery and 45W charging. It has had several price hikes in 2026, the latest on November 19, and now lists at ₹39,999 for 8GB/128GB, so only pick it if you'll use the extra power.
 
-{% include buy.html name="Xiaomi Pad 8 (8GB/128GB)" query="Xiaomi Pad 8 8GB 128GB" note="Around ₹39,000; flagship-class chip for gaming" %}
+{% include buy.html name="Xiaomi Pad 8 (8GB/128GB)" query="Xiaomi Pad 8 8GB 128GB" note="Around ₹40,000 (Nov 2026); flagship-class chip for gaming" %}
 
 ## Our take
 

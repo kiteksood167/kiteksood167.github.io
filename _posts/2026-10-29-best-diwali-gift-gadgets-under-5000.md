@@ -1,7 +1,7 @@
 ---
 title: "Best Gift Gadgets Under ₹5,000 in India (2026): For Parents, Friends and Family"
 seo_title: "Best Gift Gadgets Under ₹5,000 in India"
-description: "Six gift gadgets under ₹5,000 for birthdays, festivals or parents: ANC earbuds, a GPS smartwatch, a fast power bank, a JBL speaker, an Echo Dot and a Fire TV Stick."
+description: "Six gift gadgets under ₹5,000 for parents and friends: ANC earbuds, a GPS smartwatch, a power bank, a JBL speaker, an Echo Dot and a Fire TV Stick."
 date: 2026-10-29 15:30:00 +0530
 last_modified_at: 2026-11-25 19:32:00 +0530
 category: Accessories

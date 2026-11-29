@@ -102,7 +102,7 @@ Cheaper ANC headphones have come a long way, but there are still gaps compared w
 - **Hate charging?** The CMF Headphone Pro lasts the longest between charges.
 - **Spending as little as possible?** Wait for a JLab JBuds Lux ANC deal near $50.
 
-Black Friday is less than two weeks away, and headphones are among the most heavily discounted products each year. If none of these is at the price listed above, waiting for the sales may save you more. Our guide to [spotting a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) shows how to check a deal's price history.
+Black Friday is less than two weeks away, and headphones are among the most heavily discounted products each year. If none of these is at the price listed above, waiting for the sales may save you more. Our guide to [spotting a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) shows how to check a deal's price history, and our list of [Black Friday and Cyber Monday 2026 tech deals worth buying](/black-friday-cyber-monday-2026-tech-deals-worth-buying/) picks out the discounts that are real.
 
 ## Our take
 

@@ -1,7 +1,7 @@
 ---
 title: "Gadget Buying Tips for Online Sales in India: How to Get the Real Best Deal"
 seo_title: "Gadget Buying Tips for Online Sales in India"
-description: "Buying a phone, laptop or earbuds in a Diwali, Big Billion Days or Republic Day sale? Check real price history, bank offers, no-cost EMI costs, exchange value and the seller before you pay."
+description: "Buying a phone, laptop or earbuds in an online sale in India? Check price history, bank offers, no-cost EMI, exchange value and the seller first."
 date: 2026-10-28 14:05:00 +0530
 last_modified_at: 2026-11-25 19:24:00 +0530
 image: /assets/images/diwali-gadget-buying-tips.jpg

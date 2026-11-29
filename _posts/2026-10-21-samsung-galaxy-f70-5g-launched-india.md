@@ -76,6 +76,8 @@ Two close alternatives to compare:
 - **Samsung Galaxy A17 5G:** almost the same phone. Its 6GB + 128GB model was listed at around ₹22,590 on Amazon in October 2026, very close to the F70's ₹22,999. Buy whichever is cheaper on the day, after bank offers.
 - **Samsung Galaxy F70e 5G:** priced from around ₹18,499, with a bigger 6,000mAh battery and a MediaTek Dimensity 6300 chip. Pick it if battery life matters more than the OIS camera.
 
+For more phones at this price, from Samsung and other brands, see our list of the [best phones under ₹20,000](/best-phones-under-20000-india/).
+
 > **Tip:** Flipkart's festive sales often cut budget Samsung phones by another ₹1,000–2,000. If you don't need a phone right away, keep an eye on the price for a week or two, and compare the effective price after bank offers, not just the sticker price.
 
 {% include buy.html name="Samsung Galaxy F70 5G" query="Samsung Galaxy F70 5G" note="From ₹19,999; on sale since October 20" %}
