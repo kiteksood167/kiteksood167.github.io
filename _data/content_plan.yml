@@ -32,3 +32,27 @@
   title: "Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me"
   slug: oneplus-9rt-long-term-2026
   image: oneplus-9rt-long-term-2026.jpg
+
+# Chosen with Kitek on 29 Nov. His 2019 32" Mi Smart TV sometimes hangs and Netflix/Prime don't run on it. Explain why older smart TVs lose app support, simple fixes (clear cache, update, reset), and when a streaming stick (Fire TV Stick, Chromecast-type devices sold in India) is enough instead of a new TV; check current Amazon.in prices on the day. Link /smart-tv-buying-guide/ and /best-43-inch-smart-tv-india/. Owner questions: how often it hangs, what he tried, would he buy a stick or a new TV.
+- date: 2026-12-07
+  audience: India
+  category: "Smart Home"
+  title: "Old Smart TV Not Running Netflix or Prime? Fixes, and When a Streaming Stick Is Enough"
+  slug: old-smart-tv-netflix-prime-not-working-fix
+  image: old-smart-tv-netflix-prime-not-working-fix.jpg
+
+# Global entry of the week; set also_in: [Laptops]. Kitek uses an M1 MacBook Pro for web development (bought in a Flipkart sale about 2 years ago), switched from a slow Dell. Check whether and where M1 Macs are still officially sold or refurbished in the US (Apple Certified Refurbished, Walmart, Amazon.com) and current prices; compare with current M-series Macs. Owner questions: what still feels fast, battery, what he would buy today, who should skip it.
+- date: 2026-12-09
+  audience: Global
+  category: Global
+  title: "Is the M1 MacBook Still Worth Buying in 2026? A Web Developer's View"
+  slug: m1-macbook-worth-it-2026
+  image: m1-macbook-worth-it-2026.jpg
+
+# Kitek uses a boAt Wave Fury (bought on Amazon, 9-10 days of battery, steps and heart rate feel right to him). Compare budget (₹1,500-₹3,000) vs mid-range (₹5,000-₹15,000) smartwatches sold in India: what extra money actually buys (GPS, accuracy, app, build, updates). Link /best-smartwatches-under-5000/ and /smartwatch-vs-fitness-band/. Owner questions: what he would pay more for, any feature he never uses.
+- date: 2026-12-11
+  audience: India
+  category: Wearables
+  title: "Cheap vs Expensive Smartwatch in India: What Actually Matters"
+  slug: cheap-vs-expensive-smartwatch-india
+  image: cheap-vs-expensive-smartwatch-india.jpg
