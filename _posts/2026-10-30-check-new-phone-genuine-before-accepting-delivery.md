@@ -120,7 +120,7 @@ For me taking phone online seems more easy. Price we can compare and many times 
 
 My advice is that when the phone is delivered, don't open the box in hurry and don't accept without checking. Check the phone, box, charger and IMEI number. If in the phone there is any problem or something seems wrong, then immediately at the time of delivery only make its photo or video.
 
-**Related reading:** [How to Sell Your Old Phone Safely in India](/sell-old-phone-safely-india-steps/) · [Gadget Buying Tips for Online Sales in India](/diwali-gadget-buying-tips/) · [How to Choose a Smartphone Under ₹20,000: 7 Specs That Actually Matter](/how-to-choose-a-smartphone-under-20000/)
+**Related reading:** [How to Sell Your Old Phone Safely in India](/sell-old-phone-safely-india-steps/) · [Gadget Buying Tips for Online Sales in India](/diwali-gadget-buying-tips/) · [How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More](/check-phone-warranty-status-india/)
 
 ## The bottom line
 

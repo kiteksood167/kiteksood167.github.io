@@ -2,6 +2,7 @@
 title: "How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More"
 seo_title: "Check Phone Warranty Status in India (All Brands)"
 description: "Check your phone's warranty in a minute with the brand's own page or app. Steps for Apple, Samsung, Xiaomi, OnePlus, Realme, Vivo, iQOO and Motorola."
+date: 2026-11-30 09:33:00 +0530
 category: Guides
 also_in: [Phones]
 image: /assets/images/check-phone-warranty-status-india.jpg
@@ -19,17 +20,6 @@ sources:
   - name: "Beebom: How to check warranty on Android phones"
     url: "https://gadgets.beebom.com/guides/how-to-check-warranty-on-android-phones"
 ---
-<!-- OWNER QUESTIONS:
-1. Have you ever claimed warranty on any phone (Redmi Note 4, POCO, OnePlus 6T, OnePlus 9RT) or other gadget? What was the problem?
-2. What happened at the service centre: how many days did it take, did they ask for the bill, did they repair or replace?
-3. Have you ever checked a phone's warranty online with the IMEI? Did the date match your bill?
-4. Do you keep the bill and box after buying? Where (paper, email, photo in phone)?
-5. Have you ever been refused warranty, or told "this is physical damage" or "software issue, not covered"? What did you do?
-6. Have you ever bought extended warranty or a damage protection plan? Was it worth it?
-7. When you buy a phone, do you think about how good the brand's service centre is in Mohali? Which brand's service do you trust most and why?
-8. What would you tell a friend to do on the first day with a new phone, so warranty is not a problem later?
--->
-
 Most phones sold in India come with a one-year warranty, but the date the brand has on record is not always the date on your bill. Some brands count from activation, some from purchase, and a phone that was switched on in a shop or warehouse can show a shorter warranty than you expect.
 
 Checking takes about a minute. You need the IMEI (or serial number for an iPhone) and the brand's own page or app, not a random "IMEI checker" site.
@@ -108,7 +98,15 @@ Selling the phone later? A phone still under warranty sells for more, so keep th
 
 ## Our take
 
-<!-- Owner's answers go here after he approves them. -->
+Yes, I had claimed the warranty of my OnePlus 6T. While using the phone, the sound button sometimes on its own used to make the volume less or more. First I felt maybe there is some problem of software, but later by claiming the warranty I had to get the phone repaired.
+
+Yes, while taking phone I keep the bill and box safely. Bill is necessary, specially when warranty has to be claimed.
+
+No, I had not checked the warranty status online.
+
+Yes, for my OnePlus 9RT I had taken one year extended warranty. I felt that the phone has to be used for some time, so taking extra warranty will be right.
+
+My advice is that while taking phone, check the warranty for sure and keep the bill safely. If in the phone any problem comes, then within warranty show it at the service centre. In my OnePlus 6T also there was problem of button and I had to get it repaired in warranty, that's why having warranty can come in use.
 
 **Related reading:** [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [How to Sell Your Old Phone Safely in India](/sell-old-phone-safely-india-steps/) · [Gadget Buying Tips for Online Sales in India](/diwali-gadget-buying-tips/)
 
