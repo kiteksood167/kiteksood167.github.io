@@ -3,7 +3,7 @@ title: "12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Wor
 seo_title: "12 Ways to Make Your Phone Battery Last Longer"
 description: "Skip the myths. These settings and habits make a real difference to daily battery life and to how healthy your battery stays over the years."
 date: 2026-10-17 10:00:00 +0530
-last_modified_at: 2026-11-22 12:25:00 +0530
+last_modified_at: 2026-12-01 11:10:00 +0530
 image: /assets/images/phone-battery-replacement-repair.jpg
 image_alt: "An opened smartphone showing its battery during a repair"
 category: Guides
@@ -17,6 +17,10 @@ sources:
     url: "https://support.google.com/android/answer/7664692?hl=en"
   - name: "Battery University: How to prolong lithium-based batteries"
     url: "https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries"
+  - name: "European Commission: New EU rules for durable, repairable smartphones and tablets (20 June 2025)"
+    url: "https://single-market-economy.ec.europa.eu/news/new-eu-rules-durable-energy-efficient-and-repairable-smartphones-and-tablets-start-applying-2025-06-20_en"
+  - name: "Apple Support: About the battery and performance of iPhone 11 and later"
+    url: "https://support.apple.com/en-sa/106348"
 ---
 
 If your phone struggles to last the day, you don't always need a new one. A few settings changes can add hours to battery life, and a few habits can keep your battery healthy for years. Here are the tips that actually work, and a few myths to stop believing.
@@ -72,6 +76,22 @@ Use the original charger or a certified one from a trusted brand. Cheap unbrande
 
 ### 12. Keep your phone updated
 Software updates often include battery optimisations and bug fixes for drain problems. Install them, ideally after reading a few early reviews to make sure there are no new bugs.
+
+## Battery health and charge cycles: what the numbers mean
+
+Many phone spec sheets now mention **charge cycles**, like "800 cycles" or "1,000 cycles". Here is what that means in simple words.
+
+- **One cycle = 100% of battery used in total.** It does not have to be in one go. Using 60% today and 40% tomorrow adds up to one cycle.
+- **The cycle rating is about wear, not death.** A battery rated for 800 cycles should still hold about 80% of its original capacity after 800 full cycles. The phone keeps working after that; it just needs charging earlier in the day.
+- **In daily life:** if you use about one full charge a day, 800 cycles is a little over two years.
+- **Where the 800 number comes from:** since 20 June 2025, new phones sold in the EU must have batteries that keep at least 80% capacity after 800 cycles. Apple says iPhone 15 and later models are designed to keep 80% after 1,000 cycles (500 cycles for iPhone 14 and older), under ideal conditions. Indian phone brands often quote their own cycle numbers on the spec page, so check what the brand says for your model.
+
+**How to check your own battery health:**
+
+- **iPhone:** Settings > Battery > Battery Health. iPhone 15 and newer also show the cycle count here.
+- **OnePlus, Oppo, Realme and many other Android phones:** Settings > Battery > Battery health (the exact name can change a little with the software version). Some older phones do not show it at all.
+
+If the number is below about 80% and the phone no longer lasts the day, a battery replacement is usually the cheapest fix (more on that just below the myths).
 
 ## Myths to stop believing
 
