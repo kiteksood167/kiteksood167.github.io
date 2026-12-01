@@ -9,14 +9,6 @@
 # - No Launches or news entries. At most 1 Global entry a week.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# Use official brand warranty-check pages (Apple, Samsung, Xiaomi, OnePlus, Realme, Vivo/iQOO, Motorola) as sources. Link /check-new-phone-genuine-before-accepting-delivery/ and /sell-old-phone-safely-india-steps/. Owner questions: has he ever claimed warranty, what happened, what he checks when buying.
-- date: 2026-11-30
-  audience: India
-  category: Guides
-  title: "How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More"
-  slug: check-phone-warranty-status-india
-  image: check-phone-warranty-status-india.jpg
-
 # Laptops last got a post on Nov 18. Step below /best-laptops-under-50000-india/; check current Amazon.in/Flipkart prices on the day. Link /laptop-buying-guide-for-college-students/. Owner questions: what he needs in a laptop for coding, what matters most (RAM, SSD, screen, keyboard), mistakes he made.
 - date: 2026-12-02
   audience: India
