@@ -3,7 +3,7 @@ title: "12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Wor
 seo_title: "12 Ways to Make Your Phone Battery Last Longer"
 description: "Skip the myths. These settings and habits make a real difference to daily battery life and to how healthy your battery stays over the years."
 date: 2026-10-17 10:00:00 +0530
-last_modified_at: 2026-12-01 11:10:00 +0530
+last_modified_at: 2026-12-01 11:56:00 +0530
 image: /assets/images/phone-battery-replacement-repair.jpg
 image_alt: "An opened smartphone showing its battery during a repair"
 category: Guides
@@ -122,6 +122,22 @@ I put the phone on charging when I need to. Mostly I take it out when it reaches
 **What would you tell a friend whose battery drains fast?**
 
 I will tell my friend to keep the brightness low, close the extra apps, and turn on battery saver when he is not using the phone.
+
+**What is the battery health of your OnePlus 9RT?**
+
+Right now I have not checked the battery health. In Settings I did not find this option.
+
+**How has the battery changed on your 9RT?**
+
+I use apps quite a lot in the phone, that's why sometimes the battery finishes in one day. But the phone gets fully charged in about 30 minutes, so I don't have much problem with the battery running less.
+
+**Do you use optimised charging?**
+
+Yes, I use Optimised Charging. From this, help can be got in maintaining the battery for long term. One more good thing is that when the battery becomes low, I use Power Saving Mode or Super Power Saving Mode, from which the phone runs for even more time.
+
+**Have you ever got a phone battery replaced?**
+
+No, till now there has not been a need to get the battery of any phone replaced. Regarding battery, no such issue came that I would have to get it replaced.
 
 **Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/)
 
