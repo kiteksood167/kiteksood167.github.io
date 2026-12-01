@@ -14,15 +14,15 @@
 #  post  = optional link to one of our own articles about the phone.
 # ------------------------------------------------------------
 
-updated: "November 2026"
-last_updated: 2026-11-28
+updated: "December 2026"
+last_updated: 2026-12-01
 
 phones:
   # ---------- Under ₹15,000 ----------
   - name: Samsung Galaxy A07
     brand: Samsung
     os: android
-    price: 12595
+    price: 12548
     chip: MediaTek Helio G99
     screen: 6.74" LCD, 90Hz
     size: 6.74
@@ -38,7 +38,7 @@ phones:
   - name: Moto G06 Power
     brand: Motorola
     os: android
-    price: 12240
+    price: 11999
     chip: MediaTek Helio G81 Extreme
     screen: 6.88" LCD, 120Hz
     size: 6.88
@@ -104,7 +104,7 @@ phones:
   - name: Lava Virat V1 5G
     brand: Lava
     os: android
-    price: 12799
+    price: 12999
     chip: Unisoc T8200
     screen: 6.75" LCD, 120Hz
     size: 6.75
@@ -222,7 +222,7 @@ phones:
   - name: Samsung Galaxy F70 5G
     brand: Samsung
     os: android
-    price: 19999
+    price: 22499
     chip: Samsung Exynos 1330
     screen: 6.7" Super AMOLED, 90Hz
     size: 6.7
@@ -271,7 +271,7 @@ phones:
   - name: Vivo T5 Lite 5G
     brand: Vivo
     os: android
-    price: 17649
+    price: 17999
     chip: MediaTek Dimensity 6300
     screen: 6.74" LCD, 120Hz
     size: 6.74
@@ -303,7 +303,7 @@ phones:
   - name: Realme Narzo 100x 5G
     brand: Realme
     os: android
-    price: 24499
+    price: 20999
     chip: MediaTek Dimensity 6300
     screen: 6.8" LCD, 144Hz
     size: 6.8
@@ -318,41 +318,6 @@ phones:
     query: Realme Narzo 100x 5G
 
   # ---------- ₹20,000 – ₹30,000 ----------
-  - name: iQOO Neo 10R
-    brand: iQOO
-    os: android
-    price: 24300
-    chip: Snapdragon 8s Gen 3
-    screen: 6.78" 1.5K AMOLED, 144Hz
-    size: 6.78
-    mah: 6400
-    charge: 80W
-    cam: 50MP main with OIS
-    gaming: 5
-    camera: 3
-    display: 4
-    updates: 2
-    fiveg: true
-    query: iQOO Neo 10R 5G
-    post: /best-gaming-phones-under-30000/
-  - name: Infinix GT 30 Pro
-    brand: Infinix
-    os: android
-    price: 31999
-    chip: MediaTek Dimensity 8350 Ultimate
-    screen: 6.78" AMOLED, 144Hz
-    size: 6.78
-    mah: 5500
-    charge: 45W
-    cam: 108MP main
-    gaming: 4
-    camera: 2
-    display: 4
-    updates: 2
-    fiveg: true
-    note: Has real shoulder trigger buttons for games
-    query: Infinix GT 30 Pro
-    post: /best-gaming-phones-under-30000/
   - name: Poco X8
     brand: Poco
     os: android
@@ -372,7 +337,7 @@ phones:
   - name: Samsung Galaxy M47
     brand: Samsung
     os: android
-    price: 30692
+    price: 24999
     chip: Snapdragon 6 Gen 3
     screen: 6.65" FHD+ AMOLED, 120Hz
     size: 6.65
@@ -385,24 +350,6 @@ phones:
     updates: 5
     fiveg: true
     query: Samsung Galaxy M47
-  - name: Motorola Edge 60 Pro
-    brand: Motorola
-    os: android
-    price: 30190
-    chip: MediaTek Dimensity 8350 Extreme
-    screen: 6.7" 1.5K pOLED, 120Hz
-    size: 6.7
-    mah: 6000
-    charge: 90W
-    cam: 50MP main with OIS
-    gaming: 4
-    camera: 3
-    display: 4
-    updates: 3
-    fiveg: true
-    note: Clean, near-stock Android
-    query: Motorola Edge 60 Pro
-    post: /best-gaming-phones-under-30000/
   - name: Realme Narzo Power 5G
     brand: Realme
     os: android
@@ -424,7 +371,7 @@ phones:
   - name: Nothing Phone (4b)
     brand: Nothing
     os: android
-    price: 30699
+    price: 30999
     chip: Snapdragon 6 Gen 4
     screen: 6.77" FHD+ AMOLED, 120Hz
     size: 6.77
@@ -442,7 +389,7 @@ phones:
   - name: Motorola Edge 70 Fusion
     brand: Motorola
     os: android
-    price: 28949
+    price: 30498
     chip: Snapdragon 7s Gen 4
     screen: 6.8" AMOLED, 144Hz
     size: 6.8
@@ -459,7 +406,7 @@ phones:
   - name: Realme P4s 5G
     brand: Realme
     os: android
-    price: 32990
+    price: 32499
     chip: MediaTek Dimensity 7400 Ultra
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -491,7 +438,7 @@ phones:
   - name: Nothing Phone (4a)
     brand: Nothing
     os: android
-    price: 36050
+    price: 35999
     chip: Snapdragon 7s Gen 4
     screen: 6.78" AMOLED, 120Hz
     size: 6.78
@@ -507,7 +454,7 @@ phones:
   - name: Vivo T5 Pro
     brand: Vivo
     os: android
-    price: 38700
+    price: 38699
     chip: Snapdragon 7s Gen 4
     screen: 6.83" 1.5K AMOLED, 144Hz
     size: 6.83
@@ -523,7 +470,7 @@ phones:
   - name: Motorola Edge 70 Pro
     brand: Motorola
     os: android
-    price: 39499
+    price: 38289
     chip: MediaTek Dimensity 8500 Extreme
     screen: 6.8" 1.5K AMOLED, 144Hz
     size: 6.8
@@ -537,10 +484,26 @@ phones:
     fiveg: true
     note: Bright, colourful screen and near-stock Android
     query: Motorola Edge 70 Pro
+  - name: Motorola Edge 70 Neo
+    brand: Motorola
+    os: android
+    price: 40999
+    chip: Snapdragon 7s Gen 3
+    screen: 6.78" 1.5K AMOLED, 144Hz
+    size: 6.78
+    mah: 7000
+    charge: 45W
+    cam: 50MP main with OIS
+    gaming: 3
+    camera: 3
+    display: 4
+    updates: 3
+    fiveg: true
+    query: Motorola Edge 70 Neo
   - name: Redmi Note 15 Pro+
     brand: Redmi
     os: android
-    price: 37399
+    price: 39299
     chip: Snapdragon 7s Gen 4
     screen: 6.83" 1.5K AMOLED, 120Hz
     size: 6.83
@@ -558,7 +521,7 @@ phones:
   - name: OnePlus Nord 6
     brand: OnePlus
     os: android
-    price: 46999
+    price: 48999
     chip: Snapdragon 8s Gen 4
     screen: 6.78" AMOLED, 165Hz
     size: 6.78
@@ -609,7 +572,7 @@ phones:
   - name: Realme 16 Pro+
     brand: Realme
     os: android
-    price: 55999
+    price: 53999
     chip: Snapdragon 7 Gen 4
     screen: 6.79" 1.5K AMOLED, 144Hz
     size: 6.79
@@ -625,7 +588,7 @@ phones:
   - name: Motorola Edge 70 Max
     brand: Motorola
     os: android
-    price: 52800
+    price: 52490
     chip: Snapdragon 8 Gen 5
     screen: 6.8" QHD+ AMOLED, 144Hz
     size: 6.8
@@ -742,7 +705,7 @@ phones:
   - name: Google Pixel 11
     brand: Google
     os: android
-    price: 77648
+    price: 79564
     chip: Google Tensor G6
     screen: 6.3" OLED, 120Hz
     size: 6.3
@@ -778,7 +741,7 @@ phones:
   - name: OnePlus 15
     brand: OnePlus
     os: android
-    price: 84999
+    price: 85999
     chip: Snapdragon 8 Elite Gen 5
     screen: 6.78" 1.5K LTPO AMOLED, 165Hz
     size: 6.78
@@ -812,7 +775,7 @@ phones:
   - name: Apple iPhone 17
     brand: Apple
     os: ios
-    price: 89100
+    price: 93990
     chip: Apple A19
     screen: 6.3" OLED, 120Hz ProMotion
     size: 6.3
@@ -867,7 +830,7 @@ phones:
   - name: Samsung Galaxy S26 Ultra
     brand: Samsung
     os: android
-    price: 130999
+    price: 129899
     chip: Snapdragon 8 Elite Gen 5
     screen: 6.9" Dynamic AMOLED 2X, 120Hz
     size: 6.9
@@ -903,7 +866,7 @@ phones:
   - name: Apple iPhone 18 Pro
     brand: Apple
     os: ios
-    price: 158990
+    price: 160900
     chip: Apple A20 Pro
     screen: 6.3" OLED, 120Hz ProMotion
     size: 6.3
