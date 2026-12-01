@@ -54,6 +54,7 @@ description: "Honest, simple tech buying guides, new phone launches and tips for
         {% for p in site.posts %}
           {% if n >= 3 %}{% break %}{% endif %}
           {% if p.url == lead.url %}{% continue %}{% endif %}
+          {% if p.noindex %}{% continue %}{% endif %}
           {% assign n = n | plus: 1 %}
           {% assign shown = shown | append: p.url | append: "|" %}
           {% assign pc = p.category | default: 'Guides' %}

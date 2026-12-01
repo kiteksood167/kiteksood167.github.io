@@ -1,4 +1,5 @@
 /* GadgetGyaan — main stylesheet */
+/* Light-mode accent and category colours are darkened to pass WCAG AA text contrast (4.5:1) on the cream and white backgrounds. */
 :root {
   --bg: #f7f6f2;
   --surface: #ffffff;
@@ -6,7 +7,7 @@
   --ink-2: #4a4f5a;
   --muted: #5f6571;
   --line: #e4e2db;
-  --accent: #ff5a1f;
+  --accent: #ce3600;
   --accent-ink: #ffffff;
   --lime: #c8f04a;
   --radius: 14px;
@@ -15,16 +16,16 @@
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --c-phones: #2b59ff;
-  --c-laptops: #0e9f6e;
-  --c-audio: #a33bff;
-  --c-guides: #ff5a1f;
-  --c-global: #0b8bb8;
-  --c-launches: #e11d48;
-  --c-wearables: #d97706;
-  --c-tablets: #0d9488;
+  --c-laptops: #0b7f58;
+  --c-audio: #9c2bff;
+  --c-guides: #ce3600;
+  --c-global: #09789e;
+  --c-launches: #d81c45;
+  --c-wearables: #a75c05;
+  --c-tablets: #0b7c72;
   --c-gaming: #4f46e5;
   --c-accessories: #475569;
-  --c-smart-home: #c026d3;
+  --c-smart-home: #b824cb;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -35,6 +36,10 @@
     --muted: #8b919c;
     --line: #2a2e36;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 28px -14px rgba(0,0,0,.6);
+    /* Brighter accent and category colours read better on dark backgrounds */
+    --accent: #ff5a1f;
+    --c-laptops: #0e9f6e; --c-audio: #a33bff; --c-guides: #ff5a1f; --c-global: #0b8bb8;
+    --c-launches: #e11d48; --c-wearables: #d97706; --c-tablets: #0d9488; --c-smart-home: #c026d3;
   }
 }
 
