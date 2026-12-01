@@ -1,8 +1,10 @@
 ---
-title: "Best 43 Inch Smart TV in India (November 2026)"
-seo_title: "Best 43 Inch Smart TV in India (Nov 2026)"
-description: "The best 43-inch smart TVs in India in November 2026, from ₹22,800 to ₹34,000: Xiaomi, Philips, Hisense and Samsung picks, with current prices and specs."
+title: "Best 43 Inch Smart TV in India (December 2026)"
+seo_title: "Best 43 Inch Smart TV in India (Dec 2026)"
+description: "The best 43-inch smart TVs in India in December 2026, from about ₹24,000 to ₹35,000: Xiaomi, Hisense, Philips and Samsung, with prices and festive lows."
 date: 2026-11-05 22:35:00 +0530
+last_modified_at: 2026-12-01 09:30:00 +0530
+update_note: "Prices rechecked on December 1: three of these TVs now cost ₹4,000 to ₹8,000 more than in October."
 category: Smart Home
 also_in: [Guides]
 image: /assets/images/best-43-inch-smart-tv-india.jpg
@@ -23,10 +25,18 @@ sources:
     url: "https://www.smartprix.com/tvs/samsung-vision-ai-ue86ah-43-inch-ultra-hd-ppd1gvbe8dsy"
   - name: "ProductHunter: Best 43-inch TVs in India"
     url: "https://www.producthunter.in/home-entertainment/best-43-inch-tvs-india"
-  - name: "Prices: Amazon.in and Flipkart listings, November 2026"
+  - name: "PriceBefore: Philips 43PQT8100/94 price history"
+    url: "https://www.pricebefore.com/philips-109-cm-43-inches-8100-p841808.html"
+  - name: "PriceBefore: Hisense 43E75Q price history"
+    url: "https://www.pricebefore.com/hisense-43e75q-107-8-cm-43-p827662.html"
+  - name: "PriceBefore: Xiaomi X Pro 43 (L43MB-APIN) price history"
+    url: "https://www.pricebefore.com/xiaomi-108-cm-43-inches-x-p983276.html"
+  - name: "PriceBefore: Samsung UA43UE86AHULXL price history"
+    url: "https://www.pricebefore.com/samsung-43-inches-crystal-uhd-4k-p996257.html"
+  - name: "Prices: Amazon.in, Flipkart and Reliance Digital listings, December 1, 2026"
 ---
 
-A 43-inch TV is the most popular size for Indian bedrooms and small living rooms, and with Diwali on 8 November, prices are close to their festive lows. The good news is that ₹25,000 to ₹35,000 now gets you a 4K TV from a well-known brand, often with a QLED panel, Dolby Vision and Google TV. Here are five picks across budgets, with prices checked this week.
+A 43-inch TV is the most popular size for Indian bedrooms and small living rooms. ₹24,000 to ₹35,000 gets you a 4K TV from a well-known brand, often with a QLED panel, Dolby Vision and Google TV. Here are five picks across budgets, with prices rechecked on December 1, and the festive-sale lows so you know what a good deal looks like.
 
 <!--more-->
 
@@ -34,23 +44,23 @@ We haven't tested these TVs ourselves. The picks are based on their specs, curre
 
 ## Quick comparison
 
-| TV | Price (Nov 2026) | Panel | Software | Sound | HDR |
-|---|---|---|---|---|---|
-| **Xiaomi FX 43** (L43MB-FIN) | about ₹22,800 | 4K LED, 60Hz | Fire TV | 24W | HDR10, HLG |
-| **Hisense E75Q 43** (43E75Q) | about ₹29,990 | 4K QLED, 60Hz | VIDAA | 48W, DTS:X | Dolby Vision, HDR10+* |
-| **Philips 8100 Series 43** (43PQT8100/94) | about ₹29,999 | 4K QLED | Google TV | 30W, Dolby Atmos | Dolby Vision, HDR10+ |
-| **Xiaomi X Pro 43** (L43MB-APIN) | about ₹30,999 | 4K QLED, 60Hz | Google TV | 30W | Dolby Vision, HDR10+ |
-| **Samsung UE86AH 43** (UA43UE86AHULXL) | about ₹33,990 | 4K LED, 60Hz | Tizen | 30W | HDR10+ |
+| TV | Price (Dec 1) | Festive low (Oct) | Panel | Software | Sound | HDR |
+|---|---|---|---|---|---|---|
+| **Xiaomi FX 43** (L43MB-FIN) | ₹24,000–₹27,000 | n/a | 4K LED, 60Hz | Fire TV | 24W | HDR10, HLG |
+| **Hisense E75Q 43** (43E75Q) | about ₹28,490 | ₹23,499 | 4K QLED, 60Hz | VIDAA | 48W, DTS:X | Dolby Vision, HDR10+* |
+| **Philips 8100 Series 43** (43PQT8100/94) | about ₹29,999 | n/a | 4K QLED | Google TV | 30W, Dolby Atmos | Dolby Vision, HDR10+ |
+| **Xiaomi X Pro 43** (L43MB-APIN) | about ₹32,999 | ₹28,990 | 4K QLED, 60Hz | Google TV | 30W | Dolby Vision, HDR10+ |
+| **Samsung UE86AH 43** (UA43UE86AHULXL) | ₹33,990–₹34,990 | ₹26,999 | 4K LED, 60Hz | Tizen | 30W | HDR10+ |
 
-Prices are the lowest listed on Amazon.in or Flipkart, according to Smartprix, and change often during the sales. *Smartprix doesn't list the Hisense's HDR formats; Dolby Vision and HDR10+ are from ProductHunter's listing.
+December 1 prices are from Amazon.in, Flipkart and Reliance Digital listings; festive lows are from PriceBefore's Amazon/Flipkart price history (October 2026). "n/a" means we couldn't confirm an October low. *Smartprix doesn't list the Hisense's HDR formats; Dolby Vision and HDR10+ are from ProductHunter's listing.
 
-## 1. Xiaomi FX 43: best under ₹25,000
+## 1. Xiaomi FX 43: cheapest 4K pick
 
-The Xiaomi FX is the cheapest way into a 4K TV from a big brand. At around **₹22,800 on Flipkart**, you get a 4K screen, three HDMI ports, 24W speakers and Amazon's **Fire TV** software, which has every major Indian app, including JioHotstar, Prime Video, Netflix and YouTube, plus Alexa voice search.
+The Xiaomi FX is the cheapest way into a 4K TV from a big brand. At around **₹24,000 to ₹27,000**, depending on the store (Reliance Digital lists it at ₹26,999), you get a 4K screen, three HDMI ports, 24W speakers and Amazon's **Fire TV** software, which has every major Indian app, including JioHotstar, Prime Video, Netflix and YouTube, plus Alexa voice search. If you already use an Echo speaker at home (see our [Echo Dot vs Echo Pop](/echo-dot-vs-echo-pop/) comparison), Fire TV fits in easily.
 
 The catch is picture quality in bright scenes. It's a regular LED panel with HDR10 only, no Dolby Vision, and owners say the Fire TV home screen shows a lot of ads. For a bedroom TV or a first 4K TV on a tight budget, it's still great value.
 
-{% include buy.html name="Xiaomi FX 43-inch 4K Fire TV (L43MB-FIN)" query="Xiaomi FX 43 inch 4K Fire TV L43MB-FIN" note="About ₹22,800, Fire TV, 24W sound" %}
+{% include buy.html name="Xiaomi FX 43-inch 4K Fire TV (L43MB-FIN)" query="Xiaomi FX 43 inch 4K Fire TV L43MB-FIN" note="About ₹24,000, Fire TV, 24W sound" %}
 
 ## 2. Hisense E75Q 43: best sound under ₹30,000
 
@@ -58,7 +68,9 @@ The Hisense E75Q's biggest strength is audio. Its **48W, four-speaker** system w
 
 It runs Hisense's own **VIDAA** software. The main apps are there, but the app store is smaller than Google TV's, so check that your favourite regional or niche apps are available before you buy.
 
-{% include buy.html name="Hisense E75Q 43-inch 4K QLED (43E75Q)" query="Hisense 43E75Q 43 inch QLED" note="About ₹29,990, 48W sound, QLED" %}
+At about **₹28,490 on Flipkart**, it is now the cheapest QLED here. It dropped to ₹23,499 in late October, so it is a good one to watch in the next sale.
+
+{% include buy.html name="Hisense E75Q 43-inch 4K QLED (43E75Q)" query="Hisense 43E75Q 43 inch QLED" note="About ₹28,490, 48W sound, QLED" %}
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/family-watching-cricket-43-inch-tv.jpg" alt="A family watching a cricket match on a TV in a warmly lit bedroom" loading="lazy">
@@ -67,7 +79,7 @@ It runs Hisense's own **VIDAA** software. The main apps are there, but the app s
 
 ## 3. Philips 8100 Series 43: best all-rounder
 
-If you want one TV that does everything well, the Philips 8100 Series is our pick. For around **₹29,999 on Amazon**, it combines a **QLED** panel, **Dolby Vision** and HDR10+, 30W speakers with **Dolby Atmos**, and **Google TV**, which has the biggest app library and built-in Chromecast for casting from your phone.
+If you want one TV that does everything well, the Philips 8100 Series is our pick. For around **₹29,999 on Amazon** (MRP ₹32,999), it combines a **QLED** panel, **Dolby Vision** and HDR10+, 30W speakers with **Dolby Atmos**, and **Google TV**, which has the biggest app library and built-in Chromecast for casting from your phone.
 
 Smartprix lists its refresh rate as 120Hz, but other listings say the panel itself is 60Hz, so don't buy it as a gaming TV on that basis alone. For films, cricket and OTT shows, it's the most complete package at this price.
 
@@ -75,15 +87,15 @@ Smartprix lists its refresh rate as 120Hz, but other listings say the panel itse
 
 ## 4. Xiaomi X Pro 43: Google TV with Dolby Vision
 
-The Xiaomi X Pro is a close rival to the Philips. It also has a **QLED** panel, **Dolby Vision**, HDR10+ and **Google TV**, with 30W speakers, for around **₹30,999**. Choose it if you prefer Xiaomi's design or find it cheaper during a sale. The Philips gets the edge for including Dolby Atmos sound.
+The Xiaomi X Pro is a close rival to the Philips. It also has a **QLED** panel, **Dolby Vision**, HDR10+ and **Google TV**, with 30W speakers, for around **₹32,999 on Amazon** right now. It sold for ₹28,990 in late October, so at today's price the Philips is better value; choose the Xiaomi if it drops back near ₹29,000 in a sale. The Philips gets the edge for including Dolby Atmos sound.
 
-{% include buy.html name="Xiaomi X Pro 43-inch 4K QLED Google TV (L43MB-APIN)" query="Xiaomi X Pro QLED 43 L43MB-APIN" note="About ₹30,999, Dolby Vision, Google TV" %}
+{% include buy.html name="Xiaomi X Pro 43-inch 4K QLED Google TV (L43MB-APIN)" query="Xiaomi X Pro QLED 43 L43MB-APIN" note="About ₹32,999, Dolby Vision, Google TV" %}
 
 ## 5. Samsung UE86AH 43: for Samsung fans
 
-The Samsung Crystal UHD UE86AH costs the most of our five picks at around **₹33,990 on Amazon** and doesn't have a QLED panel or Dolby Vision. What you pay for is Samsung's brand, its large service network, and **Tizen**, which is fast and simple and works well with Samsung phones. It has 30W speakers, HDR10+ and three HDMI ports, including one with eARC for a soundbar.
+The Samsung Crystal UHD UE86AH costs the most of our five picks at around **₹33,990 to ₹34,990** (it was ₹26,999 on Amazon in mid-October) and doesn't have a QLED panel or Dolby Vision. What you pay for is Samsung's brand, its large service network, and **Tizen**, which is fast and simple and works well with Samsung phones. It has 30W speakers, HDR10+ and three HDMI ports, including one with eARC for a soundbar.
 
-{% include buy.html name="Samsung Crystal UHD 43-inch UE86AH (UA43UE86AHULXL)" query="Samsung UA43UE86AHULXL" note="About ₹33,990, Tizen, 30W sound" %}
+{% include buy.html name="Samsung Crystal UHD 43-inch UE86AH (UA43UE86AHULXL)" query="Samsung UA43UE86AHULXL" note="About ₹34,000, Tizen, 30W sound" %}
 
 If your budget stretches further, Sony's **BRAVIA 2 II** (K-43S25M2) is the premium option at this size, with Google TV and four HDMI ports. ProductHunter listed it at **₹52,240** in July, nearly double our other picks, so check the current price before you decide.
 
@@ -94,7 +106,7 @@ If your budget stretches further, Sony's **BRAVIA 2 II** (K-43S25M2) is the prem
 
 ## What to check before you buy a 43-inch TV
 
-- **Get 4K, not Full HD.** At ₹22,000 and above, there's no reason to buy a Full HD 43-inch TV.
+- **Get 4K, not Full HD.** At ₹24,000 and above, there's no reason to buy a Full HD 43-inch TV.
 - **QLED is worth a small premium.** It gives brighter, richer colours than a standard LED panel.
 - **Dolby Vision matters for OTT.** Netflix, Prime Video and JioHotstar stream many shows in Dolby Vision.
 - **Software decides daily use.** Google TV has the most apps, Fire TV is good with Alexa, and Tizen and VIDAA are simpler but have fewer apps.
@@ -102,7 +114,7 @@ If your budget stretches further, Sony's **BRAVIA 2 II** (K-43S25M2) is the prem
 
 Our [smart TV buying guide](/smart-tv-buying-guide/) explains panel types, HDR and refresh rates in more detail.
 
-> **Tip:** Check the model number, not just "43 inch 4K". Brands sell several similar-looking 43-inch models at different prices, and sale listings sometimes show an older version. Also ask whether free installation and the wall mount are included, as some sellers charge extra for them.
+> **Tip:** TV prices in India rise after the festive season and fall again in sales such as Republic Day in January. If you can wait, put the model in a price tracker and buy near its October low. Also check the model number, not just "43 inch 4K". Brands sell several similar-looking 43-inch models at different prices, and sale listings sometimes show an older version. Also ask whether free installation and the wall mount are included, as some sellers charge extra for them.
 
 ## Our take
 
@@ -131,4 +143,4 @@ Always check the TV's picture quality, actual specifications, warranty and after
 
 ## The bottom line
 
-For most people, the **Philips 8100 Series** is the best 43-inch TV under ₹30,000 this Diwali, with QLED, Dolby Vision, Dolby Atmos and Google TV for around ₹29,999. On a tighter budget, the **Xiaomi FX** at about ₹22,800 is the cheapest good 4K option, and if sound matters most, the **Hisense E75Q** with 48W speakers is the one to get. Prices change daily during the festive sales, so compare Amazon and Flipkart before you buy.
+For most people, the **Philips 8100 Series** is still the best 43-inch TV at around ₹30,000, with QLED, Dolby Vision, Dolby Atmos and Google TV for about ₹29,999. On a tighter budget, the **Xiaomi FX** at about ₹24,000 is the cheapest good 4K option, and if sound matters most, the **Hisense E75Q** at about ₹28,490 is the one to get. The Hisense, Xiaomi X Pro and Samsung were ₹4,000 to ₹8,000 cheaper in October, so if you are not in a hurry, wait for the next big sale.
