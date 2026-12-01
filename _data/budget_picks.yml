@@ -1,17 +1,18 @@
 # Homepage "Shop by budget" price tags. Only link to guides that exist.
+# n = price as a number (used to sort and to draw the bar). w = bar length, square-root scaled to the region's highest budget.
 in:
-  - { what: "Phones", price: "₹15,000", url: "/best-phones-under-15000-india/", cat: phones }
-  - { what: "Gaming phones", price: "₹30,000", url: "/best-gaming-phones-under-30000/", cat: gaming }
-  - { what: "Laptops", price: "₹50,000", url: "/best-laptops-under-50000-india/", cat: laptops }
-  - { what: "Gaming laptops", price: "₹70,000", url: "/best-gaming-laptops-under-70000/", cat: laptops }
-  - { what: "TWS earbuds", price: "₹3,000", url: "/best-tws-earbuds-under-3000/", cat: audio }
-  - { what: "Smartwatches", price: "₹5,000", url: "/best-smartwatches-under-5000/", cat: wearables }
-  - { what: "Fitness bands", price: "₹3,000", url: "/best-fitness-bands-under-3000/", cat: wearables }
-  - { what: "Student tablets", price: "₹20,000", url: "/best-tablets-for-students-under-20000/", cat: tablets }
+  - { what: "TWS earbuds", price: "₹3,000", url: "/best-tws-earbuds-under-3000/", cat: audio, n: 3000, w: 21 }
+  - { what: "Fitness bands", price: "₹3,000", url: "/best-fitness-bands-under-3000/", cat: wearables, n: 3000, w: 21 }
+  - { what: "Smartwatches", price: "₹5,000", url: "/best-smartwatches-under-5000/", cat: wearables, n: 5000, w: 27 }
+  - { what: "Phones", price: "₹15,000", url: "/best-phones-under-15000-india/", cat: phones, n: 15000, w: 46 }
+  - { what: "Student tablets", price: "₹20,000", url: "/best-tablets-for-students-under-20000/", cat: tablets, n: 20000, w: 53 }
+  - { what: "Gaming phones", price: "₹30,000", url: "/best-gaming-phones-under-30000/", cat: gaming, n: 30000, w: 65 }
+  - { what: "Laptops", price: "₹50,000", url: "/best-laptops-under-50000-india/", cat: laptops, n: 50000, w: 85 }
+  - { what: "Gaming laptops", price: "₹70,000", url: "/best-gaming-laptops-under-70000/", cat: laptops, n: 70000, w: 100 }
 us:
-  - { what: "Phones", price: "$300", url: "/best-budget-phones-under-300/", cat: phones }
-  - { what: "Student laptops", price: "$700", url: "/best-laptops-for-college-students-under-700/", cat: laptops }
-  - { what: "ANC headphones", price: "$100", url: "/best-noise-cancelling-headphones-under-100/", cat: audio }
-  - { what: "Tablets", price: "$300", url: "/best-tablets-under-300/", cat: tablets }
-  - { what: "Speakers", price: "$50", url: "/best-bluetooth-speakers-under-50/", cat: audio }
-  - { what: "Robot vacuums", price: "$300", url: "/best-robot-vacuums-under-300/", cat: smart-home }
+  - { what: "Speakers", price: "$50", url: "/best-bluetooth-speakers-under-50/", cat: audio, n: 50, w: 27 }
+  - { what: "ANC headphones", price: "$100", url: "/best-noise-cancelling-headphones-under-100/", cat: audio, n: 100, w: 38 }
+  - { what: "Phones", price: "$300", url: "/best-budget-phones-under-300/", cat: phones, n: 300, w: 65 }
+  - { what: "Tablets", price: "$300", url: "/best-tablets-under-300/", cat: tablets, n: 300, w: 65 }
+  - { what: "Robot vacuums", price: "$300", url: "/best-robot-vacuums-under-300/", cat: smart-home, n: 300, w: 65 }
+  - { what: "Student laptops", price: "$700", url: "/best-laptops-for-college-students-under-700/", cat: laptops, n: 700, w: 100 }

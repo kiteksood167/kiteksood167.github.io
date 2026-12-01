@@ -636,38 +636,44 @@ html.qs-open { overflow: hidden; }
 .budget-switch button { font: inherit; font-size: .85rem; font-weight: 600; border: 0; background: transparent; color: var(--ink-2); padding: 6px 14px; border-radius: 999px; cursor: pointer; }
 .budget-switch button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
 .budget-switch button:focus-visible, .bt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.bt-rail { list-style: none; margin: 0; padding: 2px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
-[role="tabpanel"][hidden] { display: none; }
-.bt-rail li { scroll-snap-align: start; }
-.bt {
-  --hole: 9px;
-  position: relative; display: flex; flex-direction: column; gap: 2px; height: 100%;
-  padding: 16px 16px 16px 30px; text-decoration: none; color: var(--ink);
-  background: var(--surface); border: 1px solid var(--line); border-radius: 10px 4px 4px 10px;
-  -webkit-mask: radial-gradient(circle var(--hole) at 14px 50%, transparent 98%, #000 100%);
-          mask: radial-gradient(circle var(--hole) at 14px 50%, transparent 98%, #000 100%);
-  box-shadow: inset 4px 0 0 var(--c, var(--accent));
-  transition: border-color .15s, transform .15s;
+.bt-rail {
+  list-style: none; margin: 0; padding: 4px 22px;
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
 }
-.bt:hover { border-color: var(--c, var(--accent)); transform: translateY(-2px); }
-.bt-what { white-space: nowrap; font-size: .82rem; color: var(--ink-2); font-weight: 500; }
-.bt-price { font-family: var(--font-head); font-weight: 800; font-size: 1.9rem; line-height: 1.05; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+[role="tabpanel"][hidden] { display: none; }
+.bt-rail li { border-bottom: 1px solid var(--line); }
+/* No divider under the last row (items fill left to right, two per row). */
+.bt-rail li:nth-last-child(-n+2) { border-bottom: 0; }
+.bt {
+  display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 12px; row-gap: 8px;
+  padding: 14px 10px; margin: 0 -10px; border-radius: 8px;
+  text-decoration: none; color: var(--ink);
+  transition: background-color .15s;
+}
+.bt:hover { background: color-mix(in srgb, var(--c, var(--accent)) 7%, transparent); }
+.bt-what { font-weight: 600; font-size: .98rem; }
+.bt-price { font-family: var(--font-head); font-weight: 800; font-size: 1.35rem; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bt-price small { font-family: var(--font-body); font-size: .72rem; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-right: 2px; }
+.bt-bar { grid-column: 1 / -1; height: 6px; border-radius: 99px; background: var(--line); position: relative; overflow: hidden; }
+.bt-bar::before { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w, 50%); border-radius: inherit; background: var(--c, var(--accent)); transition: width .25s; }
+.bt:hover .bt-bar::before { width: min(100%, calc(var(--w, 50%) + 4%)); }
+.budget-top { flex-wrap: wrap; }
+.budget-note { flex-basis: 100%; order: 3; margin: -6px 0 0; font-size: .85rem; color: var(--muted); }
 .bt-cat-smart-home, .cat-smart-home { --c: var(--c-smart-home); }
-@media (prefers-reduced-motion: reduce) { .bt { transition: none; } .bt:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .bt, .bt-bar::before { transition: none; } }
 .shelf { padding-top: 40px; padding-bottom: 8px; }
 .shelf-all { font-weight: 600; font-size: .95rem; color: var(--accent); text-decoration: none; }
 .shelf-all:hover { text-decoration: underline; }
 .shelf-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .shelf-grid .card p { display: none; }
-/* Phones: all budget tags in a 2-column grid (no sideways swiping). */
+/* Phones: budget list becomes a single column. */
 @media (max-width: 760px) {
   .hero-v2 { padding-top: 32px; }
-  .bt-rail { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .bt { --hole: 7px; padding: 12px 10px 12px 26px; gap: 1px;
-    -webkit-mask: radial-gradient(circle var(--hole) at 12px 50%, transparent 98%, #000 100%);
-            mask: radial-gradient(circle var(--hole) at 12px 50%, transparent 98%, #000 100%); }
-  .bt-what { white-space: normal; font-size: .78rem; line-height: 1.25; }
-  .bt-price { font-size: 1.4rem; }
+  .bt-rail { grid-template-columns: 1fr; padding: 2px 16px; }
+  .bt-rail li:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+  .bt { padding: 12px 8px; margin: 0 -8px; }
+  .bt-price { font-size: 1.2rem; }
 }
 /* Comparison table rows that jump to the product section */
 .prose tr.row-link { cursor: pointer; }
