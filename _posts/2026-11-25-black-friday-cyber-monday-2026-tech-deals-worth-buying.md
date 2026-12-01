@@ -40,11 +40,15 @@ sources:
   - name: "Popular Science: Roborock Q7 M5+ Black Friday deal"
     url: "https://www.popsci.com/gear/amazon-robot-vacuum-black-friday-deals-2026/"
   - name: "Prices: Amazon.com, Best Buy, Walmart and brand-store listings as reported November 19 to 24, 2026"
+noindex: true
+sitemap: false
 ---
 
 **Black Friday 2026 is on Friday, November 27, and Cyber Monday is on November 30.** Amazon's Black Friday Week sale is already running and goes on until Cyber Monday, so most of the big discounts are live right now. The problem is the same as every year: a lot of "deals" are only cheap next to an inflated list price, and many gadgets got more expensive in 2026 because of memory chip costs.
 
 <!--more-->
+
+> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/black-friday-2026-tech-deals-how-to-spot-real-discount/).
 
 So we went through the main US tech deals as of November 24 and checked each one against its regular price, its price earlier this year and, where we could, last year's Black Friday price. Below are the deals that are actually worth buying, the ones that are only okay, and the ones to skip. Prices change by the hour during this week, so always check the live price before you pay.
 

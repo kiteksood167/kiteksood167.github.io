@@ -22,11 +22,15 @@ sources:
   - name: "MacRumors: Apple announces 2026 Black Friday event"
     url: "https://macrumors.com/2026/11/19/apple-announces-2026-black-friday-event"
   - name: "Prices: Amazon.com, Best Buy, Samsung.com and Motorola.com listings as reported November 19 to 22, 2026"
+noindex: true
+sitemap: false
 ---
 
 Black Friday is on November 27 this year, but phone deals have been live since Amazon and Motorola started their sales on November 19. Some of the cuts look huge, like "$450 off" a Galaxy S26 Ultra. The catch is that several phones got more expensive this fall, so a big discount isn't always a big saving. Here's which Black Friday 2026 phone deals are actually worth it, and which ones you can skip.
 
 <!--more-->
+
+> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/black-friday-2026-tech-deals-how-to-spot-real-discount/).
 
 ## First, the price hikes you need to know about
 
