@@ -1,7 +1,7 @@
 ---
 title: "How to Improve Gaming Performance on Your Android Phone"
-seo_title: "Boost Gaming Performance on Android: 6 Easy Fixes"
-description: "Game lagging or phone heating up in BGMI or Free Fire? 6 easy fixes to boost gaming performance on any Android phone, no root or risky booster apps."
+seo_title: "How to Improve Gaming Performance on Android (6 Fixes)"
+description: "Game lagging in BGMI or Free Fire? 6 easy ways to boost game performance and make your Android phone smooth for gaming, with no root or booster apps."
 date: 2026-10-20 04:24:00 +0530
 last_modified_at: 2026-11-22 12:20:00 +0530
 update_note: "Added where to find game mode on Samsung, Xiaomi, OnePlus and Realme, plus a quick lag-fix table."
