@@ -644,7 +644,7 @@ html.qs-open { overflow: hidden; }
 [role="tabpanel"][hidden] { display: none; }
 .bt-rail li { border-bottom: 1px solid var(--line); }
 /* No divider under the last row (items fill left to right, two per row). */
-.bt-rail li:nth-last-child(-n+2) { border-bottom: 0; }
+.bt-rail li:last-child, .bt-rail li:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
 .bt {
   display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 12px; row-gap: 8px;
   padding: 14px 10px; margin: 0 -10px; border-radius: 8px;
