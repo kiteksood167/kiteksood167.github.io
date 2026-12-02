@@ -15,14 +15,14 @@
 # ------------------------------------------------------------
 
 updated: "December 2026"
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 
 phones:
   # ---------- Under ₹15,000 ----------
   - name: Samsung Galaxy A07
     brand: Samsung
     os: android
-    price: 12548
+    price: 12520
     chip: MediaTek Helio G99
     screen: 6.74" LCD, 90Hz
     size: 6.74
@@ -38,7 +38,7 @@ phones:
   - name: Moto G06 Power
     brand: Motorola
     os: android
-    price: 11999
+    price: 12399
     chip: MediaTek Helio G81 Extreme
     screen: 6.88" LCD, 120Hz
     size: 6.88
@@ -88,7 +88,7 @@ phones:
   - name: Poco C81
     brand: Poco
     os: android
-    price: 11799
+    price: 11899
     chip: Unisoc T7250
     screen: 6.9" LCD, 120Hz
     size: 6.9
@@ -104,7 +104,7 @@ phones:
   - name: Lava Virat V1 5G
     brand: Lava
     os: android
-    price: 12999
+    price: 12799
     chip: Unisoc T8200
     screen: 6.75" LCD, 120Hz
     size: 6.75
@@ -187,7 +187,7 @@ phones:
   - name: Moto G37
     brand: Motorola
     os: android
-    price: 14499
+    price: 14459
     chip: MediaTek Dimensity 6400
     screen: 6.7" HD+ LCD, 120Hz
     size: 6.7
@@ -255,7 +255,7 @@ phones:
   - name: Poco M8x 5G
     brand: Poco
     os: android
-    price: 18329
+    price: 18530
     chip: Snapdragon 4 Gen 5
     screen: 6.9" LCD, 120Hz
     size: 6.9
@@ -271,7 +271,7 @@ phones:
   - name: Vivo T5 Lite 5G
     brand: Vivo
     os: android
-    price: 17999
+    price: 17649
     chip: MediaTek Dimensity 6300
     screen: 6.74" LCD, 120Hz
     size: 6.74
@@ -303,7 +303,7 @@ phones:
   - name: Realme Narzo 100x 5G
     brand: Realme
     os: android
-    price: 20999
+    price: 19858
     chip: MediaTek Dimensity 6300
     screen: 6.8" LCD, 144Hz
     size: 6.8
@@ -321,7 +321,7 @@ phones:
   - name: Poco X8
     brand: Poco
     os: android
-    price: 27499
+    price: 27699
     chip: Snapdragon 6s Gen 4
     screen: 6.83" 1.5K AMOLED, 120Hz
     size: 6.83
@@ -337,7 +337,7 @@ phones:
   - name: Samsung Galaxy M47
     brand: Samsung
     os: android
-    price: 24999
+    price: 32983
     chip: Snapdragon 6 Gen 3
     screen: 6.65" FHD+ AMOLED, 120Hz
     size: 6.65
@@ -371,7 +371,7 @@ phones:
   - name: Nothing Phone (4b)
     brand: Nothing
     os: android
-    price: 30999
+    price: 30909
     chip: Snapdragon 6 Gen 4
     screen: 6.77" FHD+ AMOLED, 120Hz
     size: 6.77
@@ -389,7 +389,7 @@ phones:
   - name: Motorola Edge 70 Fusion
     brand: Motorola
     os: android
-    price: 30498
+    price: 31398
     chip: Snapdragon 7s Gen 4
     screen: 6.8" AMOLED, 144Hz
     size: 6.8
@@ -406,7 +406,7 @@ phones:
   - name: Realme P4s 5G
     brand: Realme
     os: android
-    price: 32499
+    price: 32990
     chip: MediaTek Dimensity 7400 Ultra
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -422,7 +422,7 @@ phones:
   - name: OnePlus Nord CE6
     brand: OnePlus
     os: android
-    price: 36999
+    price: 37349
     chip: Snapdragon 7s Gen 4
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -438,7 +438,7 @@ phones:
   - name: Nothing Phone (4a)
     brand: Nothing
     os: android
-    price: 35999
+    price: 35949
     chip: Snapdragon 7s Gen 4
     screen: 6.78" AMOLED, 120Hz
     size: 6.78
@@ -454,7 +454,7 @@ phones:
   - name: Vivo T5 Pro
     brand: Vivo
     os: android
-    price: 38699
+    price: 38815
     chip: Snapdragon 7s Gen 4
     screen: 6.83" 1.5K AMOLED, 144Hz
     size: 6.83
@@ -470,7 +470,7 @@ phones:
   - name: Motorola Edge 70 Pro
     brand: Motorola
     os: android
-    price: 38289
+    price: 41410
     chip: MediaTek Dimensity 8500 Extreme
     screen: 6.8" 1.5K AMOLED, 144Hz
     size: 6.8
@@ -487,7 +487,7 @@ phones:
   - name: Motorola Edge 70 Neo
     brand: Motorola
     os: android
-    price: 40999
+    price: 37999
     chip: Snapdragon 7s Gen 3
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -503,7 +503,7 @@ phones:
   - name: Redmi Note 15 Pro+
     brand: Redmi
     os: android
-    price: 39299
+    price: 38999
     chip: Snapdragon 7s Gen 4
     screen: 6.83" 1.5K AMOLED, 120Hz
     size: 6.83
@@ -572,7 +572,7 @@ phones:
   - name: Realme 16 Pro+
     brand: Realme
     os: android
-    price: 53999
+    price: 55999
     chip: Snapdragon 7 Gen 4
     screen: 6.79" 1.5K AMOLED, 144Hz
     size: 6.79
@@ -588,7 +588,7 @@ phones:
   - name: Motorola Edge 70 Max
     brand: Motorola
     os: android
-    price: 52490
+    price: 55889
     chip: Snapdragon 8 Gen 5
     screen: 6.8" QHD+ AMOLED, 144Hz
     size: 6.8
@@ -604,7 +604,7 @@ phones:
   - name: iQOO 15R
     brand: iQOO
     os: android
-    price: 53999
+    price: 54375
     chip: Snapdragon 8 Gen 5
     screen: 6.59" 1.5K AMOLED, 144Hz
     size: 6.59
@@ -670,7 +670,7 @@ phones:
   - name: Samsung Galaxy S26 FE
     brand: Samsung
     os: android
-    price: 67400
+    price: 69990
     chip: Samsung Exynos 2500
     screen: 6.7" AMOLED, 120Hz
     size: 6.7
@@ -757,7 +757,7 @@ phones:
   - name: Samsung Galaxy S26
     brand: Samsung
     os: android
-    price: 87999
+    price: 80999
     chip: Samsung Exynos 2600
     screen: 6.3" Dynamic AMOLED 2X, 120Hz
     size: 6.3
@@ -775,7 +775,7 @@ phones:
   - name: Apple iPhone 17
     brand: Apple
     os: ios
-    price: 93990
+    price: 89100
     chip: Apple A19
     screen: 6.3" OLED, 120Hz ProMotion
     size: 6.3
@@ -830,7 +830,7 @@ phones:
   - name: Samsung Galaxy S26 Ultra
     brand: Samsung
     os: android
-    price: 129899
+    price: 129999
     chip: Snapdragon 8 Elite Gen 5
     screen: 6.9" Dynamic AMOLED 2X, 120Hz
     size: 6.9
@@ -901,7 +901,7 @@ phones:
   - name: Apple iPhone 18 Pro Max
     brand: Apple
     os: ios
-    price: 179900
+    price: 174490
     chip: Apple A20 Pro
     screen: 6.9" OLED, 120Hz ProMotion
     size: 6.9
