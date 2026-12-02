@@ -1,7 +1,9 @@
 ---
-title: "Best Phones Under ₹15,000 in India (November 2026)"
+title: "Best Phones Under ₹15,000 in India (December 2026)"
 description: "The best phones under ₹15,000 in India right now from POCO, Infinix, Samsung and Motorola, with display, chip, battery, updates and prices compared."
 date: 2026-11-17 08:49:00 +0530
+last_modified_at: 2026-12-02 09:20:00 +0530
+update_note: "Prices rechecked for December; Moto G37 Power now dips under ₹15,000 and Galaxy A07 5G costs more."
 category: Phones
 also_in: [Guides]
 tags: [budget phones, phones under 15000, 5G phones, POCO M7 Pro 5G, Infinix Note 50x 5G, Samsung Galaxy F16 5G, Moto G37, buying guide]
@@ -20,7 +22,9 @@ sources:
     url: "https://www.fonearena.com/blog/483027/moto-g37-power-price-india-specifications-moto-g37.html"
   - name: "91mobiles: Smartphone price hike roundup, revised prices"
     url: "https://www.91mobiles.com/hub/smartphone-price-hike-roundup-revised-price-reason-more/"
-  - name: "Prices: Flipkart and Amazon.in listings, November 2026"
+  - name: "91mobiles: Moto G37 Power 5G price in India"
+    url: "https://www.91mobiles.com/moto-g37-power-5g-price-in-india"
+  - name: "Prices: Flipkart and Amazon.in listings, rechecked December 2, 2026"
 ---
 
 Finding a good phone under ₹15,000 is harder in late 2026 than it was a year ago. Memory chips have become expensive, and many popular budget phones have quietly moved above ₹15,000. The good news: four phones still give you real value at this price, each strong in a different way, so the right pick depends on what you care about most.
@@ -29,25 +33,25 @@ Finding a good phone under ₹15,000 is harder in late 2026 than it was a year a
 
 ## Why fewer phones fit under ₹15,000 now
 
-Through 2026, brands have raised prices on budget phones because RAM and storage chips cost more. The Lava price hike of up to ₹3,000 that started on November 15 is only the latest one. According to 91mobiles' price-hike tracker, the Redmi 15C (4GB + 128GB) went from ₹12,499 to ₹16,999, and the Vivo T4x (6GB + 128GB) from ₹13,999 to ₹16,999. Phones that were easy recommendations at ₹13,000 now cost ₹17,000 or more.
+Through 2026, brands have raised prices on budget phones because RAM and storage chips cost more. Lava raised prices by up to ₹3,000 on November 15, 2026. According to 91mobiles' price-hike tracker, the Redmi 15C (4GB + 128GB) went from ₹12,499 to ₹16,999, and the Vivo T4x (6GB + 128GB) from ₹13,999 to ₹16,999. Phones that were easy recommendations at ₹13,000 now cost ₹17,000 or more.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/phone-memory-chip-price-rise-arrow-neon.jpg" alt="Memory chips on a phone circuit board with a glowing arrow rising above them, green and orange neon light" loading="lazy">
   <figcaption>Illustration</figcaption>
 </figure>
 
-So this list sticks to phones that are actually selling under ₹15,000 on Flipkart or Amazon in mid-November 2026, and it skips phones that only hit this price with bank offers.
+So this list sticks to phones that are actually selling under ₹15,000 on Flipkart or Amazon in early December 2026, and it skips phones that only hit this price with bank offers.
 
 ## Quick comparison
 
-| Phone | Price (Nov 2026) | Chip | Display | Battery and charging | Best for |
+| Phone | Price (Dec 2026) | Chip | Display | Battery and charging | Best for |
 |---|---|---|---|---|---|
 | POCO M7 Pro 5G (6GB + 128GB) | around ₹14,999 | Dimensity 7025 Ultra | 6.67" FHD+ AMOLED, 120Hz | 5,110mAh, 45W | Display and camera |
 | Infinix Note 50x 5G+ (8GB + 128GB) | around ₹14,999 | Dimensity 7300 Ultimate | 6.67" HD+ LCD, 120Hz | 5,500mAh, 45W | Performance and gaming |
 | Samsung Galaxy F16 5G (4GB + 128GB) | around ₹12,499 | Dimensity 6300 | 6.7" FHD+ AMOLED, 90Hz | 5,000mAh, 25W | Long-term updates |
 | Moto G37 (4GB + 64GB) | around ₹14,499 | Dimensity 6400 | 6.7" HD+ LCD, 120Hz | 5,200mAh, 20W | Clean software, durability |
 
-Prices are the lowest listed prices we found on Flipkart in mid-November 2026, without bank offers. Budget phone prices are changing often this year, so check the live price before you pay.
+Prices are the lowest listed prices on Flipkart or Amazon on December 2, 2026, without bank offers. All four cost the same as in mid-November. Budget phone prices are changing often this year, so check the live price before you pay.
 
 ## 1. POCO M7 Pro 5G: best display and camera
 
@@ -97,13 +101,13 @@ You get Android 16 with Motorola's clean, close-to-stock interface, **stereo spe
 
 There are some clear limits. Storage is only 64GB (UFS 2.2, expandable by microSD), the 5,200mAh battery supports 20W charging but ships with just a 10W charger, and Motorola promises only **one Android upgrade and three years of security updates**. The 50MP camera is a single sensor without OIS.
 
-The Moto G37 Power version adds a 7,000mAh battery and 30W charging, but its listed prices have mostly been above ₹15,000 in recent months, so it doesn't make this list.
+The Moto G37 Power version adds a 7,000mAh battery and 30W charging. Its 4GB + 64GB model has dropped to around **₹14,939 on Amazon** in early December (the 128GB model is around ₹16,999), so if battery life matters more to you than a few hundred rupees, it is worth a look. It sells only on Amazon at that price, so check the seller and the live price first.
 
 **Best for:** people who want simple, clean software, loud speakers and a tough body.
 
 ## Phones just above ₹15,000
 
-If you can stretch your budget by ₹1,500 to ₹2,000, the **Samsung Galaxy A07 5G** (around ₹16,690 on Amazon for 4GB + 128GB) adds a 6,000mAh battery and six years of updates. Above that, our guide on [how to choose a smartphone under ₹20,000](/how-to-choose-a-smartphone-under-20000/) explains which specs are worth paying more for. You can also compare every phone we track on our [phones by budget](/phones-by-budget/) page or take the 4-question [Phone Finder](/phone-finder/) quiz.
+If you can stretch your budget by about ₹3,000, the **Samsung Galaxy A07 5G** adds a 6,000mAh battery and six years of updates, but its price has climbed to around ₹17,949 on Flipkart for 4GB + 128GB, so the Galaxy F16 above is the better value right now. Above that, our guide on [how to choose a smartphone under ₹20,000](/how-to-choose-a-smartphone-under-20000/) explains which specs are worth paying more for. You can also compare every phone we track on our [phones by budget](/phones-by-budget/) page or take the 4-question [Phone Finder](/phone-finder/) quiz.
 
 ## How to choose between them
 
@@ -113,11 +117,11 @@ If you can stretch your budget by ₹1,500 to ₹2,000, the **Samsung Galaxy A07
 </figure>
 
 - **Pick the POCO M7 Pro 5G** if screen quality and photos matter most.
-- **Pick the Infinix Note 50x 5G+** if you play games like BGMI or Free Fire and want the fastest chip.
+- **Pick the Infinix Note 50x 5G+** if you play games like BGMI or Free Fire and want the fastest chip. Long gaming sessions warm up any phone; our [phone overheating fixes](/phone-overheating-fixes/) help.
 - **Pick the Samsung Galaxy F16 5G** if you want the longest software support and the lowest price.
 - **Pick the Moto G37** if you prefer clean Android, stereo speakers and water resistance.
 
-Whichever you buy, [check that the phone is genuine before you accept the delivery](/check-new-phone-genuine-before-accepting-delivery/), especially when a third-party seller is listed.
+Whichever you buy, [check that the phone is genuine before you accept the delivery](/check-new-phone-genuine-before-accepting-delivery/), especially when a third-party seller is listed. After that, [check the phone's warranty status](/check-phone-warranty-status-india/) so you know the warranty started on the right date.
 
 ## Our take
 
@@ -131,4 +135,4 @@ According to me, for buying a phone in this budget you need to give the most pri
 
 ## The bottom line
 
-Under ₹15,000 in November 2026, the **POCO M7 Pro 5G** is the best all-rounder thanks to its AMOLED screen and OIS camera, while the **Infinix Note 50x 5G+** is the one to get for performance. The **Samsung Galaxy F16 5G** is the safest long-term buy at around ₹12,499, and the **Moto G37** suits buyers who want clean software and a tough build. Prices are moving up across the budget segment, so if one of these fits your needs, buying sooner rather than later is likely to save you money.
+Under ₹15,000 in December 2026, the **POCO M7 Pro 5G** is the best all-rounder thanks to its AMOLED screen and OIS camera, while the **Infinix Note 50x 5G+** is the one to get for performance. The **Samsung Galaxy F16 5G** is the safest long-term buy at around ₹12,499, and the **Moto G37** suits buyers who want clean software and a tough build. Prices are moving up across the budget segment, so if one of these fits your needs, buying sooner rather than later is likely to save you money.
