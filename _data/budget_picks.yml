@@ -7,6 +7,7 @@ in:
   - { what: "Phones", price: "₹15,000", url: "/best-phones-under-15000-india/", cat: phones, n: 15000, w: 46 }
   - { what: "Student tablets", price: "₹20,000", url: "/best-tablets-for-students-under-20000/", cat: tablets, n: 20000, w: 53 }
   - { what: "Gaming phones", price: "₹30,000", url: "/best-gaming-phones-under-30000/", cat: gaming, n: 30000, w: 65 }
+  - { what: "Laptops", price: "₹40,000", url: "/best-laptops-under-40000-india/", cat: laptops, n: 40000, w: 76 }
   - { what: "Laptops", price: "₹50,000", url: "/best-laptops-under-50000-india/", cat: laptops, n: 50000, w: 85 }
   - { what: "Gaming laptops", price: "₹70,000", url: "/best-gaming-laptops-under-70000/", cat: laptops, n: 70000, w: 100 }
 us:

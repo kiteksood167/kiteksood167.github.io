@@ -41,4 +41,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           echo "Due: ${{ steps.due.outputs.files }}"
-          gh api -X POST "repos/${{ github.repository }}/pages/builds"
+          # The API sometimes returns an empty body; retry once before failing.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent \
+            || { sleep 20; gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent; }
