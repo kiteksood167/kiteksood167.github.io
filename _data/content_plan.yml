@@ -9,14 +9,6 @@
 # - No Launches or news entries. At most 1 Global entry a week.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# Laptops last got a post on Nov 18. Step below /best-laptops-under-50000-india/; check current Amazon.in/Flipkart prices on the day. Link /laptop-buying-guide-for-college-students/. Owner questions: what he needs in a laptop for coding, what matters most (RAM, SSD, screen, keyboard), mistakes he made.
-- date: 2026-12-02
-  audience: India
-  category: Laptops
-  title: "Best Laptops Under ₹40,000 in India (December 2026)"
-  slug: best-laptops-under-40000-india
-  image: best-laptops-under-40000-india.jpg
-
 # Owner's own long-term use (OnePlus 9RT since January 2022). Mostly his answers: battery, updates, camera, what broke, would he buy OnePlus again. Facts (update policy, launch price) from official/reliable sources. Link /how-to-choose-a-smartphone-under-20000/ and /make-phone-battery-last-longer/.
 - date: 2026-12-04
   audience: India
