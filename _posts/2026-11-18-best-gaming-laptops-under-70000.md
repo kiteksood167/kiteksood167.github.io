@@ -99,8 +99,8 @@ Sellers often list five versions of the same laptop with very different parts. C
 
 If none of the RTX 3050 laptops above is in stock at your price, you have three honest options:
 
-1. **Wait for a sale.** Amazon India has run a Black Friday sale in late November in recent years, but this year's dates weren't announced when we checked. Prices may not fall much while memory is expensive, so set a price alert and don't wait forever.
-2. **Buy a regular laptop for light games.** Laptops with AMD Ryzen chips and built-in Radeon graphics can play older and esports games at low settings. They are a good fit if gaming is occasional and study or work comes first; our [best laptops under ₹50,000](/best-laptops-under-50000-india/) guide covers what that budget buys now.
+1. **Wait for a sale, but not forever.** Prices may not fall much while memory is expensive, so set a price alert on the exact model code and buy when it reaches your number.
+2. **Buy a regular laptop for light games.** Laptops with AMD Ryzen chips and built-in Radeon graphics can play older and esports games at low settings. They are a good fit if gaming is occasional and study or work comes first; our [best laptops under ₹50,000](/best-laptops-under-50000-india/) and [best laptops under ₹40,000](/best-laptops-under-40000-india/) guides cover what those budgets buy now.
 3. **Avoid very old stock.** Some sellers still list 11th and 12th Gen Core laptops with an RTX 2050 near ₹70,000. Those prices made sense in 2023, not now.
 
 Racing and football games also feel better with a gamepad than a keyboard; our guide to the [best gaming controllers for phone and PC](/best-gaming-controllers-india/) covers pads that work with Windows laptops.
