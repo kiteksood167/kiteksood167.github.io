@@ -31,6 +31,7 @@ jobs:
             URLS="\"https://$HOST/phone-finder/\","
           fi
           for f in $FILES; do
+            grep -q "^noindex: true" "$f" && continue
             slug=$(basename "$f" .md | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
             URLS="$URLS\"https://$HOST/$slug/\","
           done
