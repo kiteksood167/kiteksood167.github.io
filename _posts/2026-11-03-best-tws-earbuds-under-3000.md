@@ -33,17 +33,19 @@ sources:
 
 | Earbuds | Price (Nov 2026) | ANC | Total battery (ANC off) | Water resistance | Best for |
 |---|---|---|---|---|---|
-| OnePlus Nord Buds 3 Pro | around ₹2,800 | Up to 49dB | 44 hours | IP55 | Proven all-rounder |
+| OnePlus Nord Buds 3 Pro | out of stock on Amazon.in (Dec 2026) | Up to 49dB | 44 hours | IP55 | Proven all-rounder |
 | Realme Buds T310 | around ₹1,900 | Up to 46dB | 40 hours | IP55 | Best value ANC |
 | CMF Buds Neo | around ₹1,700 | Up to 35dB | 52 hours | IP54 (buds) | Battery and style |
 | OnePlus Nord Buds 3r | around ₹1,750 | No | 54 hours | IP55 | No-ANC budget pick |
-| OnePlus Nord Buds 4 | around ₹2,900 | Up to 52dB | 54 hours | IP55 | Best specs under ₹3,000 |
+| OnePlus Nord Buds 4 | around ₹3,499 (Dec 2026) | Up to 52dB | 54 hours | IP55 | Best specs under ₹3,000 |
 
 Prices are the lowest we found on Amazon.in and Flipkart in November 2026 (rechecked on November 25). Earbud prices move a lot during sales, so check the final price and bank offers before you pay. Battery figures are the brands' own claims.
 
 ## 1. OnePlus Nord Buds 3 Pro: proven all-rounder
 
 The Nord Buds 3 Pro launched at ₹3,299 and now sells for around **₹2,800**. That keeps them one of the safest all-rounders inside a ₹3,000 budget, though the newer Nord Buds 4 (pick 5) now cost only about ₹100 more.
+
+> **Update (5 December 2026):** The Nord Buds 3 Pro are currently out of stock on Amazon.in. Until they are back, the **Realme Buds T310** (pick 2) are the closest ANC alternative under ₹3,000. If you can stretch a little, the **Nord Buds 4** (pick 5) sell for about ₹3,499 on Amazon right now.
 
 OnePlus rates the hybrid ANC at **up to 49dB**, which is enough to cut most bus, metro and fan noise. There's also a transparency mode for when you need to hear announcements. Each bud has a 12.4mm titanium driver and three microphones with AI call noise reduction.
 
@@ -137,4 +139,4 @@ I would happily spend ₹500–1,000 more to choose a trusted brand like OnePlus
 
 ## The bottom line
 
-At November 2026 prices, the **OnePlus Nord Buds 4** at around ₹2,899 are the best TWS earbuds under ₹3,000 on paper, with the strongest ANC and longest battery here. The **OnePlus Nord Buds 3 Pro** at around ₹2,800 remain a solid all-rounder if you find them cheaper. If you want to spend less, the **Realme Buds T310** give you solid ANC for under ₹2,000, while the **CMF Buds Neo** win on battery and style. Skip ANC entirely with the **Nord Buds 3r**.
+The **OnePlus Nord Buds 4** have the strongest ANC and longest battery here, but at about ₹3,499 on Amazon in December 2026 they sit just above a ₹3,000 budget. The **OnePlus Nord Buds 3 Pro** remain a solid all-rounder, but they are out of stock on Amazon.in right now. If you want to spend less, the **Realme Buds T310** give you solid ANC for under ₹2,000, while the **CMF Buds Neo** win on battery and style. Skip ANC entirely with the **Nord Buds 3r**.
