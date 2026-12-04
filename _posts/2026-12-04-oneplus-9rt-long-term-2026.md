@@ -1,17 +1,8 @@
-<!-- OWNER QUESTIONS (send to Kitek in Hinglish, answers go into "## Our take"):
-1. 9RT kab aur kahan se liya tha (Jan 2022, Amazon / OnePlus store?), kitne ka, kaunsa variant (8/128 ya 12/256)? Isse pehle OnePlus 6T tha, 9RT kyun chuna?
-2. Battery: aaj ek full charge kitna chalta hai aapke normal din mein? Shuru mein kitna chalta tha? Battery Health setting mein kuch dikhta hai?
-3. Updates: abhi phone mein kaunsa OxygenOS aur kaunse mahine ka security patch hai? Updates band hone se koi dikkat aayi (banking apps, UPI, koi app support band)?
-4. Speed: coding/kaam, WhatsApp, BGMI ya games ke liye aaj bhi fast lagta hai? Kahin lag ya heating hoti hai?
-5. Camera: aaj bhi theek lagta hai? Kaunsi photos ke liye kaafi hai, kahan kam padta hai?
-6. Kya kharab hua ya ghisa in 5 saalon mein (corners, screen, speaker, fingerprint, charging port, green line)? Koi repair karwaya?
-7. Agle 1 saal aur chalaoge ya badal doge? Agar aaj naya lena ho to kaunsa / kis budget ka?
-8. Kisi dost ko aaj purana 9RT (second-hand) lena ho to kya bologe? OnePlus phir se loge?
--->
 ---
 title: "Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me"
 seo_title: "OnePlus 9RT in 2026: Long-Term Use After Nearly 5 Years"
 description: "I have used a OnePlus 9RT since January 2022. How the battery, speed, camera and updates hold up in 2026, what wore out, and whether an old flagship is still worth keeping."
+date: 2026-12-04 09:40:00 +0530
 category: Phones
 also_in: [Guides]
 tags: [oneplus 9rt, long term review, old flagship, phone updates, battery health, oneplus]
@@ -27,6 +18,7 @@ sources:
     url: "https://www.androidupdatetracker.com/p/oneplus-9rt"
   - name: "The Tech Outlook: OnePlus 9RT OxygenOS 14.0.0.730 with the December 2024 security patch"
     url: "https://www.thetechoutlook.com/news/os/oneplus-9rt-oxygenos-14-update-fixes-offline-time-accuracy-issue-brings-december-2024-patch/"
+  - name: "Owner's own OnePlus 9RT (12GB), used since January 2022: OxygenOS 14.0, 1 January 2026 security patch (checked December 2026)"
 ---
 
 I have been using a OnePlus 9RT since January 2022. That is close to five years with one phone, which is longer than most people keep a phone in India. This post is not a spec review. It is what actually happened to the phone over the years, and what that tells you if you are thinking of keeping an old flagship or buying one second-hand.
@@ -48,15 +40,13 @@ The OnePlus 9RT launched in India on 14 January 2022 at ₹42,999 (8GB/128GB) an
 
 ## Updates: the part that ends first
 
-In India the 9RT shipped with Android 11, even though the Chinese model already had Android 12. It then got Android 12, 13 and finally Android 14 in December 2023. That was its last big Android update. Security patches kept coming after that; the phone got the December 2024 patch with OxygenOS 14.0.0.730.
+In India the 9RT shipped with Android 11, even though the Chinese model already had Android 12. It then got Android 12, 13 and finally Android 14 in December 2023. That was its last big Android update. Security patches kept coming after that: my phone today is on OxygenOS 14.0 with the 1 January 2026 security patch.
 
 For an old phone this matters more than speed. A phone without new security patches still works, but over time some apps (banking apps especially) may ask for a newer Android version.
 
-<!-- OUR TAKE needed: his current OxygenOS version and patch, any app problems -->
-
 ## Battery and charging after five years
 
-Every lithium-ion battery loses capacity with charge cycles. After a few years, the same phone lasts noticeably less than when it was new. The 65W charger helps here: even with a weaker battery, a quick 15–20 minute top-up gets you through the day.
+Every lithium-ion battery loses capacity with charge cycles. After a few years, the same phone lasts a bit less than when it was new. The 65W charger helps here: even with a weaker battery, a quick 15–20 minute top-up gets you through the day.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/oneplus-9rt-long-term-2026-battery.jpg" alt="An older black phone charging on a dark desk with a white fast charger and a red-and-white USB-C cable, green battery icon on the screen" loading="lazy">
@@ -78,8 +68,24 @@ A Snapdragon 888 is still quick for daily apps in 2026. A new phone in the ₹20
 
 ## Our take
 
-<!-- Kitek's answers go here, translated into his simple English after he approves. This is the main part of the post. -->
+I bought my OnePlus 9RT in January 2022 from the Croma store in VR Punjab. It is the 12GB RAM variant and at that time I paid around ₹50,000 for it. Before this I was using a OnePlus 6T and my experience with it was good. So when I had to change my phone, I chose the OnePlus 9RT. I liked its performance and features.
+
+Even today, after a full charge the phone easily lasts the whole day in normal use. If I use the phone more, I charge it once in between. Compared to the start, there is a little difference in battery backup, but right now there is no problem. Its fast charging is also very good, the phone gets full in about 30 minutes.
+
+Right now my phone has OxygenOS 14.0 and the Android security update of 1 January 2026. Till now I have not faced any problem with banking or UPI apps. In daily use also the phone is running fine.
+
+For work and WhatsApp the phone is still good. Apps run smoothly and there is no big lag in normal use. I also play BGMI, but sometimes the phone starts heating while gaming, especially when I play for a long time.
+
+The camera is still fine for normal photos and daily use. For sharing photos on social media also it is good. But if I compare it with the cameras of new phones, low light and night photos can be better.
+
+Till now there has been no big problem in the phone. There was no issue with the screen, speaker, charging port or battery, and I never had to replace the battery. Overall the phone is in good condition and I have no problem using it even now.
+
+If the phone keeps working like this, I can easily use it for one more year. Right now I am in no hurry to change it. If I buy a new phone in future, I will look at some latest OnePlus model only.
+
+Yes, I will recommend the OnePlus 9RT if someone is getting it in good condition at the right price. Just check the battery, the display and the overall condition of the phone before buying. If someone has a bigger budget, I will suggest the new OnePlus models. My own experience with OnePlus has been good, so in future also I would like to buy OnePlus only.
+
+**Related reading:** [How to Choose a Smartphone Under ₹20,000](/how-to-choose-a-smartphone-under-20000/) · [Make Your Phone Battery Last Longer](/make-phone-battery-last-longer/)
 
 ## The bottom line
 
-The OnePlus 9RT shows what a good flagship can do over the long run: the speed and screen hold up, while the battery and the update support are the first things to age. Keep an old flagship if it still does what you need and the battery is fine or can be replaced. Change it when apps stop supporting it or the battery can't get you through a day.
+The OnePlus 9RT shows what a good flagship can do over the long run: after nearly five years it still lasts a full day, charges in about 30 minutes and runs daily apps smoothly. Big Android updates stopped at Android 14, and long gaming sessions make it warm. Keep an old flagship if it still does what you need and the battery is fine or can be replaced. Change it when apps stop supporting it or the battery can't get you through a day.
