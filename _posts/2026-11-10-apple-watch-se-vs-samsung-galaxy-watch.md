@@ -67,6 +67,11 @@ On health, the SE 3 adds sleep scores, sleep apnea notifications and wrist tempe
 
 What it leaves out: there's no ECG app, no blood oxygen reading and no hypertension alerts. Those are reserved for the Series and Ultra models. Battery life of 18 hours means most people will charge it every day.
 
+<figure class="inline-figure">
+  <img width="1200" height="900" src="/assets/images/apple-watch-se-2nd-gen-photo.jpg" alt="An Apple Watch SE 2nd generation with a blue sport band lying on a wooden table" loading="lazy">
+  <figcaption>Apple Watch SE (2nd generation), the model before the SE 3. The design is almost the same. Photo: <a href="https://commons.wikimedia.org/wiki/File:Watch_SE_(2nd_generation).jpg" rel="nofollow noopener">茅野ふたば / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>, cropped.</figcaption>
+</figure>
+
 ## Samsung Galaxy Watch 8: what you get
 
 The Galaxy Watch 8 is Samsung's thinnest regular Galaxy Watch, about 11% slimmer than the Watch 7. Its biggest hardware edge over the SE 3 is the screen: it peaks at 3,000 nits, so it's easier to read in bright sun, and it's covered by sapphire crystal, which resists scratches better than the SE 3's Ion-X glass.
@@ -80,6 +85,11 @@ The catch is that some of the best health features are Samsung-phone only. Samsu
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/smartwatch-phone-sleep-data-bedside.jpg" alt="A smartwatch showing heart rate and a phone showing sleep data side by side on a bedside table under a lamp" loading="lazy">
   <figcaption>Illustration</figcaption>
+</figure>
+
+<figure class="inline-figure">
+  <img width="1200" height="711" src="/assets/images/samsung-galaxy-watch-photo.jpg" alt="A black round Samsung Galaxy Watch with a rotating bezel sitting on its wireless charging dock" loading="lazy">
+  <figcaption>An earlier Samsung Galaxy Watch on its charging dock. Newer Galaxy Watch models keep the round design. Photo: <a href="https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch_(5).jpg" rel="nofollow noopener">Dinkun Chen / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
 ## Which one should you buy?

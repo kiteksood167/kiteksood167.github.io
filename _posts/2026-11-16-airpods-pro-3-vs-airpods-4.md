@@ -39,6 +39,11 @@ Apple announced AirPods 5 on September 9, 2026. Both versions of AirPods 5 come 
 
 That makes AirPods 4 hard to recommend at anything close to full price. Some retailers still have stock: in early November, MacRumors' price tracker showed AirPods 4 with ANC at around $145 at B&H, and Macworld listed it at £109 on Amazon UK (marked as discontinued). If you see it for well under $129 (or £119), it's still a decent pair of open-fit earbuds. Otherwise, AirPods 5 is the better buy.
 
+<figure class="inline-figure">
+  <img width="1200" height="900" src="/assets/images/airpods-4-airpods-pro-2-photo.jpg" alt="AirPods 4 and AirPods Pro 2 with their charging cases side by side on a store display" loading="lazy">
+  <figcaption>AirPods 4 (left) and AirPods Pro 2 (right) on a store display. AirPods Pro 3 look very similar to the Pro 2. Photo: <a href="https://commons.wikimedia.org/wiki/File:AirPods_4_and_AirPods_Pro_2.jpg" rel="nofollow noopener">茅野ふたば / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
+
 ## Specs side by side
 
 | | AirPods Pro 3 | AirPods 5 | AirPods 4 with ANC |

@@ -1319,3 +1319,29 @@
   about: backs of two phones side by side on a dark desk, a worn black phone with a rectangular camera bump and a newer grey phone with a round camera module, green and orange neon light
   credit: ""
   used_by: oneplus-9rt-long-term-2026
+
+# Real photos from Wikimedia Commons (CC BY-SA 4.0, credited in each figcaption)
+- file: kindle-paperwhite-photo.jpg
+  about: Kindle Paperwhite (11th gen) with grey cover, real photo
+  credit: "Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:2023_Amazon_Kindle_Paperwhite_(1).jpg"
+  used_by: which-kindle-to-buy-2026
+- file: echo-dot-5th-gen-photo.jpg
+  about: Echo Dot 5th Gen with Clock showing Hello, real photo
+  credit: "TaurusEmerald / Wikimedia Commons, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_5th_Generation_With_Clock.jpg"
+  used_by: echo-dot-vs-echo-pop
+- file: airpods-4-airpods-pro-2-photo.jpg
+  about: AirPods 4 and AirPods Pro 2 on a store display, real photo
+  credit: "茅野ふたば / Wikimedia Commons, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:AirPods_4_and_AirPods_Pro_2.jpg"
+  used_by: airpods-pro-3-vs-airpods-4
+- file: apple-watch-se-2nd-gen-photo.jpg
+  about: Apple Watch SE 2nd gen with blue band on wooden table, real photo (cropped)
+  credit: "茅野ふたば / Wikimedia Commons, CC BY-SA 4.0, cropped - https://commons.wikimedia.org/wiki/File:Watch_SE_(2nd_generation).jpg"
+  used_by: apple-watch-se-vs-samsung-galaxy-watch
+- file: samsung-galaxy-watch-photo.jpg
+  about: Samsung Galaxy Watch (2018) on charging dock, real photo
+  credit: "Dinkun Chen / Wikimedia Commons, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch_(5).jpg"
+  used_by: apple-watch-se-vs-samsung-galaxy-watch
+- file: power-bank-charging-phone-photo.jpg
+  about: white power bank charging an HTC phone at 100 percent, real photo
+  credit: "Mk2010 / Wikimedia Commons, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Charging_a_smartphone_with_a_USB_power_bank.jpg"
+  used_by: best-power-banks-india

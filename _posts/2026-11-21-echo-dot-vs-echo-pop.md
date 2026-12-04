@@ -102,6 +102,11 @@ For a few hundred rupees more, you get fuller sound, a temperature sensor and mo
 
 {% include buy.html name="Amazon Echo Dot (5th Gen)" query="Amazon Echo Dot 5th Gen smart speaker" note="Around ₹5,000 to ₹5,499; fuller sound, temperature sensor" %}
 
+<figure class="inline-figure">
+  <img width="1200" height="1103" src="/assets/images/echo-dot-5th-gen-photo.jpg" alt="A grey Echo Dot 5th Gen with Clock smart speaker showing the word Hello on its LED display" loading="lazy">
+  <figcaption>The Echo Dot (5th Gen) with Clock. Photo: <a href="https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_5th_Generation_With_Clock.jpg" rel="nofollow noopener">TaurusEmerald / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
+
 ### Echo Dot Max: if you want much better sound
 
 If neither small speaker sounds big enough, the Echo Dot Max launched in India in May 2026 at ₹10,999. It has a separate 2.5-inch woofer and 0.8-inch tweeter, Wi-Fi 6E, and a built-in smart home hub with Zigbee, Thread and Matter. It costs about twice as much, so only consider it if music matters more than price.

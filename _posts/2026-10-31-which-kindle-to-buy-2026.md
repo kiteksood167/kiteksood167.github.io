@@ -71,6 +71,11 @@ The **Signature Edition** (about $250) adds 32GB of storage, an aluminum back, a
   <figcaption>Illustration</figcaption>
 </figure>
 
+<figure class="inline-figure">
+  <img width="1200" height="849" src="/assets/images/kindle-paperwhite-photo.jpg" alt="A Kindle Paperwhite e-reader with its home screen on, next to its open grey cover" loading="lazy">
+  <figcaption>An earlier Kindle Paperwhite (11th gen) in its cover. Photo: <a href="https://commons.wikimedia.org/wiki/File:2023_Amazon_Kindle_Paperwhite_(1).jpg" rel="nofollow noopener">Jacek Halicki / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
+
 ## Kindle Colorsoft (7-inch): color, at a price
 
 The Colorsoft is a Paperwhite with a color E Ink screen. Book covers, comics, children's books and highlights show up in color, and it has a warm light, IPX8 waterproofing and a dark mode. Amazon says the 2026 version has a redesigned display with edge-to-edge color and better clarity.

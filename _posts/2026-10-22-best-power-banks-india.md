@@ -47,6 +47,11 @@ Remember that the mAh on the box is measured at the battery's internal voltage. 
   <figcaption>Illustration</figcaption>
 </figure>
 
+<figure class="inline-figure">
+  <img width="1200" height="850" src="/assets/images/power-bank-charging-phone-photo.jpg" alt="A white power bank charging a smartphone over a USB cable, the phone screen showing 100 percent" loading="lazy">
+  <figcaption>A power bank charging a phone over USB. Photo: <a href="https://commons.wikimedia.org/wiki/File:Charging_a_smartphone_with_a_USB_power_bank.jpg" rel="nofollow noopener">Mk2010 / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
+
 ## Step 2: Match the watts to your device
 
 Watts decide how fast a power bank charges your phone. Most phones under ₹30,000 charge fast at 18–33W from a power bank that supports USB Power Delivery (PD) or PPS. A higher-watt bank won't hurt your phone, as the phone only takes what it can handle, but you won't gain speed either.
