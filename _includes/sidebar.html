@@ -26,7 +26,7 @@
     <p class="sb-label">Popular guides</p>
     <ol class="sb-list">
       {% if reg == 'us' %}{% assign pop = "black-friday-2026-tech-deals-how-to-spot-real-discount,airpods-pro-3-vs-airpods-4,best-65-inch-tv-2026,best-noise-cancelling-headphones-under-100,best-robot-vacuums-under-300" | split: ',' %}
-      {% else %}{% assign pop = "how-to-choose-a-smartphone-under-20000,best-tws-earbuds-under-3000,best-laptops-under-50000-india,best-43-inch-smart-tv-india,neckband-vs-tws-earbuds" | split: ',' %}{% endif %}
+      {% else %}{% assign pop = "best-phones-under-20000-india,best-tws-earbuds-under-3000,best-laptops-under-50000-india,best-43-inch-smart-tv-india,neckband-vs-tws-earbuds" | split: ',' %}{% endif %}
       {% assign n = 0 %}
       {% for s in pop %}{% assign u = '/' | append: s | append: '/' %}{% if u != page.url %}{% assign hit = site.posts | where: 'url', u | first %}{% if hit and n < 4 %}{% assign n = n | plus: 1 %}<li><a href="{{ hit.url | relative_url }}">{{ hit.seo_title | default: hit.title }}</a></li>{% endif %}{% endif %}{% endfor %}
     </ol>

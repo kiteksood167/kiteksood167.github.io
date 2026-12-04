@@ -114,7 +114,7 @@ It was a 4G phone and 5G phones had come in the market, so I sold it.
 
 If someone is thinking to take a POCO phone today, I will tell him to first see the reviews of the phone. In POCO you can get good performance, but camera, battery and software also should be checked. Don't take a phone only by seeing the processor.
 
-**Related reading:** [How to Choose a Smartphone Under ₹20,000: 7 Specs That Actually Matter](/how-to-choose-a-smartphone-under-20000/) · [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Upcoming Phones Launching in India in November 2026: What's Confirmed](/upcoming-phones-launching-india-november-2026/)
+**Related reading:** [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Upcoming Phones Launching in India in November 2026: What's Confirmed](/upcoming-phones-launching-india-november-2026/)
 
 ## The bottom line
 

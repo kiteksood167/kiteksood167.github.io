@@ -96,7 +96,7 @@ Close rivals in India will include:
 
 {% include buy.html name="OPPO Find X10" query="OPPO Find X10" note="Now on sale in India; check the latest price" %}
 
-**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [How to Choose a Smartphone Under ₹20,000: 7 Specs That Actually Matter](/how-to-choose-a-smartphone-under-20000/) · [OnePlus ColorOS 17 Update Rolls Out in India: Which Phones Get It and When](/oneplus-coloros-17-update-india-schedule/)
+**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [OnePlus ColorOS 17 Update Rolls Out in India: Which Phones Get It and When](/oneplus-coloros-17-update-india-schedule/)
 
 ## The bottom line
 

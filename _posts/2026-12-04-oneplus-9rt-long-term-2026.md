@@ -64,7 +64,7 @@ A Snapdragon 888 is still quick for daily apps in 2026. A new phone in the ₹20
   <figcaption>Illustration</figcaption>
 </figure>
 
-> **Tip:** Buying a used 9RT or any old flagship? Check the battery health, check that the latest available update is installed, and look for green or pink lines on the screen before you pay. Our [guide to choosing a phone under ₹20,000](/how-to-choose-a-smartphone-under-20000/) helps if you are comparing it with a new phone.
+> **Tip:** Buying a used 9RT or any old flagship? Check the battery health, check that the latest available update is installed, and look for green or pink lines on the screen before you pay. Our [guide to choosing a phone under ₹20,000](/best-phones-under-20000-india/#what-to-check) helps if you are comparing it with a new phone.
 
 ## Our take
 
@@ -84,7 +84,7 @@ If the phone keeps working like this, I can easily use it for one more year. Rig
 
 Yes, I will recommend the OnePlus 9RT if someone is getting it in good condition at the right price. Just check the battery, the display and the overall condition of the phone before buying. If someone has a bigger budget, I will suggest the new OnePlus models. My own experience with OnePlus has been good, so in future also I would like to buy OnePlus only.
 
-**Related reading:** [How to Choose a Smartphone Under ₹20,000](/how-to-choose-a-smartphone-under-20000/) · [Make Your Phone Battery Last Longer](/make-phone-battery-last-longer/)
+**Related reading:** [How to Choose a Smartphone Under ₹20,000](/best-phones-under-20000-india/#what-to-check) · [Make Your Phone Battery Last Longer](/make-phone-battery-last-longer/)
 
 ## The bottom line
 

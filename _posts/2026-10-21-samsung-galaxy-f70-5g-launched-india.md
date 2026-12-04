@@ -82,7 +82,7 @@ For more phones at this price, from Samsung and other brands, see our list of th
 
 {% include buy.html name="Samsung Galaxy F70 5G" query="Samsung Galaxy F70 5G" note="From ₹19,999; on sale since October 20" %}
 
-**Related reading:** [How to Choose a Smartphone Under ₹20,000: 7 Specs That Actually Matter](/how-to-choose-a-smartphone-under-20000/) · [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Poco X8s Launched: Price, Specs and India Launch — What We Know](/poco-x8s-launched-price-specs-india-launch/)
+**Related reading:** [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Poco X8s Launched: Price, Specs and India Launch — What We Know](/poco-x8s-launched-price-specs-india-launch/)
 
 ## The bottom line
 

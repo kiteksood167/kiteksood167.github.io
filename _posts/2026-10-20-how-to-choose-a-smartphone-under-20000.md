@@ -6,6 +6,8 @@ date: 2026-10-20 00:15:00 +0530
 last_modified_at: 2026-11-25 19:05:00 +0530
 image: /assets/images/modern-smartphones-rear-cameras.jpg
 image_alt: "Four modern smartphones lying side by side, showing their rear camera designs"
+noindex: true
+sitemap: false
 category: Phones
 also_in: [Guides]
 tags: [smartphones, budget phones, buying guide]
@@ -22,6 +24,8 @@ The ₹15,000–₹20,000 segment is the most crowded part of the Indian phone m
 This guide explains the seven things that actually decide how a budget phone feels after one year, not just on day one.
 
 <!--more-->
+
+> **This guide has moved.** Its checklist is now part of our updated [Best Phones Under ₹20,000 in India](/best-phones-under-20000-india/#what-to-check), together with current picks and prices.
 
 ## 1. The processor decides almost everything
 

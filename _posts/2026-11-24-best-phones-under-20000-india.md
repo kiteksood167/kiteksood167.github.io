@@ -2,6 +2,8 @@
 title: "Best Phones Under ₹20,000 in India (November 2026)"
 description: "The best phones under ₹20,000 in India right now from Ai+, Samsung and Motorola, with chip, display, battery, updates and real Flipkart and Amazon prices."
 date: 2026-11-24 08:49:00 +0530
+last_modified_at: 2026-12-05 01:45:00 +0530
+update_note: "Added what to check before you buy (merged from our older phone-buying guide)."
 category: Phones
 also_in: [Guides]
 tags: [phones under 20000, budget phones, 5G phones, Ai+ Nova 2 Pro 5G, Samsung Galaxy M17 5G, Moto G37 Power, buying guide]
@@ -92,13 +94,27 @@ The trade-offs: the screen is HD+, not Full HD+, and the Dimensity 6400 is a bas
 
 **One warning:** on Flipkart we found a "4GB" Moto G Max for ₹19,499 from a third-party seller. Motorola launched the G Max at ₹27,999 for 6GB + 128GB, so treat listings like this carefully, buy from the brand's own store or a trusted seller, and [check that the phone is genuine before you accept the delivery](/check-new-phone-genuine-before-accepting-delivery/).
 
+## What to check before you buy a phone under ₹20,000 {#what-to-check}
+
+This budget is the most crowded part of the Indian phone market, and the biggest numbers on the box are often the ones that matter least. These seven things decide how a phone feels after a year, not just on day one.
+
+1. **Processor.** The chip decides speed, gaming, camera processing and battery life. Search the exact chip name plus "AnTuTu score" and compare your shortlist. Avoid a three-year-old chip sold under a new name.
+2. **Real RAM.** 8GB is the sweet spot. Ignore "8GB + 8GB" claims: the second number is storage pretending to be RAM.
+3. **Storage type.** Buy at least 128GB, and check the type: UFS 3.1 or newer is fast, UFS 2.2 is fine, eMMC is slow and worth avoiding.
+4. **Display.** A 120Hz AMOLED panel is common now. If you use the phone outdoors a lot, look for a high peak brightness in nits.
+5. **Cameras.** A good 50MP main sensor with **OIS** beats a 200MP camera with a small sensor. 2MP macro and depth lenses add almost nothing.
+6. **Updates.** Check how many years of Android and security updates the brand promises, and how much bloatware it ships with.
+7. **Battery and charger.** 5,000mAh or more with 33W to 67W charging is plenty. Check whether the charger is in the box; buying one separately adds ₹1,000 to ₹2,000.
+
+> **Before you click "Buy":** check the chip benchmark, real RAM, UFS storage, AMOLED + 120Hz, OIS on the main camera, the years of updates promised, and whether the charger is included. Bank and exchange offers during sales can also cut ₹1,000 to ₹3,000.
+
 ## How to choose between them
 
 - **Pick the Ai+ Nova 2 Pro 5G** if speed and gaming matter most.
 - **Pick the Samsung Galaxy M17 5G** if you want the best screen, OIS camera and the longest updates.
 - **Pick the Moto G37 Power** if battery life and clean software matter more than speed.
 
-Not sure which specs matter? Our guide on [how to choose a smartphone under ₹20,000](/how-to-choose-a-smartphone-under-20000/) explains them in simple words. You can also compare every phone we track on our [phones by budget](/phones-by-budget/) page or take the 4-question [Phone Finder](/phone-finder/) quiz.
+Not sure which specs matter? See [what to check before you buy](#what-to-check) above. You can also compare every phone we track on our [phones by budget](/phones-by-budget/) page or take the 4-question [Phone Finder](/phone-finder/) quiz.
 
 ## Our take
 
@@ -108,7 +124,17 @@ Phone prices have already increased quite a lot. If my old phone is running fine
 
 Before taking a new brand, I will think a little. Phones of brands like Samsung and Motorola I have already seen being used, so trusting them is easy. Ai+ is a new brand, the phone can be good, but first I will see its reviews and people's experience, then I will think of taking it.
 
-**Related reading:** [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/) · [How to Choose a Smartphone Under ₹20,000: 7 Specs That Actually Matter](/how-to-choose-a-smartphone-under-20000/)
+While taking Redmi Note 4 and POCO, I used to see the price and features. At that time in less price good processor and battery were getting, that's why these phones were liked a lot.
+
+In these phones the good thing was that in less price quite a lot was getting. But later in things like battery and updates, problem also used to come. Every phone does not run properly for long time.
+
+In a phone of ₹20,000, first of all I will see processor and battery. Camera also should be good, but for me the phone running properly daily is more important. Updates also I will see, that till how much time they will get.
+
+Yes, if I have to suggest phone to some friend, then according to his budget and use only I will tell. Everybody has no need of taking costly phone. First it should be seen that what work has to be taken from the phone.
+
+According to me, while taking budget phone, people see only camera or processor. Battery, updates and how the phone will be in daily use, this also should be seen. Taking phone only by seeing features, later it can be wrong decision.
+
+**Related reading:** [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/)
 
 ## The bottom line
 
