@@ -96,11 +96,11 @@ There's no ANC, but you get 12.4mm titanium-coated drivers, a 47ms game mode, Bl
 
 ## 5. OnePlus Nord Buds 4: best specs under ₹3,000
 
-The Nord Buds 4 launched in June at ₹3,299 (₹3,099 introductory price). They now sell for around **₹2,899 on Amazon (November 2026)**, so they fit inside a ₹3,000 budget and cost only about ₹100 more than the Nord Buds 3 Pro.
+The Nord Buds 4 launched in June at ₹3,299 (₹3,099 introductory price). They sold for around ₹2,899 in November 2026, but in December 2026 Amazon lists them at about **₹3,499**, a little above a ₹3,000 budget. Watch for a drop back under ₹3,000 during sales.
 
 On paper they're the best buds in this list. OnePlus rates the ANC at **up to 52dB**, and battery at up to 13 hours per bud and **54 hours with the case** with ANC off (27 hours with ANC on). A 10-minute charge gives up to 11 hours. You also get Bluetooth 6.1, dual-device connection, six mics, a 47ms game mode and IP55.
 
-**Best for:** anyone who wants the strongest ANC and newest Bluetooth in this budget. At today's prices, they are the better buy over the Nord Buds 3 Pro unless the 3 Pro drops further.
+**Best for:** anyone who wants the strongest ANC and newest Bluetooth in this budget. If you can spend about ₹500 more, they are the better buy here.
 
 If you can stretch to about ₹3,700 to ₹4,000, the newer **OnePlus Nord Buds 4 Pro** (launched in March at ₹3,999) raise the ANC rating to up to 55dB with a similar 54-hour battery claim. For most people, though, the regular Nord Buds 4 are enough.
 
