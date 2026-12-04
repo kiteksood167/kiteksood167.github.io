@@ -150,7 +150,9 @@
     if (!bar) return;
     function fit() { bar.classList.toggle('is-scroll', bar.scrollWidth > bar.clientWidth + 2); }
     fit(); window.addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit);
-    if (a && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2;
+    /* Jump instantly (no smooth animation): an animated scroll during page load stopped Chrome from
+       recording LCP on Laptops/Gaming/etc. pages (PageSpeed showed NO_LCP). */
+    if (a && bar.scrollWidth > bar.clientWidth) { bar.style.scrollBehavior = 'auto'; bar.scrollLeft = a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2; bar.style.scrollBehavior = ''; }
   })();
   (function () {
     var btn = document.querySelector('.menu-btn'), panel = document.getElementById('mnav');
