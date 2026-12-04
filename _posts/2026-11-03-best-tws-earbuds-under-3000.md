@@ -2,7 +2,7 @@
 title: "Best TWS Earbuds Under ₹3,000 in India (2026)"
 description: "The best TWS earbuds under ₹3,000 in India right now, from OnePlus, Realme and CMF, with ANC, battery life and current prices compared."
 date: 2026-11-03 08:49:00 +0530
-last_modified_at: 2026-11-25 08:56:00 +0530
+last_modified_at: 2026-12-05 01:20:00 +0530
 update_note: "Nord Buds 3 Pro are out of stock on Amazon.in; Nord Buds 4 now cost about ₹3,499."
 image: /assets/images/best-tws-earbuds-under-3000.jpg
 image_alt: "Five pairs of wireless earbuds in black, white, light blue, mint green and navy charging cases lined up on a dark grey table"
