@@ -3,7 +3,7 @@ title: "Best TWS Earbuds Under ₹3,000 in India (2026)"
 description: "The best TWS earbuds under ₹3,000 in India right now, from OnePlus, Realme and CMF, with ANC, battery life and current prices compared."
 date: 2026-11-03 08:49:00 +0530
 last_modified_at: 2026-11-25 08:56:00 +0530
-update_note: "OnePlus Nord Buds 4 now sells for around ₹2,899, inside the ₹3,000 budget; CMF Buds Neo is down to ₹1,699."
+update_note: "Nord Buds 3 Pro are out of stock on Amazon.in; Nord Buds 4 now cost about ₹3,499."
 image: /assets/images/best-tws-earbuds-under-3000.jpg
 image_alt: "Five pairs of wireless earbuds in black, white, light blue, mint green and navy charging cases lined up on a dark grey table"
 image_credit: "Illustration, not the actual products"
@@ -43,7 +43,7 @@ Prices are the lowest we found on Amazon.in and Flipkart in November 2026 (reche
 
 ## 1. OnePlus Nord Buds 3 Pro: proven all-rounder
 
-The Nord Buds 3 Pro launched at ₹3,299 and now sells for around **₹2,800**. That keeps them one of the safest all-rounders inside a ₹3,000 budget, though the newer Nord Buds 4 (pick 5) now cost only about ₹100 more.
+The Nord Buds 3 Pro launched at ₹3,299 and sold for around ₹2,800 in November 2026, which made them one of the safest all-rounders inside a ₹3,000 budget.
 
 > **Update (5 December 2026):** The Nord Buds 3 Pro are currently out of stock on Amazon.in. Until they are back, the **Realme Buds T310** (pick 2) are the closest ANC alternative under ₹3,000. If you can stretch a little, the **Nord Buds 4** (pick 5) sell for about ₹3,499 on Amazon right now.
 
