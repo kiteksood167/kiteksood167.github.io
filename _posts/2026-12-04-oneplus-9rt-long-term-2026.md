@@ -1,7 +1,7 @@
 ---
 title: "Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me"
 seo_title: "OnePlus 9RT in 2026: Long-Term Use After Nearly 5 Years"
-description: "I have used a OnePlus 9RT since January 2022. How the battery, speed, camera and updates hold up in 2026, what wore out, and whether an old flagship is still worth keeping."
+description: "I have used a OnePlus 9RT since January 2022. How its battery, speed, camera and updates hold up in 2026, and if an old flagship is still worth keeping."
 date: 2026-12-04 09:40:00 +0530
 category: Phones
 also_in: [Guides]
