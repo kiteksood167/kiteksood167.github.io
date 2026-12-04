@@ -200,6 +200,7 @@
         <p class="f-head">Explore</p>
         <ul class="f-list">
           <li><a href="{{ '/phone-finder/' | relative_url }}">Phone Finder quiz</a></li>
+          {% if site.amazon_storefront %}<li><a href="{{ site.amazon_storefront }}" rel="sponsored noopener" target="_blank">Our Amazon picks</a></li>{% endif %}
           <li><a href="{{ '/phones-by-budget/' | relative_url }}">Phones by budget</a></li>
           <li><a href="{{ '/updates/' | relative_url }}">Recent updates</a></li>
           <li><a href="{{ '/about/' | relative_url }}">About</a></li>

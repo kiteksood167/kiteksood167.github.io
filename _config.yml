@@ -32,6 +32,7 @@ amazon_tags_social:                       # Amazon.in tracking IDs used when the
   instagram: "gadgetgyaan-insta-21"
   pinterest: "gadgetgyaan-pinterest-21"
 flipkart_affid: "kiteksood"          # <-- Flipkart Affiliate ID (affid); adds a Flipkart button to India buy boxes
+amazon_storefront: "https://www.amazon.in/shop/gadgetgyaan00"   # Amazon.in Storefront (Idea Lists)
 amazon_tag_us: "gadgetgyaan-20"           # <-- Amazon.com Associates tag for Global posts, e.g. "gadgetgyaan-20"
 
 # Categories shown in the menu
