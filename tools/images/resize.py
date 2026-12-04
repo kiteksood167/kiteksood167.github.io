@@ -24,6 +24,9 @@ def fit(src, w, h):
 
 def save(im, path, q):
     im.save(path, quality=q, optimize=True, progressive=True); print("saved", path)
+    if "/thumbs/" in path or "/md/" in path or "/sm/" in path or kind == "cover":
+        # WebP copy for covers (served via <picture>, ~35-45% smaller than JPEG)
+        im.convert("RGB").save(path[:-4] + ".webp", "WEBP", quality=78, method=6); print("saved", path[:-4] + ".webp")
 
 if len(sys.argv) != 4 or sys.argv[1] not in ("cover", "inline"):
     sys.exit(__doc__)

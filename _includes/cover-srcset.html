@@ -1,8 +1,13 @@
-{%- comment -%}srcset for a post cover: 720w thumb and 1080w md copies when they exist, plus the full 1600w file.{%- endcomment -%}
-{%- assign t = include.src | replace: '/assets/images/', '/assets/images/thumbs/' -%}
-{%- assign m = include.src | replace: '/assets/images/', '/assets/images/md/' -%}
+{%- comment -%}srcset for a post cover: 720w thumb and 1080w md copies when they exist, plus the full 1600w file.
+  Pass webp=true for the .webp copies (made by tools/images/resize.py); returns empty if the full .webp is missing.{%- endcomment -%}
+{%- assign _src = include.src -%}
+{%- if include.webp -%}{%- assign _src = include.src | replace: '.jpg', '.webp' -%}{%- assign _fw = site.static_files | where: "path", _src -%}{%- if _fw.size == 0 -%}{%- assign _src = nil -%}{%- endif -%}{%- endif -%}
+{%- if _src -%}
+{%- assign t = _src | replace: '/assets/images/', '/assets/images/thumbs/' -%}
+{%- assign m = _src | replace: '/assets/images/', '/assets/images/md/' -%}
 {%- assign th = site.static_files | where: "path", t -%}
 {%- assign mh = site.static_files | where: "path", m -%}
 {%- if th.size > 0 %}{{ t | relative_url }} 720w, {% endif -%}
 {%- if mh.size > 0 %}{{ m | relative_url }} 1080w, {% endif -%}
-{{ include.src | relative_url }} 1600w
+{{ _src | relative_url }} 1600w
+{%- endif -%}
