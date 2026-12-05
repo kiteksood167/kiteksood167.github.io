@@ -7,8 +7,8 @@ category: Global
 also_in: [Laptops]
 affiliate: true
 image: /assets/images/macbook-neo-vs-macbook-air-m5.jpg
-image_alt: "Two thin aluminium laptops side by side on a dark desk, one smaller in a bright colour and one silver, with green and orange neon light"
-image_credit: "Illustration, not the actual products"
+image_alt: "MacBook Neo laptops in indigo, citrus, blush and silver on display tables in an Apple Store"
+image_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:MacBook_Neo_grouping.jpg" rel="nofollow noopener">Seasider53 / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow noopener">CC BY 4.0</a>'
 tags: [macbook neo, macbook air m5, apple, laptops, comparison, usa, uk]
 sources:
   - name: "TechRepublic: MacBook Neo vs MacBook Air M5, what does $600 more buy?"
@@ -26,6 +26,7 @@ sources:
 GadgetGyaan's founder, Kitek, has used a MacBook Pro M1 with 8GB RAM and 256GB storage for about two years for WordPress development and coding, and his own take is further down. Apple now sells two everyday MacBooks that look almost the same from across the room: the **MacBook Neo** with an iPhone-class A18 Pro chip, and the **MacBook Air** with the M5 chip. After Apple's June 2026 price rise, the Neo lists at $699 and the 13-inch Air at $1,299, so the real question is simple: is the Air worth about $600 more?
 
 <!--more-->
+
 
 ## Quick comparison
 
@@ -50,6 +51,11 @@ For browsing, documents, streaming and school work, both feel quick. The gap sho
 The bigger long-term issue is memory. The Neo has 8GB and it can't be upgraded. That's fine for light use today, but 16GB on the Air gives you more room for many browser tabs, Apple Intelligence features and the next few years of macOS updates.
 
 ## What you give up on the Neo
+
+<figure class="inline-figure">
+  <img width="1200" height="675" src="/assets/images/macbook-air-m5-sky-blue-photo.jpg" alt="A 13-inch MacBook Air M5 in Sky Blue on a store table, with the Touch ID key at the top right of the keyboard and the MagSafe cable plugged in" loading="lazy">
+  <figcaption>The 13-inch MacBook Air M5 in Sky Blue, with Touch ID and MagSafe. Photo: <a href="https://commons.wikimedia.org/wiki/File:M5_Macbook_Air_13_Sky_Blue_model.jpg" rel="nofollow noopener">Kyu3a / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow noopener">CC BY-SA 4.0</a>.</figcaption>
+</figure>
 
 - **No backlit keyboard**, which matters if you type in dim rooms.
 - **Touch ID costs extra**: it's only on the $799 512GB model.
