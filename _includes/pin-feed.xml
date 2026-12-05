@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>{{ site.title }} – {{ include.title | xml_escape }}</title>
@@ -13,7 +13,7 @@
   {%- endcomment -%}
   {% assign cats = include.cats | split: "," %}
   {% assign n = 0 %}
-  {% for post in site.posts %}
+  {% for post in live_posts %}
     {% break %}
     {% if n >= 25 %}{% break %}{% endif %}
     {% unless post.image %}{% continue %}{% endunless %}

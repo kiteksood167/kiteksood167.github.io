@@ -1,9 +1,9 @@
 ---
 layout: default
 ---
-{%- comment -%} A post shows here if this is its main `category` or if it lists this category in `also_in`. {%- endcomment -%}
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}{%- comment -%} A post shows here if this is its main `category` or if it lists this category in `also_in`. {%- endcomment -%}
 {% assign count = 0 %}
-{% capture cards %}{% for p in site.posts %}{% if p.category == page.category or p.also_in contains page.category %}{% assign count = count | plus: 1 %}{% include card.html post=p %}{% endif %}{% endfor %}{% endcapture %}
+{% capture cards %}{% for p in live_posts %}{% if p.category == page.category or p.also_in contains page.category %}{% assign count = count | plus: 1 %}{% include card.html post=p %}{% endif %}{% endfor %}{% endcapture %}
 <section class="cat-header cat-{{ page.category | slugify }}">
   <div class="wrap">
     <p class="eyebrow">Category</p>

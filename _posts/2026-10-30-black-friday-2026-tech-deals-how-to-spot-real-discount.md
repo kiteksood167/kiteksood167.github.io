@@ -5,6 +5,7 @@ description: "Black Friday 2026 is on November 27. Most 'deals' aren't the lowes
 date: 2026-10-30 20:52:00 +0530
 last_modified_at: 2026-11-26 12:55:00 +0530
 noindex: true
+redirect_to: "https://thegadgetgyaan.com/diwali-gadget-buying-tips/#black-friday"
 sitemap: false
 category: Global
 also_in: [Guides]

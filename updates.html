@@ -4,8 +4,8 @@ title: Recent updates
 description: "Posts on GadgetGyaan that were updated in the last 30 days with new prices, sale dates or other changes."
 permalink: /updates/
 ---
-{%- assign now_s = site.time | date: '%s' | plus: 0 -%}
-{%- assign ups = site.posts | where_exp: "p", "p.last_modified_at" | sort: "last_modified_at" | reverse -%}
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}{%- assign now_s = site.time | date: '%s' | plus: 0 -%}
+{%- assign ups = live_posts | where_exp: "p", "p.last_modified_at" | sort: "last_modified_at" | reverse -%}
 <p class="lede">When prices, sale dates or other facts change, we update the post. Here's everything we've updated in the last 30 days, newest first.</p>
 <ul class="updates-list">
 {%- assign n = 0 -%}

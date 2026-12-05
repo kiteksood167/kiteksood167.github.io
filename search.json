@@ -3,8 +3,8 @@ layout: null
 permalink: /search.json
 sitemap: false
 ---
-[
-{%- for p in site.posts -%}
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}[
+{%- for p in live_posts -%}
   {
     "title": {{ p.title | jsonify }},
     "url": {{ p.url | relative_url | jsonify }},

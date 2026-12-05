@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign cat = page.category | default: 'Guides' %}
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}{% assign cat = page.category | default: 'Guides' %}
 <article class="post">
   <header class="post-hero cat-{{ cat | slugify }}">
     <div class="wrap narrow">
@@ -75,7 +75,7 @@ layout: default
 
     {% include ad.html slot="bottom" %}
 
-    {% assign related = site.posts | where: "category", cat | where_exp: "p", "p.url != page.url" %}
+    {% assign related = live_posts | where: "category", cat | where_exp: "p", "p.url != page.url" %}
     {% if related.size > 0 %}
     <section class="related">
       <h2>More in {{ cat }}</h2>

@@ -7,6 +7,7 @@ last_modified_at: 2026-11-25 19:05:00 +0530
 image: /assets/images/modern-smartphones-rear-cameras.jpg
 image_alt: "Four modern smartphones lying side by side, showing their rear camera designs"
 noindex: true
+redirect_to: "https://thegadgetgyaan.com/best-phones-under-20000-india/#what-to-check"
 sitemap: false
 category: Phones
 also_in: [Guides]

@@ -8,6 +8,7 @@ image: /assets/images/best-diwali-gift-gadgets-under-2000.jpg
 image_alt: "Wireless earbuds, a smartwatch, a power bank, a Bluetooth speaker and a smart plug on a table with diyas, marigolds and Diwali gift boxes"
 image_credit: "Illustration"
 noindex: true
+redirect_to: "https://thegadgetgyaan.com/best-diwali-gift-gadgets-under-5000/#gifts-under-2000"
 sitemap: false
 category: Accessories
 also_in: [Audio, Wearables, Smart Home]

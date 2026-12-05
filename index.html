@@ -3,7 +3,7 @@ layout: default
 title: Honest tech buying guides for India and the world
 description: "Honest, simple tech buying guides, new phone launches and tips for India and the world. Find the right phone, laptop or earbuds at the best price."
 ---
-<section class="hero hero-v2">
+{%- assign live_posts = site.posts | where_exp: "p", "p.redirect_to == nil" -%}<section class="hero hero-v2">
   <div class="wrap">
     <div class="hero-head">
       <h1>Find the right gadget for the money you have.</h1>
@@ -32,8 +32,8 @@ description: "Honest, simple tech buying guides, new phone launches and tips for
     </div>
   </div>
 
-  {% assign pinned = site.posts | where: "featured", true %}
-  {% if pinned.size > 0 %}{% assign lead = pinned.first %}{% else %}{% assign lead = site.posts.first %}{% endif %}
+  {% assign pinned = live_posts | where: "featured", true %}
+  {% if pinned.size > 0 %}{% assign lead = pinned.first %}{% else %}{% assign lead = live_posts.first %}{% endif %}
   {% if lead %}{% assign lc = lead.category | default: 'Guides' %}
   {% assign shown = "|" | append: lead.url | append: "|" %}
   <div class="wrap">
@@ -52,7 +52,7 @@ description: "Honest, simple tech buying guides, new phone launches and tips for
       <div class="feat-side">
         <p class="feat-side-label">Latest</p>
         {% assign n = 0 %}
-        {% for p in site.posts %}
+        {% for p in live_posts %}
           {% if n >= 3 %}{% break %}{% endif %}
           {% if p.url == lead.url %}{% continue %}{% endif %}
           {% if p.noindex %}{% continue %}{% endif %}
@@ -95,7 +95,7 @@ description: "Honest, simple tech buying guides, new phone launches and tips for
   </div>
   <div class="card-grid shelf-grid">
     {% assign k = 0 %}
-    {% for p in site.posts %}{% if k >= 4 %}{% break %}{% endif %}{% if p.category == sc %}{% assign key = "|" | append: p.url | append: "|" %}{% unless shown contains key %}{% include card.html post=p %}{% assign shown = shown | append: key %}{% assign k = k | plus: 1 %}{% endunless %}{% endif %}{% endfor %}
+    {% for p in live_posts %}{% if k >= 4 %}{% break %}{% endif %}{% if p.category == sc %}{% assign key = "|" | append: p.url | append: "|" %}{% unless shown contains key %}{% include card.html post=p %}{% assign shown = shown | append: key %}{% assign k = k | plus: 1 %}{% endunless %}{% endif %}{% endfor %}
   </div>
 </section>
 {% endfor %}
@@ -103,10 +103,10 @@ description: "Honest, simple tech buying guides, new phone launches and tips for
 <section class="wrap section">
   <div class="section-head">
     <h2>Laptops, audio, wearables and more</h2>
-    <span class="muted">{{ site.posts.size }} posts in total</span>
+    <span class="muted">{{ live_posts.size }} posts in total</span>
   </div>
   <div class="card-grid">
-    {% for p in site.posts %}{% assign key = "|" | append: p.url | append: "|" %}{% unless shown contains key %}{% include card.html post=p %}{% endunless %}{% endfor %}
+    {% for p in live_posts %}{% assign key = "|" | append: p.url | append: "|" %}{% unless shown contains key %}{% include card.html post=p %}{% endunless %}{% endfor %}
   </div>
 </section>
 

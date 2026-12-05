@@ -4,6 +4,7 @@ description: "Buying a tablet in India? The 8 specs that matter, from display an
 date: 2026-11-20 08:55:00 +0530
 last_modified_at: 2026-11-29 10:00:00 +0530
 noindex: true
+redirect_to: "https://thegadgetgyaan.com/best-tablets-for-students-under-20000/#what-to-check"
 sitemap: false
 category: Tablets
 also_in: [Guides]
