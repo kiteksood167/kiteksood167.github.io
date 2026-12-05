@@ -70,7 +70,7 @@ It shares the Dimensity 6300 chip and 5,200mAh battery with the Moto G, and it a
   <figcaption>Illustration</figcaption>
 </figure>
 
-> **Tip:** At this price, the sale price matters more than the list price. Motorola and Samsung budget phones regularly drop $50 to $70 below list at Amazon, Best Buy and Woot. If a phone on this list is at full price today, waiting a couple of weeks, or for Black Friday ([here is how to spot a real deal](/black-friday-2026-tech-deals-how-to-spot-real-discount/)), often pays off.
+> **Tip:** At this price, the sale price matters more than the list price. Motorola and Samsung budget phones regularly drop $50 to $70 below list at Amazon, Best Buy and Woot. If a phone on this list is at full price today, waiting a couple of weeks, or for Black Friday ([here is how to spot a real deal](/diwali-gadget-buying-tips/#black-friday)), often pays off.
 
 ## Worth stretching for: Samsung Galaxy A27 5G
 

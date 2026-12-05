@@ -38,7 +38,7 @@ You don't need to spend $100 or more to get a portable speaker that survives the
 | Tribit StormBox Micro 2 | around $60 list, under $50 only on sale | up to 12 hours | IP67 | Best sound and features, if you catch a deal |
 | JBL Clip 5 | around $50 on sale ($80 list) | up to 12 hours (+3 with Playtime Boost) | IP67 | Clipping to a bag |
 
-Prices move a lot in the run-up to Black Friday (November 27), so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) explains how to check a "deal" against a product's usual price.
+Prices move a lot in the run-up to Black Friday (November 27), so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check a "deal" against a product's usual price.
 
 ## What actually matters in a cheap speaker
 

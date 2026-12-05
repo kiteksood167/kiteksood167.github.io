@@ -130,7 +130,7 @@ Be aware that upgrades cost more than usual right now because of a global memory
 | 16GB DDR5 laptop RAM | around $240–$345 | Memory regularly above 90% and a free or replaceable slot |
 | New laptop | see our under-$700 guide | Laptop is 6+ years old or can't run Windows 11 |
 
-Swapping a hard drive for an SSD is the most dramatic upgrade you can make, and it's also the clearest win at today's prices. Paying close to $300 for RAM on an old laptop is harder to justify when a new machine isn't much more. If you decide to replace it, our guide to the [best laptops for college students under $700](/best-laptops-for-college-students-under-700/) covers good-value options, and Black Friday is close, so read up on [how to spot a real discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) before you buy.
+Swapping a hard drive for an SSD is the most dramatic upgrade you can make, and it's also the clearest win at today's prices. Paying close to $300 for RAM on an old laptop is harder to justify when a new machine isn't much more. If you decide to replace it, our guide to the [best laptops for college students under $700](/best-laptops-for-college-students-under-700/) covers good-value options, and Black Friday is close, so read up on [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday) before you buy.
 
 {% include buy.html name="1TB NVMe SSD (laptop)" query="1TB NVMe M.2 SSD laptop" store="us" note="Around $155–$230 in November 2026; check your laptop takes an M.2 NVMe drive first" %}
 

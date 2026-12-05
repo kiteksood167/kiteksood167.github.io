@@ -4,6 +4,8 @@ seo_title: "Black Friday 2026: How to Spot a Real Tech Deal"
 description: "Black Friday 2026 is on November 27. Most 'deals' aren't the lowest price of the year. 7 simple checks to spot a real tech discount in the US and UK."
 date: 2026-10-30 20:52:00 +0530
 last_modified_at: 2026-11-26 12:55:00 +0530
+noindex: true
+sitemap: false
 category: Global
 also_in: [Guides]
 affiliate: true
@@ -21,6 +23,8 @@ sources:
 **Black Friday 2026 falls on Friday, November 27**, the day after Thanksgiving, and **Cyber Monday is November 30**. In practice, the sales start much earlier: Amazon and other big retailers usually begin rolling out holiday deals in early November. That gives you nearly a month of "limited-time" offers, and not all of them are real bargains.
 
 <!--more-->
+
+> **This guide has moved.** Our tips on spotting a real Black Friday discount are now part of the updated [Gadget Buying Tips for Online Sales](/diwali-gadget-buying-tips/#black-friday).
 
 The UK consumer group Which? tracked 213 Black Friday deals from seven big UK retailers, including Amazon, Currys, Argos and John Lewis, for six months before and after Black Friday 2021. It found that **86% were the same price or cheaper in the six months before** the sale, and only about **one in seven** offered a genuine discount. The lesson applies on both sides of the Atlantic: a big red "deal" badge doesn't mean you're getting the lowest price.
 

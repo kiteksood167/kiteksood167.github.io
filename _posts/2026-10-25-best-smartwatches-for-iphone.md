@@ -110,7 +110,7 @@ The limits are the ones you'd expect at this price. Message replies don't work o
 - **You train for races:** Garmin Forerunner 570.
 - **You want about a week or more of battery for around $100:** Amazfit Active 2.
 
-Black Friday is on November 27, and Apple Watches are usually among the most discounted gadgets. If none of these is near the prices above, waiting until then could save you money. Our guide to [spotting a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) explains how to check.
+Black Friday is on November 27, and Apple Watches are usually among the most discounted gadgets. If none of these is near the prices above, waiting until then could save you money. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check.
 
 ## Our take
 

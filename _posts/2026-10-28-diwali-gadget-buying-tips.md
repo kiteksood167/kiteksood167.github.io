@@ -3,15 +3,18 @@ title: "Gadget Buying Tips for Online Sales in India: How to Get the Real Best D
 seo_title: "Gadget Buying Tips for Online Sales in India"
 description: "Buying a phone, laptop or earbuds in an online sale in India? Check price history, bank offers, no-cost EMI, exchange value and the seller first."
 date: 2026-10-28 14:05:00 +0530
-last_modified_at: 2026-11-25 19:24:00 +0530
+last_modified_at: 2026-12-05 13:40:00 +0530
+update_note: "December: added price alerts and a Black Friday / US-UK section; our Black Friday guide is now part of this page."
 image: /assets/images/diwali-gadget-buying-tips.jpg
 image_alt: "A smartphone showing a shopping cart and a falling price graph on a wooden table with diyas, marigolds, a credit card and a gold gift box"
 image_credit: "Illustration"
 category: Guides
 also_in: [Phones, Accessories]
-tags: [online sale, Diwali sale, Republic Day sale, online shopping, buying guide, bank offers, no-cost EMI, exchange offer, Amazon, Flipkart]
+tags: [online sale, Black Friday, Diwali sale, Republic Day sale, online shopping, buying guide, bank offers, no-cost EMI, exchange offer, Amazon, Flipkart]
 affiliate: true
 sources:
+  - name: "Which?: Only one in seven deals worth buying on Black Friday"
+    url: "https://www.which.co.uk/policy-and-insight/article/only-one-in-seven-deals-worth-buying-on-black-friday-which-finds-aVYGM0J8z4Yf"
   - name: "Business Today: Is no-cost EMI really cost-free?"
     url: "https://www.businesstoday.in/personal-finance/banking/story/festive-shopping-is-no-cost-emi-really-cost-free-heres-hidden-math-behind-free-money-deals-496769-2025-10-03"
 ---
@@ -88,6 +91,21 @@ Also skip add-ons you didn't ask for. Extended warranties, screen protection pla
 
 Sale season is busy for scammers too. Ignore WhatsApp forwards and SMS messages promising "Diwali iPhone for ₹999" or asking you to pay a small fee to claim a prize. Type the store's address yourself or use the official app, and never share an OTP with someone who calls you about an order.
 
+## 9. Set a price alert and ignore countdown timers
+
+Price trackers let you set an alert for a target price. Add the products on your list before the sale, and you'll get an email if the price drops, instead of refreshing sale pages all day.
+
+"Deal ends in 2 hours" timers are designed to make you rush. Many sale prices come back in the next sale, or even a few days later. If you're not sure, it's usually fine to wait.
+
+## Shopping in Black Friday or a US/UK sale? {#black-friday}
+
+The same rules work abroad. The UK consumer group Which? tracked 213 Black Friday deals from seven big UK retailers, including Amazon, Currys, Argos and John Lewis, for six months before and after Black Friday 2021. It found that **86% were the same price or cheaper in the six months before** the sale, and only about **one in seven** offered a genuine discount.
+
+- **Price history:** in the US, CamelCamelCamel and Keepa show Amazon price charts. In the UK, PriceSpy and PriceRunner track prices across many shops, and CamelCamelCamel and Keepa also cover Amazon UK.
+- **Dates:** Black Friday is the Friday after Thanksgiving (27 November in 2026) and Cyber Monday the Monday after, but big retailers start deals from early November.
+- **What usually gets real discounts:** smart speakers, streaming sticks and e-readers from Amazon and Google, headphones from big brands, last year's tablets, laptops and smartwatches, and mid-range TVs. Brand-new phones rarely get big retail discounts; carriers run trade-in offers instead (see [unlocked vs carrier phones](/unlocked-vs-carrier-phones/)).
+- **Returns:** in the UK you usually have 14 days after delivery to cancel online orders, then 14 days to send the item back. The US has no general legal right to return online purchases, so check each store's policy. Paying by credit card usually gives extra protection.
+
 ## What to buy now, and what to wait for
 
 Big sales are a good time for budget and mid-range phones, earbuds, smartwatches, power banks and laptops, because prices usually drop across the whole category at once. If a product was launched in the last few weeks, though, the discount may be small, and you might get a better price in later sales.
@@ -107,6 +125,8 @@ Yes, in sale sometimes things get at right price. My M1 MacBook Pro I had taken 
 Yes, this can happen. Sometimes by seeing discount it feels that it is a good deal, but later it gets known that on other website the same thing was getting in more less price. That's why now I take only after comparing the price.
 
 Yes, bank offers and no-cost EMI I use, if the offer is right. But before taking EMI it is necessary to see that in total how much money has to be given and there is no extra charge.
+
+Before taking anything in sale, I check its price on other websites. I see the bank offer also, and who is the seller. Only because the discount is looking big, it is not right to take it.
 
 My advice is that before taking anything in sale, check its price on other websites also. Don't take only by seeing discount. If anyway there is need of the thing and price is getting right, then taking is better.
 

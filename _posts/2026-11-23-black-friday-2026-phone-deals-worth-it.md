@@ -30,7 +30,7 @@ Black Friday is on November 27 this year, but phone deals have been live since A
 
 <!--more-->
 
-> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/black-friday-2026-tech-deals-how-to-spot-real-discount/).
+> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/diwali-gadget-buying-tips/#black-friday).
 
 ## First, the price hikes you need to know about
 
@@ -114,7 +114,7 @@ The "free iPhone" deals you'll see come from carriers. These usually need a trad
 4. **Look at storage.** A cheap 128GB model can cost more in the long run if you run out of space.
 5. **Check the return window.** Most big stores extend holiday returns into January, which gives you time to change your mind.
 
-For more on spotting fake discounts across all gadgets, see our [Black Friday 2026 tech deals guide](/black-friday-2026-tech-deals-how-to-spot-real-discount/). For non-phone picks such as headphones, laptops and smart home gear, see our list of [Black Friday and Cyber Monday 2026 tech deals worth buying](/black-friday-cyber-monday-2026-tech-deals-worth-buying/).
+For more on spotting fake discounts across all gadgets, see our [Black Friday 2026 tech deals guide](/diwali-gadget-buying-tips/#black-friday). For non-phone picks such as headphones, laptops and smart home gear, see our list of [Black Friday and Cyber Monday 2026 tech deals worth buying](/black-friday-cyber-monday-2026-tech-deals-worth-buying/).
 
 ## Our take
 

@@ -118,7 +118,7 @@ The rear screen on the Xiaomi 18 Pro is useful. It allows for high-quality selfi
 
 In my opinion, the Xiaomi 18 Pro would be an excellent deal at ₹85,000 to ₹90,000. You could even consider it up to ₹95,000, but I wouldn't recommend it at a price above ₹1 lakh.
 
-**Related reading:** [Motorola Signature 27 Launched at $1,599: Specs, Release Date and Is It Worth It?](/motorola-signature-27-launch-us-price-specs/) · [Vivo X500 Series India Launch Teased: Expected Date, Price and Specs](/vivo-x500-series-india-launch-confirmed-expected-price-specs/) · [Black Friday 2026 Tech Deals: How to Spot a Real Discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/)
+**Related reading:** [Motorola Signature 27 Launched at $1,599: Specs, Release Date and Is It Worth It?](/motorola-signature-27-launch-us-price-specs/) · [Vivo X500 Series India Launch Teased: Expected Date, Price and Specs](/vivo-x500-series-india-launch-confirmed-expected-price-specs/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
 
 ## The bottom line
 

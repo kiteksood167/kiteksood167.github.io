@@ -114,7 +114,7 @@ These are Motorola's official specs, as reported by Android Headlines and Techae
   <figcaption>Illustration</figcaption>
 </figure>
 
-> **Tip:** The Signature 27 goes on sale on November 26, right before Black Friday on November 27. Brand-new flagships rarely get big discounts in their first week, but retailers sometimes add gift cards or free accessories, so compare Motorola.com, Amazon and Best Buy before you pre-order. Our guide on [how to spot a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) explains what to check.
+> **Tip:** The Signature 27 goes on sale on November 26, right before Black Friday on November 27. Brand-new flagships rarely get big discounts in their first week, but retailers sometimes add gift cards or free accessories, so compare Motorola.com, Amazon and Best Buy before you pre-order. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains what to check.
 
 ## Is it worth $1,599?
 
@@ -138,7 +138,7 @@ I personally will not purchase it at $1,599 unless its camera, performance and o
 
 For me, 7 years of software updates is more important. The 200MP zoom camera is good, but long-term software support keeps the phone secure, updated and useful for years.
 
-**Related reading:** [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/) · [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Black Friday 2026 Tech Deals: How to Spot a Real Discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/)
+**Related reading:** [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/) · [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
 
 ## The bottom line
 

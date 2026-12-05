@@ -39,7 +39,7 @@ Workout earbuds have two jobs that regular earbuds often fail at: staying in you
 | Soundcore P30i | list $49.99, often discounted | Standard in-ear | IP54 | 10 hrs / 45 hrs | Yes |
 | Soundcore Sport X20 (step up) | around $60–$80 | Adjustable ear hooks | IP68 | 12 hrs / 48 hrs (ANC off) | Yes, adaptive |
 
-Battery figures are the brands' own ratings, and prices are what the brands' own stores and major US retailers listed in November 2026. Budget earbuds go on sale often, especially around Black Friday, so check the live price before you buy. Our guide on [how to spot a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) shows how to tell a genuine price drop from an inflated "list price".
+Battery figures are the brands' own ratings, and prices are what the brands' own stores and major US retailers listed in November 2026. Budget earbuds go on sale often, especially around Black Friday, so check the live price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to tell a genuine price drop from an inflated "list price".
 
 ## What actually matters in workout earbuds
 

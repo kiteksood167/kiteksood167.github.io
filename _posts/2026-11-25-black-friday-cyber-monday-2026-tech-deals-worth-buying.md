@@ -48,7 +48,7 @@ sitemap: false
 
 <!--more-->
 
-> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/black-friday-2026-tech-deals-how-to-spot-real-discount/).
+> **Black Friday and Cyber Monday 2026 are over, so these deals have ended.** For tips that work in any sale, read: [How to spot a real discount in a tech sale](/diwali-gadget-buying-tips/#black-friday).
 
 So we went through the main US tech deals as of November 24 and checked each one against its regular price, its price earlier this year and, where we could, last year's Black Friday price. Below are the deals that are actually worth buying, the ones that are only okay, and the ones to skip. Prices change by the hour during this week, so always check the live price before you pay.
 
@@ -154,7 +154,7 @@ Apple's own Black Friday event runs from November 27 to 30. Apple doesn't cut it
 3. **Look at the seller.** Buy from Amazon itself or the brand's store, not an unknown third-party seller.
 4. **Check the return window** before you buy, especially from smaller stores.
 
-Our full guide on [how to spot a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) goes through more checks.
+Our full guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) goes through more checks.
 
 ## Our take
 
@@ -164,7 +164,7 @@ Before taking anything in sale, I check its old price for sure. Only by seeing b
 
 If there is need of the thing now and the price is getting right, then I will take it now. But if there is no hurry, then there is no harm in waiting till Cyber Monday. Maybe the price becomes more less, although this is not sure.
 
-**Related reading:** [Black Friday 2026 Phone Deals: Which Discounts Are Actually Worth It](/black-friday-2026-phone-deals-worth-it/) · [Black Friday 2026 Tech Deals: How to Spot a Real Discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/)
+**Related reading:** [Black Friday 2026 Phone Deals: Which Discounts Are Actually Worth It](/black-friday-2026-phone-deals-worth-it/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
 
 ## The bottom line
 

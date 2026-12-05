@@ -111,7 +111,7 @@ Black Friday falls on November 27 this year. Here's what prices looked like in m
 - **AirPods 5:** around $129 and $149 (November 2026), with no real discount yet because they're only two months old. A small Black Friday cut is possible, but don't count on a big one.
 - **AirPods 4 with ANC:** only worth it well below AirPods 5's price.
 
-Watch out for listings that just say "AirPods 4" without "Active Noise Cancellation," and for old AirPods Pro 2 deals made to look like Pro 3. Our guide to [spotting a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) explains how to check price history before you buy.
+Watch out for listings that just say "AirPods 4" without "Active Noise Cancellation," and for old AirPods Pro 2 deals made to look like Pro 3. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check price history before you buy.
 
 {% include buy.html name="Apple AirPods Pro 3" query="Apple AirPods Pro 3" note="Best noise cancelling, fit and battery" store="us" %}
 
@@ -138,7 +138,7 @@ I consider earbuds with silicone tips better, because they fit perfectly in the 
 
 First, I check the sound quality, battery backup, noise cancellation and comfort. I also compare reviews and the discount.
 
-**Related reading:** [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [Black Friday 2026 Tech Deals: How to Spot a Real Discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/)
+**Related reading:** [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
 
 ## The bottom line
 

@@ -47,7 +47,7 @@ Prices are US prices checked in the week before Black Friday (November 2026). Th
 
 The Sony's list price is $179.99. In October it dropped as low as $88 at Amazon, but in the run-up to Black Friday it was listed at around **$104 at Amazon (November 2026)**, and Best Buy was asking more. The Soundcore Space One sells for around **$75 (November 2026)** at major stores, and Costco members can get it for **$54.99** with a manufacturer discount that runs until November 30.
 
-That's a gap of roughly $30, or close to $50 if you shop at Costco. If you don't care much about weight or call quality, the Soundcore is the better value right now. If the Sony drops back under $90 during the sale, the choice goes back to features. Our guide to [spotting a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) shows how to check whether a "deal" price is actually low.
+That's a gap of roughly $30, or close to $50 if you shop at Costco. If you don't care much about weight or call quality, the Soundcore is the better value right now. If the Sony drops back under $90 during the sale, the choice goes back to features. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check whether a "deal" price is actually low.
 
 ## Noise cancelling: roughly equal
 

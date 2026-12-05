@@ -126,7 +126,7 @@ For normal users, a free password manager is enough. If you need more features a
 
 Set a unique and strong password for each account, and always keep two-factor authentication turned on.
 
-**Related reading:** [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/) · [Black Friday 2026 Tech Deals: How to Spot a Real Discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/)
+**Related reading:** [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
 
 ## The bottom line
 

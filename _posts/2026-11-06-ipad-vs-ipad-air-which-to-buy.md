@@ -53,7 +53,7 @@ Prices are Apple's list prices for Wi-Fi models after the June 25 increase, acco
 
 The A16 iPad went up from **$349 to $449** (£329 to £429), and the 11-inch iPad Air from **$599 to $749** (£599 to £749). That's a $300 difference for the same 128GB of storage.
 
-Retailers such as Amazon and Best Buy often discount both, especially around Black Friday on November 27, so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/black-friday-2026-tech-deals-how-to-spot-real-discount/) shows how to check price history.
+Retailers such as Amazon and Best Buy often discount both, especially around Black Friday on November 27, so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check price history.
 
 ## Performance and Apple Intelligence: the biggest difference
 
