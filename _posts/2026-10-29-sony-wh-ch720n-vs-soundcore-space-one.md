@@ -3,8 +3,8 @@ title: "Sony WH-CH720N vs Soundcore Space One: Which to Buy"
 seo_title: "Sony WH-CH720N vs Soundcore Space One"
 description: "Sony WH-CH720N or Soundcore Space One? We compare price, noise cancelling, comfort, battery, codecs and calls to help you pick the right budget ANC pair."
 date: 2026-10-29 08:54:00 +0530
-last_modified_at: 2026-11-23 09:15:00 +0530
-update_note: "Prices refreshed for Black Friday week: the Space One is now the cheaper pair, the Sony costs more."
+last_modified_at: 2026-12-05 14:40:00 +0530
+update_note: "December prices: Sony around $100, Space One around $70 to $100; Soundcore Space 2 now on sale too."
 image: /assets/images/sony-wh-ch720n-vs-soundcore-space-one.jpg
 image_alt: "A black and a beige pair of over-ear wireless headphones side by side on a wooden desk, with a fabric pouch next to the beige pair"
 image_credit: "Illustration, not the actual products"
@@ -31,7 +31,7 @@ The Sony WH-CH720N and the Soundcore Space One are two of the most popular noise
 
 | | Sony WH-CH720N | Soundcore Space One |
 |---|---|---|
-| **Price (November 2026)** | around $104 at Amazon (list $179.99) | around $75 at major stores; $54.99 for Costco members until Nov 30 |
+| **Price (early Dec 2026)** | around $100 at Amazon and Walmart (list $179.99) | around $70 to $75 on sale; $99.99 list |
 | **Weight** | 192g | about 265g |
 | **Battery (claimed)** | up to 35 hours with ANC, 50 hours without | up to 40 hours with ANC, 55 hours without |
 | **Quick charge** | 3 minutes for about 1 hour | 5 minutes for about 4 hours |
@@ -41,13 +41,13 @@ The Sony WH-CH720N and the Soundcore Space One are two of the most popular noise
 | **Wear detection** | No | Yes (pauses when you take them off) |
 | **Wired listening** | 3.5mm cable included | 3.5mm jack |
 
-Prices are US prices checked in the week before Black Friday (November 2026). They change often, so check before you buy.
+Prices are US prices checked in early December 2026. They change often, so check before you buy.
 
-## Price: the Soundcore is cheaper this Black Friday
+## Price: the Soundcore is usually cheaper
 
-The Sony's list price is $179.99. In October it dropped as low as $88 at Amazon, but in the run-up to Black Friday it was listed at around **$104 at Amazon (November 2026)**, and Best Buy was asking more. The Soundcore Space One sells for around **$75 (November 2026)** at major stores, and Costco members can get it for **$54.99** with a manufacturer discount that runs until November 30.
+The Sony's list price is $179.99. In 2026 it has dropped as low as $88 at Amazon, and in early December it was around **$100 at Amazon and Walmart (December 2026)**. The Soundcore Space One's list price is $99.99; around December 1 it was **about $70 to $75** at Amazon, Best Buy and Soundcore's own store, though some listings went back up to $99.99 within days. Anker has also released the **Soundcore Space 2** at $99.99, so the Space One gets discounted often.
 
-That's a gap of roughly $30, or close to $50 if you shop at Costco. If you don't care much about weight or call quality, the Soundcore is the better value right now. If the Sony drops back under $90 during the sale, the choice goes back to features. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check whether a "deal" price is actually low.
+On sale, that's a gap of roughly $25 to $30. If you don't care much about weight or call quality, the Soundcore is the better value at $75 or less. If the Sony drops back under $90, or the Soundcore is back at $99.99, the choice goes back to features. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check whether a "deal" price is actually low.
 
 ## Noise cancelling: roughly equal
 
@@ -96,19 +96,19 @@ If you take a lot of calls, this is the deciding factor. RTINGS says the Sony ha
 - You take a lot of calls or video meetings
 - You use an iPhone, where LDAC doesn't matter anyway
 
-{% include buy.html name="Sony WH-CH720N" query="Sony WH-CH720N noise canceling headphones" store="us" note="192g, strong ANC, better mic; around $104 in Nov 2026" %}
+{% include buy.html name="Sony WH-CH720N" query="Sony WH-CH720N noise canceling headphones" store="us" note="192g, strong ANC, better mic; around $100 in Dec 2026" %}
 
 **Buy the Soundcore Space One if:**
 - You travel a lot and want headphones that fold into a bag
 - You want auto-pause when you take them off
 - You use an Android phone with LDAC, or want the longest battery life
 
-{% include buy.html name="Soundcore Space One" query="Soundcore Space One noise cancelling headphones" store="us" note="Folds, LDAC, wear detection; around $75 in Nov 2026" %}
+{% include buy.html name="Soundcore Space One" query="Soundcore Space One noise cancelling headphones" store="us" note="Folds, LDAC, wear detection; around $70–$75 on sale (Dec 2026)" %}
 
-If you can spend a little more, Anker's **Soundcore Space One Pro** adds a more premium design and longer battery life. Soundcore says its Black Friday and Cyber Monday sale runs from November 19 to 30, and Amazon's Black Friday Week sale runs through Cyber Monday (November 30), so watch both pairs until then.
+If you can spend a little more, Anker's **Soundcore Space One Pro** adds a more premium design and longer battery life.
 
-**Related reading:** [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Black Friday](/airpods-pro-3-vs-airpods-4/)
+**Related reading:** [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Holiday Season](/airpods-pro-3-vs-airpods-4/)
 
 ## The bottom line
 
-The Sony WH-CH720N and Soundcore Space One offer similar noise cancelling, and this Black Friday the Soundcore costs about $30 less. Choose the **Sony** for lighter weight, better calls and a simple iPhone-friendly setup. Choose the **Soundcore** for travel, thanks to its folding design and pouch, plus wear detection, LDAC and longer battery life. For most commuters and office workers, the Sony's comfort and microphone make it the slightly safer pick.
+The Sony WH-CH720N and Soundcore Space One offer similar noise cancelling, and on sale the Soundcore usually costs about $25 to $30 less. Choose the **Sony** for lighter weight, better calls and a simple iPhone-friendly setup. Choose the **Soundcore** for travel, thanks to its folding design and pouch, plus wear detection, LDAC and longer battery life. For most commuters and office workers, the Sony's comfort and microphone make it the slightly safer pick.

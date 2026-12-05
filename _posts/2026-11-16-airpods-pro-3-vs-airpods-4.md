@@ -1,14 +1,16 @@
 ---
-title: "AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Black Friday"
+title: "AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Holiday Season"
 seo_title: "AirPods Pro 3 vs AirPods 4 vs AirPods 5"
-description: "AirPods Pro 3 vs AirPods 4 and the new AirPods 5: noise cancellation, fit, battery and Black Friday prices compared, so you buy the right pair."
+description: "AirPods Pro 3 vs AirPods 4 and the new AirPods 5: noise cancellation, fit, battery and holiday prices compared, so you buy the right pair."
 date: 2026-11-16 08:46:00 +0530
+last_modified_at: 2026-12-05 14:25:00 +0530
+update_note: "December prices: AirPods 5 dropped to $99, AirPods Pro 3 around $199."
 image: /assets/images/airpods-pro-3-vs-airpods-4.jpg
 image_alt: "Two pairs of white wireless earbuds with open charging cases on a dark desk, one pair with silicone ear tips and one without"
 image_credit: "Illustration, not the actual products"
 category: Global
 also_in: [Audio]
-tags: [airpods pro 3, airpods 4, airpods 5, apple, earbuds, comparison, black friday, usa, uk]
+tags: [airpods pro 3, airpods 4, airpods 5, apple, earbuds, comparison, holiday deals, usa, uk]
 affiliate: true
 sources:
   - name: "Apple Newsroom: Apple introduces AirPods 5 with open-ear active noise cancellation"
@@ -19,11 +21,13 @@ sources:
     url: "https://www.macrumors.com/2025/09/09/apple-announces-airpods-pro-3/"
   - name: "BGR: AirPods 5 review"
     url: "https://www.bgr.com/2269100/airpods-5-review/"
+  - name: "MacRumors: AirPods 5 drop to $99 for the first time on Amazon (Dec 4, 2026)"
+    url: "https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/"
   - name: "Macworld: Best AirPods Black Friday deals 2026"
     url: "https://www.macworld.com/article/1377158/best-airpods-black-friday-deals-2026.html"
 ---
 
-If you searched "AirPods Pro 3 vs AirPods 4," there's one big change you need to know first: Apple replaced AirPods 4 with AirPods 5 in September 2026, and the new model includes noise cancellation at the old entry-level price. So the real choice this Black Friday is between AirPods Pro 3 and AirPods 5, with AirPods 4 worth buying only as a true clearance deal.
+If you searched "AirPods Pro 3 vs AirPods 4," there's one big change you need to know first: Apple replaced AirPods 4 with AirPods 5 in September 2026, and the new model includes noise cancellation at the old entry-level price. So the real choice this holiday season is between AirPods Pro 3 and AirPods 5, with AirPods 4 worth buying only as a true clearance deal.
 
 <!--more-->
 
@@ -37,7 +41,7 @@ If you searched "AirPods Pro 3 vs AirPods 4," there's one big change you need to
 
 Apple announced AirPods 5 on September 9, 2026. Both versions of AirPods 5 come with active noise cancellation (ANC), which Apple says removes up to 50% more noise than AirPods 4 with ANC. The cheaper AirPods 5 lists at $129, the same price as the old AirPods 4 *without* ANC, while AirPods 4 with ANC launched at $179.
 
-That makes AirPods 4 hard to recommend at anything close to full price. Some retailers still have stock: in early November, MacRumors' price tracker showed AirPods 4 with ANC at around $145 at B&H, and Macworld listed it at £109 on Amazon UK (marked as discontinued). If you see it for well under $129 (or £119), it's still a decent pair of open-fit earbuds. Otherwise, AirPods 5 is the better buy.
+That makes AirPods 4 hard to recommend at anything close to full price. Some retailers still have stock: in early November, MacRumors' price tracker showed AirPods 4 with ANC at around $145 at B&H, and Macworld listed it at £109 on Amazon UK (marked as discontinued). With AirPods 5 now on sale for $99, AirPods 4 only make sense well below that. Otherwise, AirPods 5 is the better buy.
 
 <figure class="inline-figure">
   <img width="1200" height="900" src="/assets/images/airpods-4-airpods-pro-2-photo.jpg" alt="AirPods 4 and AirPods Pro 2 with their charging cases side by side on a store display" loading="lazy">
@@ -103,19 +107,19 @@ All three cases charge over USB-C, and a five-minute top-up gives roughly an hou
 
 **Software features.** Live Translation, hands-free Siri and head gestures work on all three. Live Translation needs an iPhone that supports Apple Intelligence.
 
-## Black Friday prices: what's a good deal?
+## Holiday prices: what's a good deal?
 
-Black Friday falls on November 27 this year. Here's what prices looked like in mid-November 2026:
+Here's what prices looked like in early December 2026, after Black Friday:
 
-- **AirPods Pro 3:** around $199 on Amazon (November 2026), $50 below list price. Macworld's tracker says it has been as low as $169. In the UK, around £189 (November 2026). Anything at or under $199 is a solid deal; $169 to $179 would be excellent.
-- **AirPods 5:** around $129 and $149 (November 2026), with no real discount yet because they're only two months old. A small Black Friday cut is possible, but don't count on a big one.
+- **AirPods Pro 3:** around $199 on Amazon (early December 2026), $50 below the $249 list price. Around Black Friday they briefly dropped as low as $149. Anything at or under $199 is a solid deal; $149 to $179 would be excellent.
+- **AirPods 5:** the base model dropped to $99 at Amazon, Best Buy and Target on December 4, 2026, its first real discount ($30 off $129). The version with the wireless charging case was still $149. At $99, AirPods 5 are a very easy pick.
 - **AirPods 4 with ANC:** only worth it well below AirPods 5's price.
 
 Watch out for listings that just say "AirPods 4" without "Active Noise Cancellation," and for old AirPods Pro 2 deals made to look like Pro 3. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check price history before you buy.
 
-{% include buy.html name="Apple AirPods Pro 3" query="Apple AirPods Pro 3" note="Best noise cancelling, fit and battery" store="us" %}
+{% include buy.html name="Apple AirPods Pro 3" query="Apple AirPods Pro 3" note="Around $199 (early Dec 2026); best ANC, fit and battery" store="us" %}
 
-{% include buy.html name="Apple AirPods 5" query="Apple AirPods 5" note="Open fit with ANC for less" store="us" %}
+{% include buy.html name="Apple AirPods 5" query="Apple AirPods 5" note="Hit $99 (from $129) in early Dec 2026" store="us" %}
 
 ## Which one should you buy?
 
@@ -142,4 +146,4 @@ First, I check the sound quality, battery backup, noise cancellation and comfort
 
 ## The bottom line
 
-AirPods 4 have been replaced, and AirPods 5 now give you noise cancellation for $129, so skip AirPods 4 unless the clearance price is clearly lower. Between the two current models, AirPods Pro 3 are the better earbuds overall: stronger ANC, twice the battery, a heart rate sensor and hearing health features. They're the one to grab if you see them at $199 or less this Black Friday. If in-ear tips bother you or you mainly listen at home and work, AirPods 5 are the smarter, cheaper pick.
+AirPods 4 have been replaced, and AirPods 5 now give you noise cancellation for $129 (or $99 on sale), so skip AirPods 4 unless the clearance price is clearly lower. Between the two current models, AirPods Pro 3 are the better earbuds overall: stronger ANC, twice the battery, a heart rate sensor and hearing health features. They're the one to grab if you see them at $199 or less. If in-ear tips bother you or you mainly listen at home and work, AirPods 5 are the smarter, cheaper pick.
