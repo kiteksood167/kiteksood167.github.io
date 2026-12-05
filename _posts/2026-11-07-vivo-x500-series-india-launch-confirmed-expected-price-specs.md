@@ -3,8 +3,8 @@ title: "Vivo X500 Series Launched in India: Price, Specs and Sale Date"
 seo_title: "Vivo X500 India Price, Specs & Sale Date"
 description: "Vivo X500, X500 Pro and X500 Pro Max are official in India from ₹1,19,999, with sales from December 3. Prices per variant, specs and what changed."
 date: 2026-11-07 10:15:00 +0530
-last_modified_at: 2026-11-28 18:55:00 +0530
-update_note: "Vivo X500 series is official in India from ₹1,19,999; sales start December 3."
+last_modified_at: 2026-12-05 19:10:00 +0530
+update_note: "Vivo X500 series is now on sale in India on Vivo's store, Flipkart and Amazon, with bank offers."
 category: Launches
 also_in: [Phones]
 affiliate: true
@@ -41,6 +41,10 @@ sources:
     url: "https://www.cashify.in/news/vivo-x500-series-colours-revealed-ahead-of-november-26-india-launch"
   - name: "Beebom: Vivo X500 Pro and X500 Pro Max launched in India starting at Rs 1,49,999"
     url: "https://gadgets.beebom.com/news/vivo-x500-pro-x500-pro-max-launched-in-india-key-specs-price-sale-date"
+  - name: "91mobiles: Vivo X500 series sale goes live in India, offers"
+    url: "https://www.91mobiles.com/hub/vivo-x500-series-sale-live-india-check-offers/"
+  - name: "Digital Terminal: vivo X500 series goes on sale in India with no-cost EMI and exchange offers"
+    url: "https://digitalterminal.in/smart-phone/vivo-x500-series-goes-on-sale-in-india-with-no-cost-emi-and-exchange-offers"
   - name: "Business Upturn: Vivo launches X500 series in India from Rs 1,19,999, sales start 3 December"
     url: "https://businessupturn.com/technology/vivo-launches-x500-series-in-india-from-rs-1-19-999-sales-start-3-december/"
   - name: "Sunday Guardian Live: Vivo X500 series launched in India, price, specs and sale date"
@@ -50,6 +54,8 @@ sources:
 Vivo launched the **X500**, **X500 Pro** and **X500 Pro Max** in India on **November 26**, from **₹1,19,999**, with sales starting on **December 3**. This page began as our pre-launch coverage; the official prices are in the update below, and the older notes show how the tips compared.
 
 <!--more-->
+
+**Update, December 5:** The X500 series went on sale on **December 3** on Vivo's online store, **Flipkart** and **Amazon**, and in shops such as Croma and Reliance Digital, as reported by 91mobiles and Digital Terminal. Prices are unchanged. According to 91mobiles, HDFC, SBI and Axis cards get an instant discount of **₹12,000** on the X500, **₹15,000** on the X500 Pro and **₹16,500** on the X500 Pro Max, and Flipkart adds a little more with its Flipkart Axis card. Digital Terminal also lists **no-cost EMI for up to 24 months** and ₹1,500 off the Vivo Watch GT 2 when bought with a phone. Exact offers differ between stores and some can't be combined, so check the final price at checkout.
 
 **Update, November 28:** The X500 series is now official in India (launched November 26). Per Beebom, Business Upturn and Sunday Guardian Live, the **X500** costs **₹1,19,999** (12GB + 256GB), the **X500 Pro** **₹1,49,999** (12GB + 256GB) and the **X500 Pro Max** **₹1,64,999** (12GB + 256GB) or **₹1,79,999** (12GB + 512GB). The **X500 Pro Max Photographer Kit** edition (12GB + 512GB) is **₹2,29,999**; sold separately, the Imaging Grip Kit is ₹11,999 and the 200mm Zeiss extender ₹15,999. Pre-bookings are open and **sales start December 3** on Vivo's online store; Gadgets360 (cited by Business Upturn) also lists Amazon and Flipkart. Vivo hasn't spelled out bank offers yet. One change from China: the India Pro Max has a **7,800mAh** battery, not 8,000mAh. The Pro Max price is ₹5,000 more than the tip we reported earlier.
 
@@ -114,7 +120,7 @@ These are the official India prices, as reported on launch day (November 26):
 | X500 Pro Max | 12GB + 512GB | ₹1,79,999 |
 | X500 Pro Max Photographer Kit | 12GB + 512GB | ₹2,29,999 |
 
-Sales start on **December 3**. The tipped prices below are kept for comparison: the early tips were far too low.
+The phones have been on sale since **December 3**. The tipped prices below are kept for comparison: the early tips were far too low.
 
 Before the launch: in China, the X500 Pro starts at **CNY 6,499** and the X500 Pro Max at **CNY 6,999**, both for 12GB + 256GB. A tipster, reported by My Mobile India, expects these India prices:
 
@@ -134,7 +140,7 @@ Newer tips (as of November 15) are much higher. Digit reports these estimates fo
 
 A separate leak of box MRPs (the maximum printed price, not the selling price) started at ₹1,69,999 for the X500. The newer tips turned out to be right for the X500 and X500 Pro; the Pro Max came in ₹5,000 higher.
 
-> **Tip:** If you pre-book, ask whether the booking amount is fully refundable and get it in writing, and wait for Vivo to confirm the bank offers before you pay the full price.
+> **Tip:** Bank offers on the X500 series differ between Vivo's store, Flipkart and Amazon, and the exchange bonus usually can't be combined with the card discount. Compare the final price after offers in all three before you pay.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/phone-smartwatch-desk-charging-night.jpg" alt="A green phone with a large round camera module and a round smartwatch charging on glowing wireless pads on a dark desk" loading="lazy">
@@ -143,7 +149,9 @@ A separate leak of box MRPs (the maximum printed price, not the selling price) s
 
 ## Should you buy it?
 
-**Consider it if** you want one of the best camera phones of the year, especially for zoom, and your budget is ₹1.2 lakh or more. Sales start on December 3.
+**Consider it if** you want one of the best camera phones of the year, especially for zoom, and your budget is ₹1.2 lakh or more. It has been on sale since December 3.
+
+{% include buy.html name="Vivo X500 Pro Max" query="vivo X500 Pro Max" note="From ₹1,64,999, on sale since December 3" %}
 
 **Skip it if** your budget is under ₹1 lakh. The official prices are much higher than the early tips of ₹80,000 to ₹1 lakh.
 
