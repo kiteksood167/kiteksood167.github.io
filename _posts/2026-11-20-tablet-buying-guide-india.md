@@ -3,6 +3,8 @@ title: "Tablet Buying Guide: 8 Specs That Actually Matter"
 description: "Buying a tablet in India? The 8 specs that matter, from display and RAM to battery, updates and Wi-Fi vs SIM, plus good 8GB/128GB tablets to consider."
 date: 2026-11-20 08:55:00 +0530
 last_modified_at: 2026-11-29 10:00:00 +0530
+noindex: true
+sitemap: false
 category: Tablets
 also_in: [Guides]
 tags: [tablets, tablet buying guide, android tablets, redmi pad 2, redmi pad 2 pro, oneplus pad go 2, xiaomi pad 8, india]
@@ -31,6 +33,8 @@ sources:
 Tablet spec sheets are full of numbers, and brands love to shout about the ones that matter least. If you know which eight specs really change your daily experience, you can skip the marketing and pick the right tablet in a few minutes. Here's what to check, in plain English, and a few good tablets that tick the right boxes in India right now.
 
 <!--more-->
+
+> **This guide has moved.** Our tablet buying guide is now part of the updated [Best Tablets for Students](/best-tablets-for-students-under-20000/#what-to-check), with the picks above ₹20,000 [here](/best-tablets-for-students-under-20000/#above-20000).
 
 This is a spec guide, not a review. We haven't tested the tablets named below; the suggestions are based on official specs and current listed prices.
 

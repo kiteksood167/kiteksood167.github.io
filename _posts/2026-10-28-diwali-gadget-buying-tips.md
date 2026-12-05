@@ -96,7 +96,7 @@ Big sales are a good time for budget and mid-range phones, earbuds, smartwatches
 
 {% include buy.html name="ANC wireless earbuds" query="ANC TWS earbuds" note="Compare the price with the last few weeks before you buy" %}
 
-If you're buying a gift, our guide to the [best gift gadgets under ₹2,000](/best-diwali-gift-gadgets-under-2000/) lists useful picks that won't end up in a drawer.
+If you're buying a gift, our guide to the [best gift gadgets under ₹2,000](/best-diwali-gift-gadgets-under-5000/#gifts-under-2000) lists useful picks that won't end up in a drawer.
 
 ## Our take
 

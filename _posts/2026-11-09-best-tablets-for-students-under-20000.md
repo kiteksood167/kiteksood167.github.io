@@ -2,8 +2,8 @@
 title: "Best Tablets for Students in India Under ₹20,000"
 description: "The best student tablets under ₹20,000 in November 2026: Redmi Pad 2, Lenovo Idea Tab, OnePlus Pad Lite and OPPO Pad SE, with prices and who each suits."
 date: 2026-11-09 08:49:00 +0530
-last_modified_at: 2026-11-29 09:57:00 +0530
-update_note: "Redmi Pad 2 now costs around ₹21,000 after Xiaomi's November 19 price hike; OnePlus Pad Lite price updated."
+last_modified_at: 2026-12-05 13:20:00 +0530
+update_note: "Redmi Pad 2 now costs around ₹21,000 after Xiaomi's November 19 price hike; OnePlus Pad Lite price updated. December: our tablet buying guide (8 specs to check, plus picks above ₹20,000) is now part of this page."
 category: Tablets
 also_in: [Guides]
 affiliate: true
@@ -44,7 +44,7 @@ We haven't tested these tablets ourselves. The picks are based on official specs
 | **OnePlus Pad Lite** (Wi-Fi) | around ₹20,000 | 11" Full HD, 90Hz | Helio G100 | 6GB / 128GB | 9,340mAh, 33W | Not a focus |
 | **OPPO Pad SE** (LTE) | around ₹17,000 | 11" Full HD, 90Hz | Helio G100 | 8GB / 128GB | 9,340mAh, 33W | Not a focus |
 
-Prices move every week, and the same tablet is often sold in four or five versions. Always check the exact RAM, storage and Wi-Fi or LTE version before you pay. If you're not sure which specs matter for study, our [tablet buying guide](/tablet-buying-guide-india/) explains the eight that do.
+Prices move every week, and the same tablet is often sold in four or five versions. Always check the exact RAM, storage and Wi-Fi or LTE version before you pay. If you're not sure which specs matter for study, our [eight-spec checklist](#what-to-check) below explains them.
 
 ## Why prices are higher in 2026
 
@@ -107,6 +107,34 @@ That SIM slot is useful if you study on the bus, in a hostel with weak Wi-Fi, or
 
 If you're still deciding between a tablet and a laptop, our guide on [tablet vs laptop for students](/tablet-vs-laptop-for-students/) explains which one suits which course.
 
+## What to check in any tablet {#what-to-check}
+
+Spec sheets are full of numbers, and brands shout about the ones that matter least. These eight change your daily experience:
+
+1. **Display:** at least Full HD (1920 x 1200) on an 11-inch screen; 2.5K is sharper for small PDF text. Around 500 nits is fine indoors. A sharp, bright screen is worth more than a fast 144Hz one.
+2. **Processor:** an entry chip like the Helio G100 is enough for video, reading and classes. For multitasking, photo editing or games, step up to a Dimensity 7300 or Snapdragon 7s Gen 4.
+3. **RAM and storage:** 8GB RAM and 128GB storage is the sensible target; under ₹20,000, don't go below 6GB and 128GB. Skip 64GB. A microSD slot is a useful bonus.
+4. **Battery and charging:** most good tablets have 9,000–12,000mAh. At 18W a full charge takes hours; 33W or 45W is much more comfortable. Check which charger is actually in the box.
+5. **Software updates:** a tablet often lasts longer than a phone, so check the promised years of Android and security updates.
+6. **Stylus and keyboard:** for handwritten notes, check for active pen support and whether the pen is in the box (a Redmi Smart Pen costs around ₹3,999 extra).
+7. **Wi-Fi or SIM:** a SIM version usually costs ₹2,000–6,000 more. Your phone's hotspot covers most people on the go, so Wi-Fi is the better value.
+8. **Speakers and HD streaming:** four speakers beat two for video, and check for **Widevine L1**, which Netflix and Prime Video need to stream in HD on Android.
+
+**What you can mostly ignore:** camera megapixels (fine for calls and scanning documents), very high refresh rates, and "extended" or "virtual" RAM, which uses storage and isn't real RAM.
+
+## Can you spend more? Tablets above ₹20,000 {#above-20000}
+
+Tablet prices have gone up several times in 2026 because memory chips cost more. If your budget stretches, these are worth a look (listed prices after the November 19 hikes; check the live price before you buy). We haven't tested them; this is based on official specs.
+
+- **Redmi Pad 2 (8GB/128GB, Wi-Fi), around ₹24,000:** the same 2.5K screen and 9,000mAh battery as the 4GB model above, with the RAM we recommend.
+- **Redmi Pad 2 Pro (8GB/128GB, Wi-Fi), ₹29,999:** 12.1-inch 2.5K 120Hz screen, Snapdragon 7s Gen 4, 12,000mAh battery with 33W charging, and five years of OS updates. Pen sold separately.
+- **OnePlus Pad Go 2 (8GB/128GB, Wi-Fi), around ₹29,999:** 12.1-inch 2800 x 1980 screen, Dimensity 7300 Ultra, 10,050mAh battery with 33W charging and stylus support.
+- **Xiaomi Pad 8 (8GB/128GB), ₹39,999:** Snapdragon 8s Gen 4 and an 11.2-inch 144Hz screen with 45W charging. Only worth it if you game or edit.
+
+{% include buy.html name="Redmi Pad 2 Pro (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 Pro 8GB 128GB Wi-Fi" note="Around ₹30,000 (Nov 2026); big battery, long updates" %}
+
+{% include buy.html name="OnePlus Pad Go 2 (8GB/128GB, Wi-Fi)" query="OnePlus Pad Go 2 8GB 128GB Wi-Fi" note="Around ₹30,000; large 2.8K screen, stylus support" %}
+
 ## Our take
 
 **Is a tablet or a laptop better for studying, and which students should buy a tablet?**
@@ -128,6 +156,14 @@ The biggest mistake people make is buying a tablet based on its price and looks.
 **Have you used a tablet for study or work yourself?**
 
 Yes. It's very convenient for students to study and do daily work on a tablet. Making notes, reading PDFs and attending online classes are much easier on a tablet than on a laptop.
+
+**Wi-Fi or SIM tablet: which one should you buy?**
+
+If you use the tablet mostly at home or office, the Wi-Fi one is enough. If you travel a lot and need net outside, then take the SIM one. But if net is a problem while travelling, you can use your phone hotspot and do your work, so I don't think the SIM model is really needed.
+
+**Which tablet specs are just marketing?**
+
+I think there is no need to pay extra for camera or high refresh rate. Battery, performance and a good display are more important. I have seen people buy a tablet just for a good camera, but in daily use the display and performance matter more for them.
 
 **Related reading:** [Tablet vs Laptop for Students: Which Is Better for Study?](/tablet-vs-laptop-for-students/) · [Best Laptops Under ₹50,000 in India (November 2026)](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/)
 

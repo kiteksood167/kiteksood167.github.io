@@ -6,6 +6,8 @@ date: 2026-10-18 10:00:00 +0530
 last_modified_at: 2026-11-25 19:09:00 +0530
 image: /assets/images/white-earbuds-case-dark.jpg
 image_alt: "White wireless earbuds and charging case on a dark background"
+noindex: true
+sitemap: false
 category: Audio
 also_in: [Guides]
 tags: [earbuds, TWS, audio, buying guide]
@@ -20,6 +22,8 @@ sources:
 True wireless (TWS) earbuds are now available from under ₹1,000 to well over ₹20,000. The spec sheets are full of terms like ANC, ENC, LDAC, low latency and "50 hours playback". This guide explains what each one means, so you know what's worth paying for.
 
 <!--more-->
+
+> **This guide has moved.** Its checklist is now part of our updated [Best TWS Earbuds Under ₹3,000 in India](/best-tws-earbuds-under-3000/#what-to-look-for), together with current picks and prices.
 
 ## Fit comes first
 

@@ -126,7 +126,7 @@ The battery of this watch looks good to me, it runs around 9–10 days. As per t
 
 If someone has to take a watch, I will tell him first to see a cheap watch. If time, notifications and basic features are coming fine in it, then there is no need to take costly watch. Take costly watch when its extra features are really of use.
 
-**Related reading:** [Smartwatch vs Fitness Band: Which Should You Buy?](/smartwatch-vs-fitness-band/) · [Apple Watch SE vs Samsung Galaxy Watch: Which Budget Smartwatch to Buy](/apple-watch-se-vs-samsung-galaxy-watch/) · [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/)
+**Related reading:** [Best Fitness Bands Around ₹3,000 in India (2026)](/best-fitness-bands-under-3000/) · [Apple Watch SE vs Samsung Galaxy Watch: Which Budget Smartwatch to Buy](/apple-watch-se-vs-samsung-galaxy-watch/) · [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/)
 
 ## The bottom line
 

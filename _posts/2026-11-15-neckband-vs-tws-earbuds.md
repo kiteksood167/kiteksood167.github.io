@@ -67,7 +67,7 @@ TWS earbuds are the lighter, cleaner option. There's nothing on your neck or col
 
 Neckbands spread the weight around your neck instead of in your ears, and the buds themselves are often light. The downsides are the band under a shirt collar, sweat building up in summer, and the cable "thump" you can hear when the wires brush against clothes while you walk.
 
-For running, gym sessions and sports, TWS earbuds are usually the better pick, because nothing bounces. If that's your main use, see our [TWS earbuds buying guide](/tws-earbuds-buying-guide/) for what to look for in fit and water resistance.
+For running, gym sessions and sports, TWS earbuds are usually the better pick, because nothing bounces. If that's your main use, see our [TWS earbuds buying guide](/best-tws-earbuds-under-3000/#what-to-look-for) for what to look for in fit and water resistance.
 
 ## Calls and microphones
 
@@ -145,7 +145,7 @@ For calls and long battery life, I consider a neckband better, because its batte
 
 I would suggest a neckband, especially the OnePlus Bullets Wireless Z3. In a ₹2,000 budget, it is the best option for good battery life, fast charging and daily calls.
 
-**Related reading:** [TWS Earbuds Buying Guide: ANC, Codecs, Battery and Mics Explained Simply](/tws-earbuds-buying-guide/) · [Best TWS Earbuds Under ₹3,000 in India (2026)](/best-tws-earbuds-under-3000/)
+**Related reading:** [What to Look for in TWS Earbuds](/best-tws-earbuds-under-3000/#what-to-look-for)
 
 ## The bottom line
 

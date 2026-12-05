@@ -1,9 +1,10 @@
 ---
-title: "Best Gift Gadgets Under ₹5,000 in India (2026): For Parents, Friends and Family"
-seo_title: "Best Gift Gadgets Under ₹5,000 in India"
-description: "Six gift gadgets under ₹5,000 for parents and friends: ANC earbuds, a GPS smartwatch, a power bank, a JBL speaker, an Echo Dot and a Fire TV Stick."
+title: "Best Gift Gadgets Under ₹2,000 and ₹5,000 in India (2026)"
+seo_title: "Best Gift Gadgets Under ₹2,000 and ₹5,000 in India"
+description: "Useful gift gadgets under ₹5,000 and under ₹2,000 for parents and friends: earbuds, smartwatches, power banks, speakers, an Echo Dot and a Fire TV Stick."
 date: 2026-10-29 15:30:00 +0530
-last_modified_at: 2026-11-25 19:32:00 +0530
+last_modified_at: 2026-12-05 12:30:00 +0530
+update_note: "Added our gifts under ₹2,000 section. OnePlus Nord Buds 3 Pro are out of stock on Amazon.in right now."
 category: Accessories
 also_in: [Audio, Wearables, Smart Home]
 tags: [gift ideas, Diwali gifts, birthday gifts, gadgets under 5000, earbuds, smartwatch, power bank, Bluetooth speaker, Echo Dot, Fire TV Stick]
@@ -104,13 +105,39 @@ It works in Hindi as well as English. It needs Wi-Fi and the Alexa app on someon
 
 > **Tip:** Set up gadgets like the Echo Dot, Fire TV Stick or smartwatch before you hand them over, especially to parents. Connecting it to Wi-Fi and the right apps first makes it a gift they can use from day one.
 
+## Smaller budget? Gifts under ₹2,000 {#gifts-under-2000}
+
+These six cost ₹1,000 to ₹2,000 at October 2026 sale prices. Prices move a lot, so check before you pay.
+
+| Gift | Price (Oct 2026) | Why it works as a gift | Best for |
+|---|---|---|---|
+| Wipro 16A Wi-Fi Smart Plug | around ₹1,000 | Makes an AC, geyser or lamp app- and voice-controlled | Parents, smart home beginners |
+| Xiaomi Power Bank 4i 10000mAh | around ₹1,250 | Everyone with a phone needs one | Commuters, students |
+| boAt Stone 352 Pro | around ₹1,500 | Loud, splash-resistant party speaker | Teenagers, hostel life |
+| Realme Buds T200 | around ₹1,780 | ANC plus LDAC at a low price | Music lovers |
+| CMF Buds Neo | around ₹1,800–2,000 | Long battery, dual-device pairing | Daily commuters |
+| Redmi Watch Move | around ₹2,000 | AMOLED smartwatch with calling | First smartwatch buyers |
+
+- **Realme Buds T200:** up to 32dB ANC, LDAC for Android phones, IP55 and up to 50 hours with the case (ANC off). LDAC does nothing for iPhone users.
+- **CMF Buds Neo:** adaptive ANC up to 35dB, Bluetooth 6.0 and dual-device connection, up to 52 hours with the case (ANC off). Sold mainly on Flipkart.
+- **Redmi Watch Move:** 1.85-inch AMOLED, Bluetooth calling, IP68 and up to 14 days of battery. No built-in GPS.
+- **Xiaomi Power Bank 4i 10000mAh:** up to 22.5W, one USB-C and two USB-A ports, about 280g. Roughly one full phone charge.
+- **boAt Stone 352 Pro:** 14W, IPX5 splash resistance, up to 12 hours; two can be paired for stereo.
+- **Wipro 16A Wi-Fi Smart Plug:** the 16A rating handles an AC or geyser, works with Alexa and Google Assistant, with schedules and energy tracking. No hub needed.
+
+{% include buy.html name="Realme Buds T200" query="realme Buds T200 ANC earbuds" note="32dB ANC, LDAC and up to 50 hours with the case" %}
+
+{% include buy.html name="Redmi Watch Move" query="Redmi Watch Move AMOLED smartwatch" note="1.85-inch AMOLED, calling and up to 14 days of battery" %}
+
+> **Tip:** Buy from the brand's own store or a "sold by" seller with high ratings, and keep the invoice in the box. The recipient will need it for warranty claims.
+
 ## How to choose the right gift
 
 - **For someone who travels or commutes:** the OnePlus Nord Buds 3 Pro or the Xiaomi power bank.
 - **For parents and grandparents:** the Echo Dot or the Fire TV Stick 4K Select.
 - **For teenagers and students:** the JBL Go 4 or the Nord Buds 3 Pro.
 - **For someone getting fit:** the Redmi Watch 5 Lite.
-- **For a smaller budget:** see our [gift gadgets under ₹2,000](/best-diwali-gift-gadgets-under-2000/).
+- **For a smaller budget:** see [gifts under ₹2,000](#gifts-under-2000) above.
 
 Before you pay, compare the final checkout price with the price history and bank offers. Our [gadget buying tips for online sales](/diwali-gadget-buying-tips/) explain how.
 
@@ -122,8 +149,12 @@ If for parents gift has to be taken in ₹5,000, then I will see a good smartwat
 
 My wife had given me Corseca neckband. It was very good and still also it is running. Its battery life is long and sound quality also was best.
 
-**Related reading:** [Best Gift Gadgets Under ₹2,000 in India (2026)](/best-diwali-gift-gadgets-under-2000/) · [Gadget Buying Tips for Online Sales in India](/diwali-gadget-buying-tips/) · [Best TWS Earbuds Under ₹3,000 in India (2026)](/best-tws-earbuds-under-3000/) · [Echo Dot vs Echo Pop: Which Alexa Speaker to Buy in India](/echo-dot-vs-echo-pop/)
+In ₹2,000 I will gift a power bank. I feel power bank is quite a useful thing. If the phone battery finishes then it comes in use, and almost everybody can need it.
+
+While taking gift, I see that it should be a thing of use for the other person. Rather than taking only good looking gift, it is better that take such thing which he can use daily and money also does not go much.
+
+**Related reading:** [Gadget Buying Tips for Online Sales in India](/diwali-gadget-buying-tips/) · [Best TWS Earbuds Under ₹3,000 in India (2026)](/best-tws-earbuds-under-3000/) · [Echo Dot vs Echo Pop: Which Alexa Speaker to Buy in India](/echo-dot-vs-echo-pop/)
 
 ## The bottom line
 
-The best gift under ₹5,000 is the one that fits the person's day. For most people, the **OnePlus Nord Buds 3 Pro** at around ₹2,800 is the safest pick. Choose the **Echo Dot** or **Fire TV Stick 4K Select** for parents, the **Redmi Watch 5 Lite** for someone getting fit, the **JBL Go 4** for students and travellers, and the **Xiaomi Power Bank 5i** for anyone who's always low on battery.
+The best gift under ₹5,000 is the one that fits the person's day. For most people, the **OnePlus Nord Buds 3 Pro** at around ₹2,800 is the safest pick when it is in stock (it is out of stock on Amazon.in in December 2026). Choose the **Echo Dot** or **Fire TV Stick 4K Select** for parents, the **Redmi Watch 5 Lite** for someone getting fit, the **JBL Go 4** for students and travellers, and the **Xiaomi Power Bank 5i** for anyone who's always low on battery. Under ₹2,000, ANC earbuds like the **Realme Buds T200** or a **Xiaomi Power Bank 4i** are the safest gifts.

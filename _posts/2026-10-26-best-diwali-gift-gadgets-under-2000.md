@@ -7,6 +7,8 @@ last_modified_at: 2026-11-25 19:27:00 +0530
 image: /assets/images/best-diwali-gift-gadgets-under-2000.jpg
 image_alt: "Wireless earbuds, a smartwatch, a power bank, a Bluetooth speaker and a smart plug on a table with diyas, marigolds and Diwali gift boxes"
 image_credit: "Illustration"
+noindex: true
+sitemap: false
 category: Accessories
 also_in: [Audio, Wearables, Smart Home]
 tags: [gift ideas, Diwali gifts, birthday gifts, budget gadgets, earbuds, smartwatch, power bank, Bluetooth speaker, smart plug]
@@ -18,6 +20,8 @@ sources:
 Whether it's a birthday, Rakhi, Diwali or a Secret Santa at work, ₹2,000 is the sweet spot for gifts to friends, siblings and colleagues. It's enough for a gadget people will use every day, not a gimmick that ends up in a drawer. Here are six picks from well-known brands, each checked against current Indian prices.
 
 <!--more-->
+
+> **This guide has moved.** Our gifts under ₹2,000 are now part of the updated [Best Gift Gadgets Under ₹2,000 and ₹5,000](/best-diwali-gift-gadgets-under-5000/#gifts-under-2000).
 
 ## Quick comparison
 
