@@ -9,3 +9,8 @@ Before writing, planning or editing any post, read **WRITING_GUIDE.md**, startin
 - Never invent his experience, never write his Our take, never claim he wrote every word (AI helps with research and drafts; his opinions are his own).
 - Pick topics he can add his own experience to. Prefer improving and merging existing posts over adding new ones.
 - Never rename post files or change their dates. Never use Search Console from a scheduled task.
+
+## Already scheduled posts (check before writing anything for these days)
+
+- **Mon 7 Dec 2026:** `_posts/2026-12-07-macbook-neo-vs-macbook-air-m5.md` is final (Kitek's approved Our take, real photos) and goes live by itself at 08:30 IST via the scheduled-publish workflow. Do not create, replace or publish any other post for 7 Dec. The only allowed change is rechecking the MacBook Neo / Air M5 prices.
+- Next: Wed 9 Dec = Mi TV / old smart TV (India) draft, needs Kitek's answers. See `_data/content_plan.yml` (`status: scheduled` = skip).
