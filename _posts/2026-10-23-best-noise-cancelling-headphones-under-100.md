@@ -2,8 +2,8 @@
 title: "Best Noise Cancelling Headphones Under $100 in 2026"
 description: "The best ANC headphones under $100 right now, from Sony, Soundcore, CMF and JLab, with current US prices, battery life and the trade-offs to know."
 date: 2026-10-23 08:47:00 +0530
-last_modified_at: 2026-11-26 16:55:00 +0530
-update_note: "November prices: CMF Headphone Pro hit a record-low $49, and JLab raised the JBuds Lux ANC list price to $84.99."
+last_modified_at: 2026-12-05 16:20:00 +0530
+update_note: "December prices: Sony WH-CH720N around $100, Soundcore Space One around $70 to $75 on sale."
 category: Global
 also_in: [Audio]
 tags: [headphones, noise cancelling, anc, buying guide, sony, soundcore, cmf, jlab, usa, uk]
@@ -21,7 +21,7 @@ sources:
   - name: "Prices: Amazon, Best Buy, Walmart, Target and JLab listings, November 2026"
 ---
 
-You no longer need to spend $300 or more to block out a noisy commute or open-plan office. In November 2026, several over-ear headphones with active noise cancellation (ANC) sell for under $100, and a few of them come close to the premium models on battery life and features. Here are the ones worth buying, and what you give up compared with a flagship pair.
+You no longer need to spend $300 or more to block out a noisy commute or open-plan office. In December 2026, several over-ear headphones with active noise cancellation (ANC) sell for under $100, and a few of them come close to the premium models on battery life and features. Here are the ones worth buying, and what you give up compared with a flagship pair.
 
 <!--more-->
 
@@ -34,11 +34,11 @@ You no longer need to spend $300 or more to block out a noisy commute or open-pl
 | CMF Headphone Pro | around $49 to $79 | up to 50 hours | LDAC | Yes (dual device) | Battery life and style |
 | JLab JBuds Lux ANC | list $84.99, cheaper on sale | 40+ hours | No | Yes | Tightest budgets |
 
-Prices are US prices seen at Amazon, Best Buy, Walmart and Target in November 2026. Headphone prices change almost weekly, so check before you buy.
+Prices are US prices seen at Amazon, Best Buy, Walmart and Target in late November and early December 2026. Headphone prices change almost weekly, so check before you buy.
 
 ## 1. Sony WH-CH720N: the best pick for most people
 
-Sony's entry-level noise cancelling headphones have a list price of $179.99, but in November 2026 they are selling for around $88 at Best Buy and Amazon (some colors cost more). At that price, they are the easiest recommendation on this list. In the UK, they have been listed for around £63.
+Sony's entry-level noise cancelling headphones have a list price of $179.99, and in early December 2026 they were around $100 at Amazon and Walmart; they have dropped as low as $88 in 2026 sales. At that price, they are the easiest recommendation on this list. In the UK, they have been listed for around £63.
 
 The biggest draw is comfort. At 192 grams, Sony calls them its lightest wireless ANC headphones, and the low weight makes a real difference on long flights or a full workday. Battery life is rated at up to 35 hours with ANC on and 50 hours with it off, and a three-minute charge adds about an hour of playback.
 
@@ -50,7 +50,7 @@ The trade-offs: the plastic build feels cheap, the headphones don't fold, there'
 
 ## 2. Soundcore Space One: strong noise cancelling for the money
 
-Anker's Soundcore Space One has a $99.99 list price, which is what Walmart, Target and Newegg charge in November 2026. Costco members got it for $64.99 in an October deal, so it's worth waiting for a sale. It's a good choice if blocking noise is your top priority.
+Anker's Soundcore Space One has a $99.99 list price, but around December 1, 2026 it was about $70 to $75 at Amazon, Best Buy and Soundcore's own store. Prices bounce back to $99.99 quickly, so buy it on sale. It's a good choice if blocking noise is your top priority.
 
 It uses adaptive ANC, which adjusts the strength of the noise cancelling based on your surroundings. Battery life is rated at up to 40 hours with ANC on and 55 hours with it off, and a five-minute charge gives around four hours of listening. It supports multipoint and the LDAC codec for higher-quality Bluetooth audio from Android phones.
 
@@ -102,7 +102,7 @@ Cheaper ANC headphones have come a long way, but there are still gaps compared w
 - **Hate charging?** The CMF Headphone Pro lasts the longest between charges.
 - **Spending as little as possible?** Wait for a JLab JBuds Lux ANC deal near $50.
 
-Black Friday is less than two weeks away, and headphones are among the most heavily discounted products each year. If none of these is at the price listed above, waiting for the sales may save you more. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check a deal's price history, and our list of [Black Friday and Cyber Monday 2026 tech deals worth buying](/black-friday-cyber-monday-2026-tech-deals-worth-buying/) picks out the discounts that are real.
+Headphones are among the most heavily discounted products around the holidays. If none of these is at the price listed above, waiting a week or two may save you more. Our guide to [spotting a real discount](/diwali-gadget-buying-tips/#black-friday) shows how to check a deal's price history.
 
 ## Our take
 

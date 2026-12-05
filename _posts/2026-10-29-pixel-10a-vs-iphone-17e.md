@@ -3,8 +3,8 @@ title: "Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes"
 seo_title: "Pixel 10a vs iPhone 17e: Which to Buy?"
 description: "Both phones now cost $699 with 256GB. We compare the Pixel 10a and iPhone 17e on screen, speed, cameras, battery and updates to help you choose."
 date: 2026-10-29 20:00:00 +0530
-last_modified_at: 2026-11-22 10:00:00 +0530
-update_note: "The Google Store takes $50 off the Pixel 10a until December 1, and Amazon has a similar $50 cut."
+last_modified_at: 2026-12-05 16:00:00 +0530
+update_note: "December: Pixel 10a still around $549 on sale; the Google Store deal ran until December 5."
 category: Global
 also_in: [Phones]
 image: /assets/images/pixel-10a-vs-iphone-17e.jpg
@@ -53,7 +53,7 @@ Both phones went up by $100 this autumn, as memory chip costs rose across the in
 
 If 128GB is enough for you, and it is for most people who keep photos in the cloud, the Pixel saves you $100.
 
-**Black Friday deal (November 2026):** The Google Store is taking **$50 off the unlocked Pixel 10a** from November 19 to December 1, and Amazon has cut the 128GB model by $50 to just under $550, according to PhoneArena. That puts the Pixel about $150 below the iPhone 17e's $699 list price.
+**Holiday deals (December 2026):** The Google Store's **$50 off the unlocked Pixel 10a** (128GB for $549) was extended to December 5, and Amazon has also listed it at around $549. Woot has sold it for $450 for a limited time. At $549, the Pixel is $150 below the iPhone 17e's $699 list price.
 
 ## Display: Pixel wins clearly
 
@@ -109,7 +109,7 @@ The bigger question is which system you already use. If you have a Mac, an Apple
 
 {% include buy.html name="Apple iPhone 17e" query="Apple iPhone 17e 256GB" store="us" note="A19 chip, MagSafe, 256GB as standard" %}
 
-With Black Friday on November 27 and the Pixel 10a already $50 off, it's worth checking for deals before you buy (here's [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday)). After two price hikes, though, we wouldn't expect either phone to drop back to its spring price.
+The Pixel 10a is often $50 off, so it's worth checking for deals before you buy (here's [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday)). After two price hikes, though, we wouldn't expect either phone to drop back to its spring price.
 
 **Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Best Budget Phones Under $300 in 2026](/best-budget-phones-under-300/) · [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/)
 

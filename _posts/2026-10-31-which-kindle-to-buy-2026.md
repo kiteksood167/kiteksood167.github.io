@@ -106,7 +106,7 @@ If you mostly read novels and regular books, the Kindle Paperwhite is enough. It
 
 For me, paying $20 extra to remove ads isn't worth it, because the ads don't disturb the reading experience much. I'd rather save that $20.
 
-> **Tip:** Don't pay full price if you can wait a few weeks. Kindles are usually discounted around Black Friday and Cyber Monday, so check the price history before you buy and make sure a "deal" is on the 2026 model, not last year's.
+> **Tip:** Don't pay full price if you can wait a few weeks. Kindles are usually discounted around Prime Day, Black Friday and the run-up to Christmas, so check the price history before you buy and make sure a "deal" is on the 2026 model, not last year's.
 
 ## Should you buy a 2024 Paperwhite instead?
 

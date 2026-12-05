@@ -39,7 +39,7 @@ sources:
     url: "https://gadgets.beebom.com/news/motorola-signature-launched-in-india-key-specs-price-availability"
 ---
 
-Motorola has officially launched the **Signature 27** in the US at **$1,599.99**, the highest price it has ever set for a phone in America. It's Motorola's most powerful phone yet, with Qualcomm's **Snapdragon 8 Elite Extreme Gen 6**, a **200MP periscope zoom camera**, a **7,000mAh battery** and **seven years of OS updates**. Pre-orders open on **November 19**, and it goes on sale on **November 26**, the day before Black Friday.
+Motorola has officially launched the **Signature 27** in the US at **$1,599.99**, the highest price it has ever set for a phone in America. It's Motorola's most powerful phone yet, with Qualcomm's **Snapdragon 8 Elite Extreme Gen 6**, a **200MP periscope zoom camera**, a **7,000mAh battery** and **seven years of OS updates**. Pre-orders opened on **November 19**, and it went on sale on **November 26**.
 
 <!--more-->
 
@@ -114,7 +114,7 @@ These are Motorola's official specs, as reported by Android Headlines and Techae
   <figcaption>Illustration</figcaption>
 </figure>
 
-> **Tip:** The Signature 27 goes on sale on November 26, right before Black Friday on November 27. Brand-new flagships rarely get big discounts in their first week, but retailers sometimes add gift cards or free accessories, so compare Motorola.com, Amazon and Best Buy before you pre-order. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains what to check.
+> **Tip:** The Signature 27 went on sale on November 26. Brand-new flagships rarely get big discounts in their first weeks, but retailers sometimes add gift cards or free accessories, so compare Motorola.com, Amazon and Best Buy before you buy. Our guide on [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday) explains what to check.
 
 ## Is it worth $1,599?
 
@@ -142,4 +142,4 @@ For me, 7 years of software updates is more important. The 200MP zoom camera is 
 
 ## The bottom line
 
-The Motorola Signature 27 is official in the US at $1,599.99 for 12GB + 512GB, with pre-orders from November 19 and sales from November 26 at Motorola.com, Amazon and Best Buy. It brings a Snapdragon 8 Elite Extreme Gen 6 chip, a 200MP periscope zoom, a 7,000mAh battery with 90W charging and seven years of updates. UK and European prices haven't been announced. It's Motorola's most ambitious phone yet, but at this price, it's worth waiting for full reviews before you buy.
+The Motorola Signature 27 is official in the US at $1,599.99 for 12GB + 512GB, and has been on sale since November 26 at Motorola.com, Amazon and Best Buy. It brings a Snapdragon 8 Elite Extreme Gen 6 chip, a 200MP periscope zoom, a 7,000mAh battery with 90W charging and seven years of updates. UK and European prices haven't been announced. It's Motorola's most ambitious phone yet, but at this price, it's worth waiting for full reviews before you buy.

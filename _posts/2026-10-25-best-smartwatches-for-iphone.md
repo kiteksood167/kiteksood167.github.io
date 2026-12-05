@@ -2,8 +2,8 @@
 title: "Best Smartwatches for iPhone in 2026"
 description: "The best smartwatches for iPhone right now, from Apple Watch Series 12, SE 3 and Ultra 4 to Garmin and Amazfit, with current US prices and trade-offs."
 date: 2026-10-25 08:47:00 +0530
-last_modified_at: 2026-11-26 16:55:00 +0530
-update_note: "November prices: Ultra 4 is $699.99 and Forerunner 570 is $449.99 at Amazon; Series 12 is near full price."
+last_modified_at: 2026-12-05 15:40:00 +0530
+update_note: "December prices: Series 12 from $329 and SE 3 at $199 at Amazon; Ultra 4 around $735 to $775."
 category: Global
 also_in: [Wearables]
 image: /assets/images/best-smartwatches-for-iphone.jpg
@@ -18,27 +18,29 @@ sources:
     url: "https://www.phonearena.com/phones/Apple-Watch-Series-12-42mm_id13051"
   - name: "MacRumors: Apple Watch Ultra 4 gets $99 Amazon discounts"
     url: "https://www.macrumors.com/2026/11/09/apple-watch-ultra-4-99-discounts-2/"
+  - name: "MacPrices.net: Apple Watch prices (December 2026)"
+    url: "https://www.macprices.net/apple-watch/"
   - name: "The Gadgeteer: Early Black Friday Apple Watch deals at Amazon"
     url: "https://the-gadgeteer.com/2026/11/10/early-black-friday-apple-watch-deals-are-live-at-amazon-with-up-to-150-off/"
   - name: "Gadgets & Wearables: Garmin Black Friday 2026 deals"
     url: "https://gadgetsandwearables.com/2026/11/13/garmin-black-friday-2026-deals/"
 ---
 
-If you own an iPhone, the smartwatch question is simpler than it is on Android, because the Apple Watch is built to work with it and most big Android watches don't work with iPhones at all. But "just buy an Apple Watch" still leaves you choosing between three models, and a couple of non-Apple watches are worth a look if you hate charging every night. Here's what to buy in November 2026, and why.
+If you own an iPhone, the smartwatch question is simpler than it is on Android, because the Apple Watch is built to work with it and most big Android watches don't work with iPhones at all. But "just buy an Apple Watch" still leaves you choosing between three models, and a couple of non-Apple watches are worth a look if you hate charging every night. Here's what to buy this December, and why.
 
 <!--more-->
 
 ## Quick picks
 
-| Watch | Price (Nov 2026) | Battery (rated) | Best for |
+| Watch | Price (early Dec 2026) | Battery (rated) | Best for |
 |---|---|---|---|
-| Apple Watch Series 12 | from $399 (42mm), $449 (46mm) | up to 24 hours | Most iPhone owners |
-| Apple Watch SE 3 | from $249, around $240 at Amazon | up to 18 hours | Best value Apple Watch |
-| Apple Watch Ultra 4 | from $799, $699.99 at Amazon | up to 50 hours | Outdoors, diving, two-day battery |
-| Garmin Forerunner 570 | list $549.99, $449.99 on sale | up to 10–11 days | Runners and serious training |
+| Apple Watch Series 12 | list $399 (42mm), $449 (46mm); $329 / $379 at Amazon | up to 24 hours | Most iPhone owners |
+| Apple Watch SE 3 | list $249; $199 at Amazon | up to 18 hours | Best value Apple Watch |
+| Apple Watch Ultra 4 | list $799; around $735–$775 at Amazon | up to 50 hours | Outdoors, diving, two-day battery |
+| Garmin Forerunner 570 | list $549.99, around $430–$450 on sale | up to 10–11 days | Runners and serious training |
 | Amazfit Active 2 | from $99.99 | about 10 days | Tight budgets, long battery |
 
-Prices are US list prices and retailer prices seen in mid-November 2026. Early Black Friday deals have started, and discounts come and go every week, so check before you buy.
+Prices are US list prices and Amazon prices seen in early December 2026. Holiday discounts come and go every week, so check before you buy.
 
 ## Which watches work with an iPhone?
 
@@ -46,7 +48,7 @@ Before the picks, one thing to know: Samsung's Galaxy Watch and Google's Pixel W
 
 ## 1. Apple Watch Series 12: the best for most people
 
-Apple announced the Series 12 in September 2026, and it starts at $399 for the 42mm GPS model and $449 for the 46mm model. It hit around $350 during October's Prime Day sale, but in mid-November 2026 Amazon's price for the 42mm model is barely below Apple's, and the 46mm costs more at Amazon than from Apple. Watch for a Black Friday cut before buying.
+Apple announced the Series 12 in September 2026, and it starts at $399 for the 42mm GPS model and $449 for the 46mm model. It dropped to $299 at Walmart and Amazon around Black Friday, and in early December 2026 Amazon had the 42mm GPS model at $329 and the 46mm at $379.
 
 The main upgrade is a new health sensing system. Apple says it now measures heart rate every five seconds and checks heart rate variability (HRV) much more often, and it adds a daily Readiness score from 0 to 10 that suggests whether you should rest or push harder. The ECG app, sleep apnea notifications, Fall Detection and Emergency SOS all carry over. The aluminum models also get tougher front glass, which Apple calls Ceramic Shield 2.
 
@@ -58,7 +60,7 @@ The catch is that it's still a charge-every-day watch, and if you already own a 
 
 ## 2. Apple Watch SE 3: the best value
 
-The SE 3 is the Apple Watch to get if you mainly want notifications, Apple Pay, fitness tracking and safety features without paying Series prices. It lists at $249 for the 40mm GPS model and $279 for the 44mm, and Amazon had the 40mm at $239.99 in mid-November 2026 (it dropped to $199 in October).
+The SE 3 is the Apple Watch to get if you mainly want notifications, Apple Pay, fitness tracking and safety features without paying Series prices. It lists at $249 for the 40mm GPS model and $279 for the 44mm, and Amazon had the 40mm at $199 in early December 2026 (it briefly hit $179 around Black Friday).
 
 It's not a stripped-down watch anymore. It has an always-on display, the S10 chip, a temperature sensor, sleep apnea notifications and fast charging (up to 80% in about 45 minutes). Battery life is rated at up to 18 hours, or 32 hours in Low Power Mode.
 
@@ -73,11 +75,11 @@ What you give up compared with the Series 12: no ECG app, a dimmer screen (1,000
 
 ## 3. Apple Watch Ultra 4: for the outdoors and two-day battery
 
-The Ultra 4 starts at $799 with a 49mm titanium case, and every model includes cellular. Amazon has it at $699.99, $99 off, on several band options in November 2026, which matches its lowest price so far.
+The Ultra 4 starts at $799 with a 49mm titanium case, and every model includes cellular. It dropped to $649 at Amazon on Cyber Monday, and in early December 2026 Amazon had most band options at around $735 to $775.
 
 You pay for battery life and toughness. It's rated at up to 50 hours of normal use, or up to 84 hours in Low Power Mode, so most people can skip a night of charging. The screen reaches 3,000 nits, it has precision dual-frequency GPS, 100m water resistance with a depth gauge to 40m, and satellite features for Emergency SOS, Find My and Messages when you're out of cell coverage.
 
-It's big and heavy for a small wrist, and most people won't use the diving or satellite features. If you're a hiker, trail runner, cyclist or diver, though, it's the most capable watch for an iPhone. The older Ultra 3 dropped to $549 at Best Buy in mid-November and is a reasonable way to save.
+It's big and heavy for a small wrist, and most people won't use the diving or satellite features. If you're a hiker, trail runner, cyclist or diver, though, it's the most capable watch for an iPhone. The older Ultra 3 (GPS + Cellular) was $549 at Amazon in early December 2026 and is a reasonable way to save.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/runner-sport-watch-sunrise.jpg" alt="Runner checking a round sport watch with a GPS route on a riverside path at sunrise" loading="lazy">
@@ -86,7 +88,7 @@ It's big and heavy for a small wrist, and most people won't use the diving or sa
 
 ## 4. Garmin Forerunner 570: for runners who want more battery
 
-If running or triathlon training matters more to you than apps, look at Garmin. The Forerunner 570 lists at $549.99 and is $449.99 at Amazon and Garmin in mid-November 2026.
+If running or triathlon training matters more to you than apps, look at Garmin. The Forerunner 570 lists at $549.99, and it has sold for around $430 to $450 at Amazon in recent sales.
 
 Garmin rates it at up to 10 days (42mm) or 11 days (47mm) in smartwatch mode and up to 18 hours with GPS on. It has a bright AMOLED screen, training readiness, training status and HRV status tools that tell you when to push or rest, and a built-in speaker and microphone for calls when your phone is nearby. Garmin's training data is the main reason to choose it over an Apple Watch.
 
@@ -96,7 +98,7 @@ The trade-off is a weaker smartwatch experience on iPhone: no third-party app st
 
 ## 5. Amazfit Active 2: the budget alternative
 
-If you want a capable watch for around $100, the Amazfit Active 2 is the one to consider. Amazfit's US store lists it at $99.99, or $129.99 for the Premium version with a leather strap, in November 2026.
+If you want a capable watch for around $100, the Amazfit Active 2 is the one to consider. Amazfit's US store lists it at $99.99, or $129.99 for the Premium version with a leather strap, in late 2026.
 
 It offers about 10 days of battery in normal use (about 19 days in low power mode), a bright AMOLED screen rated up to 2,000 nits, built-in GPS, 5 ATM water resistance, and tracking for heart rate, blood oxygen, HRV, sleep and skin temperature. It works with iPhones running iOS 14 or later through the free Zepp app.
 
@@ -110,7 +112,7 @@ The limits are the ones you'd expect at this price. Message replies don't work o
 - **You train for races:** Garmin Forerunner 570.
 - **You want about a week or more of battery for around $100:** Amazfit Active 2.
 
-Black Friday is on November 27, and Apple Watches are usually among the most discounted gadgets. If none of these is near the prices above, waiting until then could save you money. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check.
+Apple Watches are among the most discounted gadgets in December, and Amazon usually extends returns over the holidays (into January for many purchases). If none of these is near the prices above, waiting a week or two can save you money. Our guide to [spotting a real discount](/diwali-gadget-buying-tips/#black-friday) explains how to check.
 
 ## Our take
 

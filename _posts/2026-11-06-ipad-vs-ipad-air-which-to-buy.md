@@ -2,6 +2,8 @@
 title: "iPad vs iPad Air: Which iPad Should You Buy in 2026?"
 seo_title: "iPad vs iPad Air 2026: Which Should You Buy?"
 description: "The A16 iPad costs $449 and the M4 iPad Air $749 after Apple's price rises. We compare screen, speed, Apple Intelligence, Pencil and keyboard support."
+last_modified_at: 2026-12-05 16:10:00 +0530
+update_note: "December: Amazon has the A16 iPad at $379 to $399 and the M4 iPad Air at $599."
 date: 2026-11-06 19:05:00 +0530
 category: Global
 also_in: [Guides]
@@ -53,7 +55,7 @@ Prices are Apple's list prices for Wi-Fi models after the June 25 increase, acco
 
 The A16 iPad went up from **$349 to $449** (£329 to £429), and the 11-inch iPad Air from **$599 to $749** (£599 to £749). That's a $300 difference for the same 128GB of storage.
 
-Retailers such as Amazon and Best Buy often discount both, especially around Black Friday on November 27, so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) shows how to check price history.
+Retailers such as Amazon and Best Buy often discount both. In early December 2026, Amazon had the A16 iPad at $379 to $399 and the M4 iPad Air at $599, which shrinks the gap to about $200. Our guide on [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday) shows how to check price history.
 
 ## Performance and Apple Intelligence: the biggest difference
 
@@ -97,7 +99,7 @@ A new 12th-generation iPad with an A18 chip and Apple Intelligence has been rumo
 - You're buying for a child or a student on a budget
 - You don't care about Apple Intelligence
 
-{% include buy.html name="Apple iPad (A16)" query="Apple iPad 11th generation A16 128GB" store="us" note="From $449; often discounted around Black Friday" %}
+{% include buy.html name="Apple iPad (A16)" query="Apple iPad 11th generation A16 128GB" store="us" note="List $449; $379 to $399 at Amazon in Dec 2026" %}
 
 **Buy the iPad Air if:**
 - You edit photos or video, draw seriously, or play demanding games
@@ -120,4 +122,4 @@ Performance is more important, after that price, and lastly Apple Pencil and key
 
 ## The bottom line
 
-The **iPad (A16)** at $449 or £429 is the right choice for most people who want a tablet for streaming, browsing, notes and schoolwork. The **iPad Air (M4)** at $749 or £749 is worth the extra $300 if you need real performance, Apple Intelligence, a better laminated screen, the Apple Pencil Pro or a 13-inch size. Whichever you choose, check for Black Friday discounts before you pay full price.
+The **iPad (A16)** at $449 or £429 is the right choice for most people who want a tablet for streaming, browsing, notes and schoolwork. The **iPad Air (M4)** at $749 or £749 is worth the extra $300 if you need real performance, Apple Intelligence, a better laminated screen, the Apple Pencil Pro or a 13-inch size. Whichever you choose, check for a holiday discount before you pay full price.

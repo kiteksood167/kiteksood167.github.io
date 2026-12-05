@@ -1,13 +1,15 @@
 ---
 title: "Best Robot Vacuums Under $300 in 2026"
 description: "The best robot vacuums under $300 right now: Roborock Q7 M5+, Dreame D20 Air Plus and MOVA S10, with current US prices and what each one misses."
+last_modified_at: 2026-12-05 16:05:00 +0530
+update_note: "December prices: Roborock Q7 M5+ has sold for $200 to $250 at Amazon; Dreame's sale ends December 6."
 date: 2026-11-14 08:48:00 +0530
 image: /assets/images/best-robot-vacuums-under-300.jpg
 image_alt: "A round robot vacuum gliding across a wooden living room floor at night, leaving green and orange light trails"
 image_credit: "Illustration, not an actual product"
 category: Global
 also_in: [Smart Home, Guides]
-tags: [robot vacuum, roborock q7 m5, dreame d20 air plus, mova s10, black friday, budget, usa]
+tags: [robot vacuum, roborock q7 m5, dreame d20 air plus, mova s10, holiday deals, budget, usa]
 affiliate: true
 sources:
   - name: "RTINGS: The best budget robot vacuums"
@@ -31,14 +33,14 @@ We haven't tested these robots ourselves. The picks are based on specs, current 
 
 ## Quick comparison
 
-| Robot | Price (Nov 2026) | Navigation | Self-empty dock | Mopping | Best for |
+| Robot | Price (early Dec 2026) | Navigation | Self-empty dock | Mopping | Best for |
 |---|---|---|---|---|---|
-| **Roborock Q7 M5+** | around $250–$300 | LiDAR | Yes (2.7L bag, up to 7 weeks) | Basic pad | Most homes |
+| **Roborock Q7 M5+** | around $200–$300 | LiDAR | Yes (2.7L bag, up to 7 weeks) | Basic pad | Most homes |
 | **Dreame D20 Air Plus** | around $228 | LiDAR | Yes (4L bag, up to 120 days) | Basic pad | Best value with a dock |
 | **Roborock Q7 M5** (no dock) | around $200 | LiDAR | No | Basic pad | Smaller homes |
 | **MOVA S10** | often under $200 | LiDAR | No (Plus version has one) | Vibrating pad with carpet lift | Tightest budgets |
 
-Prices change almost daily in November, so check the listing before you buy.
+Prices change almost daily before Christmas, so check the listing before you buy.
 
 ## What to look for at this price
 
@@ -61,9 +63,9 @@ The **Roborock Q7 M5** is RTINGS' top budget robot vacuum, and the **Q7 M5+** is
 
 Roborock rates it at 10,000Pa with a Carpet Boost mode that raises suction on rugs. It uses a rubber comb-style main brush and an anti-tangle side brush to reduce hair wrapping. The dock holds a 2.7-liter bag that Roborock says lasts up to seven weeks. The mop has three water levels and is meant for light cleaning.
 
-It costs around $300 on Roborock's US store and has recently sold for around $250 at Amazon (November 2026). Reviewers' main complaints: the mop only handles light dirt, and it doesn't have camera-based obstacle avoidance, so pick up cables and socks before a run.
+Its list price is $359.99 at Amazon, Roborock's US store had it at $299.99, and Amazon dropped it to $199.99 in mid-November 2026; around $250 is a fair sale price. Reviewers' main complaints: the mop only handles light dirt, and it doesn't have camera-based obstacle avoidance, so pick up cables and socks before a run.
 
-{% include buy.html name="Roborock Q7 M5+ with auto-empty dock" query="Roborock Q7 M5+ robot vacuum" store="us" note="Around $250 to $300 in November 2026" %}
+{% include buy.html name="Roborock Q7 M5+ with auto-empty dock" query="Roborock Q7 M5+ robot vacuum" store="us" note="Around $200 to $300 (late 2026); list $359.99" %}
 
 ## 2. Dreame D20 Air Plus: best value with a dock
 
@@ -71,13 +73,13 @@ The **Dreame D20 Air Plus** gets you LiDAR and a self-emptying dock for less tha
 
 Mopping happens in the same pass as vacuuming, with an electronically controlled water tank. But the pad doesn't lift on carpet, so you'll want to remove it or set no-go zones over rugs when mopping.
 
-It costs around $228 on Dreame's US store, in a sale that Dreame says runs until December 6 (November 2026). The downsides: like most budget robots, it can't spot small objects such as cables, it connects only to 2.4GHz Wi-Fi, and the LiDAR turret makes it too tall for some low sofas. If you see the closely related **Dreame D20 Plus** under $300 instead, Vacuum Wars rates it highly for carpet and pet hair pickup, though it scored poorly on obstacle avoidance.
+It cost around $228 on Dreame's US store in a holiday sale that Dreame said runs until December 6, 2026; check the price after that. The downsides: like most budget robots, it can't spot small objects such as cables, it connects only to 2.4GHz Wi-Fi, and the LiDAR turret makes it too tall for some low sofas. If you see the closely related **Dreame D20 Plus** under $300 instead, Vacuum Wars rates it highly for carpet and pet hair pickup, though it scored poorly on obstacle avoidance.
 
 {% include buy.html name="Dreame D20 Air Plus" query="Dreame D20 Air Plus robot vacuum" store="us" note="Around $228 in Dreame's sale until December 6" %}
 
 ## 3. Roborock Q7 M5 (no dock): best for smaller homes
 
-If you live in a small apartment and don't mind emptying a bin, the standard **Roborock Q7 M5** gives you the same robot as our top pick without the dock. That saves money and floor space. It's around $200 on Roborock's US store (November 2026), and it has been cheaper at Amazon during some sales.
+If you live in a small apartment and don't mind emptying a bin, the standard **Roborock Q7 M5** gives you the same robot as our top pick without the dock. That saves money and floor space. It's around $150 to $200 (late 2026), and it has been cheaper at Amazon during some sales.
 
 Tom's Guide praised its suction, carpet cleaning and edge detection, while noting that hair can still tangle in the brush and the mop is only for light cleaning. The docked version is sold as a separate bundle, so if you think you'll want self-emptying, get the Q7 M5+ from the start.
 
@@ -105,7 +107,7 @@ Be realistic about the limits of this price range:
 - **Roller or spinning mops** that actually scrub are rare under $300. Budget pads mainly wipe.
 - **Hot-water washing, auto-refill and detergent dispensing** are premium features.
 
-If any of these matter, it's worth watching Black Friday prices on step-up models, but check the price history first so you don't pay for a fake discount.
+If any of these matter, it's worth watching sale prices on step-up models, but check the price history first so you don't pay for a fake discount.
 
 ## Our take
 
@@ -121,7 +123,7 @@ In my view, a self-emptying dock is better because we don't have to empty the du
 
 With a $300 budget, I would give the most importance to mapping, so that the robot can clean the whole house efficiently and doesn't miss any area. The suction should also be good.
 
-**Related reading:** [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday) · [Best 65 Inch TV in 2026: Top Picks Before Black Friday](/best-65-inch-tv-2026/) · [Best Video Doorbells Under $150 in 2026](/best-video-doorbells-under-150/)
+**Related reading:** [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday) · [Best 65 Inch TV in 2026: Top Picks for the Holidays](/best-65-inch-tv-2026/) · [Best Video Doorbells Under $150 in 2026](/best-video-doorbells-under-150/)
 
 ## The bottom line
 

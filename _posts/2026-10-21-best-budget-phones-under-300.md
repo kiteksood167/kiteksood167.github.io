@@ -70,7 +70,7 @@ It shares the Dimensity 6300 chip and 5,200mAh battery with the Moto G, and it a
   <figcaption>Illustration</figcaption>
 </figure>
 
-> **Tip:** At this price, the sale price matters more than the list price. Motorola and Samsung budget phones regularly drop $50 to $70 below list at Amazon, Best Buy and Woot. If a phone on this list is at full price today, waiting a couple of weeks, or for Black Friday ([here is how to spot a real deal](/diwali-gadget-buying-tips/#black-friday)), often pays off.
+> **Tip:** At this price, the sale price matters more than the list price. Motorola and Samsung budget phones regularly drop $50 to $70 below list at Amazon, Best Buy and Woot. If a phone on this list is at full price today, waiting a couple of weeks for the next sale often pays off ([here is how to spot a real deal](/diwali-gadget-buying-tips/#black-friday)).
 
 ## Worth stretching for: Samsung Galaxy A27 5G
 
@@ -110,7 +110,7 @@ While taking a cheap phone, I first see the processor and battery. Phone has to 
 
 If someone has to take a phone in less budget, I will tell that first see your need. Don't take only by seeing the camera or look of the phone. Battery, processor and how smooth the phone runs, this also should be seen. If good phone is getting in less price then there is no need to take costly one.
 
-**Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Black Friday 2026 Phone Deals: Which Discounts Are Actually Worth It](/black-friday-2026-phone-deals-worth-it/) · [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/)
+**Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/)
 
 ## The bottom line
 

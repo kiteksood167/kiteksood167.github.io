@@ -2,10 +2,12 @@
 title: "Apple Watch SE vs Samsung Galaxy Watch: Which Budget Smartwatch to Buy"
 seo_title: "Apple Watch SE vs Galaxy Watch: Budget Pick"
 description: "Apple Watch SE 3 vs Samsung Galaxy Watch 8: prices, health features, battery and phone compatibility compared, so you can pick the right budget smartwatch."
+last_modified_at: 2026-12-05 16:15:00 +0530
+update_note: "December: Apple Watch SE 3 is $199 at Amazon."
 date: 2026-11-10 08:47:00 +0530
 category: Global
 also_in: [Wearables]
-tags: [apple watch se 3, galaxy watch 8, galaxy watch 9, smartwatch, comparison, black friday, usa, uk]
+tags: [apple watch se 3, galaxy watch 8, galaxy watch 9, smartwatch, comparison, holiday deals, usa, uk]
 affiliate: true
 image: /assets/images/apple-watch-se-vs-samsung-galaxy-watch.jpg
 image_alt: "A square smartwatch and a round smartwatch with colourful watch faces side by side on a dark surface with green and orange light"
@@ -80,7 +82,7 @@ It also has more health sensors. You get ECG, blood oxygen, skin temperature, an
 
 The catch is that some of the best health features are Samsung-phone only. Samsung says ECG, irregular heart rhythm notifications and sleep apnea features require a Samsung Galaxy phone. If you use a Pixel, OnePlus or Motorola phone, the Watch 8 still works, but you lose those.
 
-> **Tip:** Check prices against the list price before you buy. Both watches are discounted often, and the SE 3 has sold for around $199 at Amazon several times this year, so a "$50 off" Black Friday tag may be the normal sale price rather than a special deal.
+> **Tip:** Check prices against the list price before you buy. Both watches are discounted often, and the SE 3 has sold for around $199 at Amazon several times this year, so a "$50 off" holiday tag may be the normal sale price rather than a special deal.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/smartwatch-phone-sleep-data-bedside.jpg" alt="A smartwatch showing heart rate and a phone showing sleep data side by side on a bedside table under a lamp" loading="lazy">
@@ -118,4 +120,4 @@ Health tracking is the most important aspect, followed by battery life, and then
 
 ## The bottom line
 
-The Apple Watch SE 3 and Galaxy Watch 8 are both strong budget smartwatches, but they don't really compete, because each one only works with its own type of phone. iPhone owners should get the SE 3, which now has an always-on screen and a fast chip from around $249 (November 2026). Android owners should get the Galaxy Watch 8, which adds ECG, blood oxygen and a brighter sapphire screen, and is usually well below its $349.99 list price. Wait for a sale on either one, and compare against recent prices before you call it a deal.
+The Apple Watch SE 3 and Galaxy Watch 8 are both strong budget smartwatches, but they don't really compete, because each one only works with its own type of phone. iPhone owners should get the SE 3, which now has an always-on screen and a fast chip from $249 list, or $199 at Amazon in early December 2026. Android owners should get the Galaxy Watch 8, which adds ECG, blood oxygen and a brighter sapphire screen, and is usually well below its $349.99 list price. Wait for a sale on either one, and compare against recent prices before you call it a deal.

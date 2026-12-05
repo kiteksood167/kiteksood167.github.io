@@ -3,8 +3,8 @@ title: "Best Tablets Under $300 in 2026: iPad, Galaxy Tab and Budget Picks"
 seo_title: "Best Tablets Under $300 in 2026"
 description: "The best tablets under $300 right now, from the A16 iPad on sale to Samsung's Galaxy Tab A11+ and a $75 Fire tablet, with prices and who each suits."
 date: 2026-10-28 20:38:00 +0530
-last_modified_at: 2026-11-06 19:10:00 +0530
-update_note: "Corrected the iPad's list price to $449, after Apple's June 2026 price rise."
+last_modified_at: 2026-12-05 15:45:00 +0530
+update_note: "December: the A16 iPad is $379 to $399 on sale, still above $300; seasonal lines updated."
 image: /assets/images/best-tablets-under-300.jpg
 image_alt: "Four tablets of different sizes with colourful screens lined up on a wooden desk next to a stylus and a blank price tag"
 image_credit: "Illustration, not the actual products"
@@ -20,7 +20,7 @@ sources:
   - name: "TechRadar (Amazon Fire tablet coverage)"
 ---
 
-You don't need to spend $500 to get a good tablet. Under $300 you can get an iPad when it's on sale, a Samsung tablet with seven years of updates, or a perfectly good streaming screen for under $100. Here are the five best options right now, and how to choose between them before Black Friday.
+You don't need to spend $500 to get a good tablet. Under $300 you can get an iPad when it's on sale, a Samsung tablet with seven years of updates, or a perfectly good streaming screen for under $100. Here are the five best options right now, and how to choose between them.
 
 <!--more-->
 
@@ -34,11 +34,11 @@ You don't need to spend $500 to get a good tablet. Under $300 you can get an iPa
 | Lenovo Tab M11 | around $150 | 11" LCD, 90Hz | MediaTek Helio G88 | 64GB or 128GB + microSD | Note-taking on a budget |
 | Amazon Fire HD 10 (2023) | $154.99 list, often under $100 | 10.1" LCD, 1920 x 1200 | Octa-core MediaTek | 32GB or 64GB + microSD | Streaming, reading and kids |
 
-Prices move a lot in the weeks before Black Friday, so check the current price before you buy.
+Prices move a lot in December, so check the current price before you buy.
 
 ## 1. Apple iPad (A16): best overall
 
-The 11th-generation iPad launched in March 2025 at $349 for 128GB, and Amazon dropped it to $299 in May this year, according to MacRumors. **Update:** Apple raised its list price to **$449** on June 25, according to 9to5Mac, so it now only fits this budget if a big Black Friday or retailer deal brings it close to $300. If it does, nothing else here comes close. The A16 chip handles games, video editing and split-screen apps easily, and the 11-inch screen is sharp and bright.
+The 11th-generation iPad launched in March 2025 at $349 for 128GB, and Amazon dropped it to $299 in May this year, according to MacRumors. **Update:** Apple raised its list price to **$449** on June 25, according to 9to5Mac, so it now only fits this budget if a big deal brings it close to $300; if one does, nothing else here comes close. Around Black Friday and in early December 2026 Amazon had it at $379 to $399, so it's still about $80 over budget. The A16 chip handles games, video editing and split-screen apps easily, and the 11-inch screen is sharp and bright.
 
 You also get Touch ID, USB-C, a 12MP front camera in landscape position for video calls, and support for the Apple Pencil (USB-C) and Magic Keyboard Folio. iPads also get software updates for many years, so this one should stay useful for a long time.
 
@@ -110,7 +110,7 @@ It runs Amazon's Fire OS, not standard Android, so there's no Google Play Store,
 
 **Accessories.** A case, keyboard or stylus can add $50 to $150. Check whether a pen is included, and which pens the tablet supports, before you buy.
 
-> **Tip:** Black Friday is on November 27 this year, and tablets are among the most heavily discounted gadgets. If you don't need one right now, add your pick to a wish list and compare its price with the last few months before you buy.
+> **Tip:** Tablets are among the most heavily discounted gadgets around the holidays. If you don't need one right now, add your pick to a wish list and compare its price with the last few months before you buy.
 
 Torn between the regular iPad and the iPad Air? Our [iPad vs iPad Air comparison](/ipad-vs-ipad-air-which-to-buy/) explains what the extra money gets you.
 
