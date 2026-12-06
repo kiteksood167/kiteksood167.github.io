@@ -13,4 +13,5 @@ Before writing, planning or editing any post, read **WRITING_GUIDE.md**, startin
 ## Already scheduled posts (check before writing anything for these days)
 
 - **Mon 7 Dec 2026:** `_posts/2026-12-07-macbook-neo-vs-macbook-air-m5.md` is final (Kitek's approved Our take, real photos) and goes live by itself at 08:30 IST via the scheduled-publish workflow. Do not create, replace or publish any other post for 7 Dec. The only allowed change is rechecking the MacBook Neo / Air M5 prices.
-- Next: Wed 9 Dec = Mi TV / old smart TV (India) draft, needs Kitek's answers. See `_data/content_plan.yml` (`status: scheduled` = skip).
+- **Wed 9 Dec 2026:** `_posts/2026-12-09-smart-tv-no-netflix-prime-streaming-stick-or-new-tv.md` is final (India, Kitek's approved Our take about his Mi TV) and goes live by itself at 08:30 IST. Do not create, replace or publish any other post for 9 Dec. Only allowed change: recheck Fire TV Stick prices.
+- See `_data/content_plan.yml` (`status: scheduled` = skip).
