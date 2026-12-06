@@ -84,7 +84,7 @@ If the phone keeps working like this, I can easily use it for one more year. Rig
 
 Yes, I will recommend the OnePlus 9RT if someone is getting it in good condition at the right price. Just check the battery, the display and the overall condition of the phone before buying. If someone has a bigger budget, I will suggest the new OnePlus models. My own experience with OnePlus has been good, so in future also I would like to buy OnePlus only.
 
-**Related reading:** [How to Choose a Smartphone Under ₹20,000](/best-phones-under-20000-india/#what-to-check) · [Make Your Phone Battery Last Longer](/make-phone-battery-last-longer/)
+**Related reading:** [How to Choose a Smartphone Under ₹20,000](/best-phones-under-20000-india/#what-to-check) · [Make Your Phone Battery Last Longer](/make-phone-battery-last-longer/) · [How to Sell Your Old Phone Safely in India: 9 Steps](/sell-old-phone-safely-india-steps/)
 
 ## The bottom line
 

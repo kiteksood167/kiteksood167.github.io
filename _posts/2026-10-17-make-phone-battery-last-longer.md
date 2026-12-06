@@ -139,7 +139,7 @@ Yes, I use Optimised Charging. From this, help can be got in maintaining the bat
 
 No, till now there has not been a need to get the battery of any phone replaced. Regarding battery, no such issue came that I would have to get it replaced.
 
-**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/)
+**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/) · [Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me](/oneplus-9rt-long-term-2026/)
 
 ## The bottom line
 

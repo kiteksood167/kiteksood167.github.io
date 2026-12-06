@@ -124,7 +124,7 @@ I have heard many cases where while selling the phone, people got cheated. That'
 
 My advice is that before selling the phone, save your data properly and don't forget to reset the phone. Tell the condition of the phone correct-correct, fix the price first and give the phone only after the payment is confirmed.
 
-**Related reading:** [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [How to Choose a Smartphone Under ₹20,000](/best-phones-under-20000-india/#what-to-check) · [How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More](/check-phone-warranty-status-india/)
+**Related reading:** [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [How to Choose a Smartphone Under ₹20,000](/best-phones-under-20000-india/#what-to-check) · [How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More](/check-phone-warranty-status-india/) · [Using the OnePlus 9RT in 2026: Is an Old Flagship Still Worth Keeping?](/oneplus-9rt-long-term-2026/)
 
 ## The bottom line
 

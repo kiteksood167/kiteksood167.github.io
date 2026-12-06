@@ -1,8 +1,10 @@
 ---
 title: "iQOO Neo 10R vs Realme P4 Pro: Which Gaming Phone to Buy"
 seo_title: "iQOO Neo 10R vs Realme P4 Pro: Which to Buy?"
-description: "iQOO Neo 10R vs Realme P4 Pro compared on chip, gaming, cooling, battery, cameras, updates and November 2026 prices in India, to help you pick one."
+description: "iQOO Neo 10R vs Realme P4 Pro compared on chip, gaming, cooling, battery, cameras, updates and December 2026 prices in India, to help you pick one."
 date: 2026-11-01 08:48:00 +0530
+last_modified_at: 2026-12-06 09:58:00 +0530
+update_note: "December check: both phones were out of stock on Amazon; prices in the table updated."
 image: /assets/images/iqoo-neo-10r-vs-realme-p4-pro.jpg
 image_alt: "Two gaming smartphones side by side on a dark desk, one glowing green and one orange, both showing action game scenes"
 image_credit: "Illustration, not the actual products"
@@ -22,9 +24,13 @@ sources:
   - name: "91mobiles: Realme P4 Pro review"
     url: "https://www.91mobiles.com/reviews/realme-p4-pro-review/"
   - name: "Prices: Amazon.in, Flipkart and price-tracker listings, November 2026"
+  - name: "Beebom: Gaming mobile phones under 25000 (price list updated 6 Dec 2026)"
+    url: "https://gadgets.beebom.com/mobile-list/gaming-phones-under-25000"
+  - name: "Beebom: Snapdragon mobile phones under 30000 (price list updated 6 Dec 2026)"
+    url: "https://gadgets.beebom.com/mobile-list/snapdragon-phones-under-30000"
 ---
 
-The iQOO Neo 10R and Realme P4 Pro are two of the most popular gaming phones in India around the ₹30,000 mark. One has the faster chip, the other has the bigger battery, the brighter screen and a separate graphics chip. Here's how they compare in November 2026, and which one suits you.
+The iQOO Neo 10R and Realme P4 Pro are two of the most popular gaming phones in India around the ₹30,000 mark. One has the faster chip, the other has the bigger battery, the brighter screen and a separate graphics chip. Here's how they compare in December 2026, and which one suits you.
 
 <!--more-->
 
@@ -32,7 +38,7 @@ The iQOO Neo 10R and Realme P4 Pro are two of the most popular gaming phones in 
 
 | | iQOO Neo 10R | Realme P4 Pro |
 |---|---|---|
-| **Price (Nov 2026)** | around ₹24,000–29,000 (8GB+128GB), stock patchy | around ₹28,999 (8GB+128GB), ₹30,999 (8GB+256GB) |
+| **Price (Dec 2026)** | around ₹24,300 (8GB+128GB), out of stock on Amazon in early December | around ₹28,999 (8GB+128GB), out of stock on Amazon in early December |
 | **Launched** | March 2025 at ₹26,999 | August 2025 at ₹24,999 |
 | **Chip** | Snapdragon 8s Gen 3 | Snapdragon 7 Gen 4 + HyperVision AI chip |
 | **Display** | 6.78-inch 1.5K AMOLED, 144Hz (in supported games) | 6.8-inch 1.5K AMOLED, 144Hz, 6,500 nits peak |
@@ -44,7 +50,7 @@ The iQOO Neo 10R and Realme P4 Pro are two of the most popular gaming phones in 
 | **Thickness / weight** | 7.98mm, about 196g | 7.68mm, about 189g |
 | **Updates promised** | 3 Android upgrades, 4 years of security | 3 Android upgrades, 4 years of security |
 
-Prices are the range seen on Amazon, Flipkart and price trackers at the time of writing. Both phones have been hit by the memory-chip price increases of 2026, so expect a few thousand rupees of movement week to week.
+Prices are from Beebom's price lists updated on December 6, 2026, which showed both phones out of stock on Amazon; check Flipkart and the brands' own stores too. Both phones have been hit by the memory-chip price increases of 2026, so expect a few thousand rupees of movement week to week.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/man-playing-mobile-game-headphones-neon.jpg" alt="A young man with headphones holding a smartphone sideways and playing a battle royale style mobile game in green and orange light" loading="lazy">

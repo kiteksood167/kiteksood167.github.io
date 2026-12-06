@@ -80,7 +80,7 @@ For coding or assignment I will take laptop only. On tablet we can write assignm
 
 If budget is only of one thing, then I will take laptop. From laptop with study, many other works also can happen, that's why laptop seems more useful to me.
 
-**Related reading:** [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Best Tablets for Students in India Under ₹20,000](/best-tablets-for-students-under-20000/)
+**Related reading:** [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Best Tablets for Students in India Under ₹20,000](/best-tablets-for-students-under-20000/) · [Best Laptops Under ₹40,000 in India (December 2026)](/best-laptops-under-40000-india/)
 
 ## The bottom line
 
