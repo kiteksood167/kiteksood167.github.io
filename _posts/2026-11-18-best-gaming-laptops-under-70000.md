@@ -3,6 +3,8 @@ title: "Best Gaming Laptops Under ₹70,000 in India (November 2026): What's Lef
 seo_title: "Gaming Laptops Under ₹70,000 in India (Nov 2026)"
 description: "Gaming laptops under ₹70,000 are rare after 2026's price hikes. The RTX 3050 models still near that price, what to check, and when to stretch your budget."
 date: 2026-11-18 08:55:00 +0530
+last_modified_at: 2026-12-06 09:05:00 +0530
+update_note: "Prices are rising again: the 512GB Acer ALG is now ₹84,990 on Flipkart. Check before you buy."
 category: Laptops
 also_in: [Gaming, Guides]
 affiliate: true
@@ -21,7 +23,9 @@ sources:
     url: "https://www.91mobiles.com/hub/laptop-prices-india-could-rise-in-2026/"
   - name: "Notebookcheck: NVIDIA GeForce RTX 2050 Mobile specs and benchmarks"
     url: "https://www.notebookcheck.net/NVIDIA-GeForce-RTX-2050-Mobile-GPU-Benchmarks-and-Specs.586930.0.html"
-  - name: "Prices: Acer India Store, Reliance Digital and Amazon.in listings, November 2026"
+  - name: "Flipkart: Acer ALG AL15G-53 (i5-13420H, RTX 3050 6GB, 16GB/512GB) listing"
+    url: "https://www.flipkart.com/acer-alg-intel-core-i5-13th-gen-i5-13420h-16-gb-512-gb-ssd-windows-11-home-6-graphics-al15g-53-laptop/p/itm93af9d1600812"
+  - name: "Prices: Acer India Store, Reliance Digital and Amazon.in listings, November 2026; Flipkart, December 6, 2026"
 ---
 
 Earlier in 2026, ₹70,000 still bought an RTX 3050 or even an RTX 4050 gaming laptop. In November 2026 it barely buys one at all: memory shortages have pushed laptop prices up sharply, and most of the budget gaming models that used to sit around ₹60,000 to ₹70,000 now cost ₹80,000 to ₹1 lakh, or are simply out of stock.
@@ -29,6 +33,8 @@ Earlier in 2026, ₹70,000 still bought an RTX 3050 or even an RTX 4050 gaming l
 <!--more-->
 
 So instead of a list of laptops you can't actually buy, this guide covers the few RTX 3050 models still selling at or near ₹70,000, what to check before you pay, and what to do if your budget is fixed. We haven't tested these laptops ourselves; the picks are based on official specs and prices we checked on November 18, 2026.
+
+**Update, December 6:** Prices have kept going up. On Flipkart, the Acer ALG with the same i5-13420H and RTX 3050 6GB but a 512GB SSD now sells for **₹84,990** (₹88,990 before the discount, from a third-party seller), about ₹15,000 more than the 1TB version cost on Acer's store last month. We couldn't confirm today's prices on Acer's own store, so treat the table below as a November snapshot and check the final price before you pay.
 
 ## Why ₹70,000 buys less in 2026
 
@@ -56,7 +62,7 @@ Prices on these laptops are moving every few days, sometimes by ₹5,000 or more
 
 At around **₹69,999** on Acer's India store, this is the one laptop we found that still fits the budget with the specs a gaming laptop needs. It has an 8-core **Intel Core i5-13420H**, the **6GB version of the RTX 3050**, 16GB of DDR4 RAM (upgradable to 64GB, according to Acer), a roomy **1TB SSD** and a 15.6-inch Full HD screen at **144Hz**. The 54Wh battery is small, so think of it as a laptop that games plugged in.
 
-Two things to know. Acer showed only a handful of units in stock, and other ALG versions cost much more: the Core 5 210H version with a 4GB RTX 3050 was about ₹79,999 on the same store. Make sure the listing says **i5-13420H, RTX 3050 6GB and 1TB** before you pay.
+Two things to know. Acer showed only a handful of units in stock, and other ALG versions cost much more: the Core 5 210H version with a 4GB RTX 3050 was about ₹79,999 on the same store. Make sure the listing says **i5-13420H, RTX 3050 6GB and 1TB** before you pay. By December 6 the 512GB version had climbed to ₹84,990 on Flipkart, so if the 1TB model is no longer near ₹70,000 on Acer's store, this pick no longer fits the budget.
 
 {% include buy.html name="Acer ALG (Core i5-13420H, RTX 3050 6GB, 16GB/1TB)" query="Acer ALG AL15G-53 i5-13420H RTX 3050 6GB 1TB" note="Around ₹69,999 on Acer's store in Nov 2026; compare before you buy" %}
 
@@ -119,8 +125,8 @@ From my experience, I would add a little more money and go up to ₹80,000 to �
 
 For me, the graphics card and RAM are the most important, because I play games, but along with that I also have to do coding and web development.
 
-**Related reading:** [Best Laptops Under ₹50,000 in India (November 2026): What You Can Actually Get](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/)
+**Related reading:** [Best Laptops Under ₹50,000 in India (November 2026): What You Can Actually Get](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Best Laptops Under ₹40,000 in India (December 2026): What's Still Worth Buying](/best-laptops-under-40000-india/)
 
 ## The bottom line
 
-Gaming laptops under ₹70,000 are almost gone in November 2026 because of the RAM shortage. The best one we found still at that price is the **Acer ALG with a Core i5-13420H, RTX 3050 6GB and 1TB SSD** at around ₹69,999 on Acer's store, and the **Acer Aspire 7** can come in under budget if its ₹10,000 cart discount is still live. If you can spend ₹80,000 to ₹85,000, the **Acer Nitro Lite 16** gives you a bigger, faster screen. Whatever you buy, insist on a 6GB RTX 3050, an H-series processor and a 144Hz screen, and compare the exact model code across stores before you pay.
+Gaming laptops under ₹70,000 are almost gone because of the RAM shortage, and prices were still rising in early December. The best one we found at that price in November was the **Acer ALG with a Core i5-13420H, RTX 3050 6GB and 1TB SSD** at around ₹69,999 on Acer's store, and the **Acer Aspire 7** can come in under budget if its ₹10,000 cart discount is still live. If you can spend ₹80,000 to ₹85,000, the **Acer Nitro Lite 16** gives you a bigger, faster screen. Whatever you buy, insist on a 6GB RTX 3050, an H-series processor and a 144Hz screen, and compare the exact model code across stores before you pay.

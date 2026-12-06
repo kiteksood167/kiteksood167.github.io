@@ -10,14 +10,6 @@
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# Owner's own long-term use (OnePlus 9RT since January 2022). Mostly his answers: battery, updates, camera, what broke, would he buy OnePlus again. Facts (update policy, launch price) from official/reliable sources. Link /best-phones-under-20000-india/#what-to-check and /make-phone-battery-last-longer/.
-- date: 2026-12-04
-  audience: India
-  category: Phones
-  title: "Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me"
-  slug: oneplus-9rt-long-term-2026
-  image: oneplus-9rt-long-term-2026.jpg
-
 # DONE, ALREADY SCHEDULED (5 Dec): Monday 7 Dec post is _posts/2026-12-07-macbook-neo-vs-macbook-air-m5.md
 # (Global, Kitek's approved Our take, real Wikimedia photos). It goes live by itself at 08:30 IST.
 # Do NOT write or publish any other post for 7 Dec. Only allowed change: recheck the two MacBook prices.
