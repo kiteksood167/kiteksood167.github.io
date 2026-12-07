@@ -17,6 +17,10 @@ sources:
     url: "https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide/"
   - name: "Trusted Reviews: MacBook Neo vs MacBook Air M5"
     url: "https://www.trustedreviews.com/versus/apple-macbook-neo-vs-macbook-air-m5"
+  - name: "MacPrices.net: 13-inch M5 MacBook Air prices fall to $1049 at Amazon (Dec 6, 2026)"
+    url: "https://www.macprices.net/2026/12/06/sunday-holiday-sale-13-inch-m5-macbook-air-prices-fall-to-1049-at-amazon-save-up-to-400/"
+  - name: "MacPrices.net: MacBook Neo holiday prices (Dec 5, 2026)"
+    url: "https://www.macprices.net/2026/12/05/macbook-neo-tops-the-best-holiday-sales-save-up-to-49-01/"
   - name: "MacRumors: Best MacBook deals for December 2026"
     url: "https://www.macrumors.com/guide/macbook-pro-air-deals/"
   - name: "Tom's Guide: Best MacBook deals in December 2026"
@@ -33,7 +37,7 @@ GadgetGyaan's founder, Kitek, has used a MacBook Pro M1 with 8GB RAM and 256GB s
 | | MacBook Neo | MacBook Air M5 (13-inch) |
 |---|---|---|
 | **List price (US)** | $699 (256GB) | $1,299 |
-| **Deal price (late Nov–early Dec 2026)** | $649.99 at Amazon | around $999–$1,149 |
+| **Deal price (Amazon, Dec 6, 2026)** | $649.99 (some colors $599) | from $1,049 |
 | **Chip** | A18 Pro (6-core CPU) | M5 (10-core CPU) |
 | **Memory / storage** | 8GB / 256GB | 16GB / 512GB |
 | **Keyboard light** | No | Yes |
@@ -67,11 +71,11 @@ What you don't give up: the aluminum build, a sharp 13-inch screen, macOS and al
 
 ## Price: watch the deals
 
-Both go on sale often. In early December 2026, Amazon had the Neo at $649.99 (and briefly $599 for some colors around Black Friday). The Air has been on sale from about $999 to $1,149. At those prices the gap shrinks to around $350 to $500, which makes the Air easier to justify.
+Both go on sale often. On December 5 and 6, 2026, Amazon had the 256GB Neo at $649.99, and the Citrus color has dropped to $599 a few times since Black Friday. The 13-inch Air with 16GB and 512GB was $1,049 in Blue, Midnight and Starlight (and around $1,099 to $1,149 in Silver); it hit $999 for Cyber Monday. At those prices the gap is around $400, which makes the Air easier to justify.
 
-{% include buy.html name="Apple MacBook Neo (256GB)" query="Apple MacBook Neo 13 inch 256GB" store="us" note="8GB / 256GB; $649.99 at Amazon (Dec 2026)" %}
+{% include buy.html name="Apple MacBook Neo (256GB)" query="Apple MacBook Neo 13 inch 256GB" store="us" note="8GB / 256GB; $599–$649.99 at Amazon (Dec 2026)" %}
 
-{% include buy.html name="Apple MacBook Air 13-inch (M5)" query="Apple MacBook Air 13 inch M5 16GB 512GB" store="us" note="16GB / 512GB; around $999–$1,149 on sale (Dec 2026)" %}
+{% include buy.html name="Apple MacBook Air 13-inch (M5)" query="Apple MacBook Air 13 inch M5 16GB 512GB" store="us" note="16GB / 512GB; from $1,049 at Amazon (Dec 6, 2026)" %}
 
 ## Which one should you buy?
 
@@ -117,4 +121,4 @@ I had bought my MacBook in Flipkart sale. My advice is that before buying a lapt
 
 ## The bottom line
 
-The **MacBook Neo** is a good, honest MacBook for browsing, study and light work, especially on sale around $600 to $650. But it has 8GB of memory that can never be upgraded, half the storage, no keyboard light and no Touch ID on the base model. If you code, edit, keep many apps open or plan to use your laptop for five years or more, the **MacBook Air M5** with 16GB and 512GB is the better buy, and at its sale price of around $999 to $1,149 the gap is smaller than it looks. Whichever you pick, compare prices across stores and check the exact memory and storage before you pay.
+The **MacBook Neo** is a good, honest MacBook for browsing, study and light work, especially on sale around $600 to $650. But it has 8GB of memory that can never be upgraded, half the storage, no keyboard light and no Touch ID on the base model. If you code, edit, keep many apps open or plan to use your laptop for five years or more, the **MacBook Air M5** with 16GB and 512GB is the better buy, and at its sale price of around $1,049 the gap is smaller than it looks. Whichever you pick, compare prices across stores and check the exact memory and storage before you pay.
