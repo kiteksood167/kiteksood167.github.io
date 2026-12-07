@@ -1,7 +1,7 @@
 ---
 title: "Smart TV Without Netflix or Prime? Streaming Stick or New TV (India, 2026)"
 seo_title: "Smart TV Without Netflix or Prime? Stick or New TV"
-description: "Your smart TV can't run Netflix or Prime Video? Why it happens, when a ₹3,000–₹5,000 streaming stick is enough, and when a new 43-inch TV makes more sense."
+description: "Your smart TV can't run Netflix or Prime Video? Why it happens, when a ₹3,000–₹5,500 streaming stick is enough, and when a new 43-inch TV makes more sense."
 date: 2026-12-09 08:30:00 +0530
 category: "Smart Home"
 also_in: [Guides]
@@ -37,17 +37,17 @@ sources:
 
 **How to check your TV:** look for the app in the TV's own app store, update the TV software (Settings > About or System update), and if it still isn't there, ask the brand's customer support whether your exact model supports it. If they say no, no setting will fix it.
 
-## Option 1: a streaming stick (₹3,000 to ₹5,000)
+## Option 1: a streaming stick (₹3,000 to ₹5,500)
 
 If the TV's picture is still fine and only some apps are missing, a streaming stick is the cheap fix. It plugs into an HDMI port and brings its own apps, so Netflix, Prime Video, JioHotstar and YouTube all run from the stick instead of the TV.
 
-- **Fire TV Stick HD:** launched in India at ₹4,999 in May 2026, and it has sold for ₹2,999 in Amazon sales. Fine for an HD or Full HD TV like an old 32-inch.
-- **Fire TV Stick 4K Select:** around ₹3,499 in sales; only worth it if your TV is 4K.
+- **Fire TV Stick HD:** launched in India at ₹4,999 in May 2026; in early December it was listed around ₹5,249 (MRP ₹5,499), and it has sold for as little as ₹2,999 in Amazon sales, so wait for a sale if you can. Fine for an HD or Full HD TV like an old 32-inch.
+- **Fire TV Stick 4K Select:** around ₹5,499 in early December (MRP ₹9,999) and lower in sales; only worth it if your TV is 4K.
 - Make sure your TV has a free HDMI port, and use the stick's power adapter if the TV's USB port is weak.
 
-{% include buy.html name="Amazon Fire TV Stick HD (2026)" query="Amazon Fire TV Stick HD 2026" note="₹4,999 list; often ₹2,999–₹3,999 in sales" %}
+{% include buy.html name="Amazon Fire TV Stick HD (2026)" query="Amazon Fire TV Stick HD 2026" note="About ₹5,249 in early Dec (MRP ₹5,499); has dropped to ₹2,999 in sales" %}
 
-{% include buy.html name="Amazon Fire TV Stick 4K Select" query="Amazon Fire TV Stick 4K Select" note="Only for 4K TVs; around ₹3,499 in sales" %}
+{% include buy.html name="Amazon Fire TV Stick 4K Select" query="Amazon Fire TV Stick 4K Select" note="Only for 4K TVs; about ₹5,499 in early Dec, less in sales" %}
 
 ## Option 2: a new TV
 
@@ -95,4 +95,4 @@ My advice is that if your old TV is still running well and only some apps are no
 
 ## The bottom line
 
-If your smart TV can't run Netflix or Prime Video but the picture is still good, don't replace it just for apps: a Fire TV Stick HD for around ₹3,000 to ₹5,000 fixes it. If the screen feels small or the TV is getting old anyway, put that money towards a new 43-inch TV instead, and check that Netflix, Prime Video and your other apps are officially supported before you pay.
+If your smart TV can't run Netflix or Prime Video but the picture is still good, don't replace it just for apps: a Fire TV Stick HD for around ₹3,000 to ₹5,500 fixes it. If the screen feels small or the TV is getting old anyway, put that money towards a new 43-inch TV instead, and check that Netflix, Prime Video and your other apps are officially supported before you pay.
