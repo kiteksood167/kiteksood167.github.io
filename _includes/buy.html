@@ -6,6 +6,8 @@
   Add flipkart="no" for Amazon-exclusive products (hides the Flipkart button).
   (wrapped in the usual curly-brace-percent tags)
   Your Associates tags are added automatically once set in _config.yml.
+  A second store button appears automatically when the product name is listed in
+  _data/alt_stores.yml (Cuelinks brand/store links). Add alt="no" to hide it.
 {% endcomment %}
 {% capture q %}{{ include.query | default: include.name | url_encode }}{% endcapture %}
 {% if include.store == "us" %}
@@ -22,6 +24,10 @@
     <a class="btn" href="{{ href }}" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
     {% if include.store != "us" and include.flipkart != "no" and site.flipkart_affid and site.flipkart_affid != "" %}
     <a class="btn btn-alt" href="https://dl.flipkart.com/dl/search?q={{ q }}&affid={{ site.flipkart_affid }}" target="_blank" rel="sponsored nofollow noopener">Check on Flipkart</a>
+    {% endif %}
+    {% assign alt = site.data.alt_stores[include.name] %}
+    {% if alt and include.store != "us" and include.alt != "no" %}
+    <a class="btn btn-alt" href="{{ alt.url }}" target="_blank" rel="sponsored nofollow noopener">{{ alt.label }}</a>
     {% endif %}
   </div>
 </div>
