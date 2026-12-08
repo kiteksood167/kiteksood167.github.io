@@ -252,16 +252,26 @@
   })();
   </script>{% endif %}
   {% if jekyll.environment == "production" %}<script>
-  /* Cuelinks (owner approved 8 Dec 2026): monetises outbound shop links that are not Amazon/Flipkart. */
-  var cId = '338700';
-  /* Keep our own Amazon Associates links: stop Cuelinks from seeing events on Amazon links. */
+  /* Cuelinks (owner approved 8 Dec 2026): monetises outbound shop links that are not Amazon/Flipkart.
+     Keep our own Amazon Associates links: stop Cuelinks from seeing events on Amazon links. */
   ['mousedown','mouseup','click','auxclick','contextmenu','touchstart','touchend','keydown'].forEach(function (t) {
     window.addEventListener(t, function (e) {
       var a = e.target && e.target.closest && e.target.closest('a[href*="amazon."], a[href*="amzn."]');
       if (a) e.stopPropagation();
     }, true);
   });
-  (function (d) { var s = d.createElement('script'); s.async = true; s.src = 'https://cdn0.cuelinks.com/js/cuelinksv2.js'; d.body.appendChild(s); }(document));
+  </script>
+  <!-- Cuelinks snippet kept exactly as given in the Cuelinks dashboard, so their installation check can read it. -->
+  <script type='text/javascript'>
+      var cId = '338700';
+
+      (function(d, t) {
+        var s = document.createElement('script');
+        s.type = 'text/javascript';
+        s.async = true;
+        s.src = (document.location.protocol == 'https:' ? 'https://cdn0.cuelinks.com/js/' : 'http://cdn0.cuelinks.com/js/')  + 'cuelinksv2.js';
+        document.getElementsByTagName('body')[0].appendChild(s);
+      }());
   </script>{% endif %}
 </body>
 </html>
