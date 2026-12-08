@@ -37,6 +37,11 @@ sources:
 
 **How to check your TV:** look for the app in the TV's own app store, update the TV software (Settings > About or System update), and if it still isn't there, ask the brand's customer support whether your exact model supports it. If they say no, no setting will fix it.
 
+<figure class="inline-figure">
+  <img width="1200" height="675" src="/assets/images/older-flat-screen-tv-at-home.jpg" alt="An older flat-screen TV on a wooden shelf in a living room" loading="lazy">
+  <figcaption>An older TV with a good picture doesn't need replacing just for apps. Photo: <a href="https://commons.wikimedia.org/wiki/File:A_flat-screen_television.jpg" rel="nofollow">EvanProdromou / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption>
+</figure>
+
 ## Option 1: a streaming stick (₹3,000 to ₹5,500)
 
 If the TV's picture is still fine and only some apps are missing, a streaming stick is the cheap fix. It plugs into an HDMI port and brings its own apps, so Netflix, Prime Video, JioHotstar and YouTube all run from the stick instead of the TV.
