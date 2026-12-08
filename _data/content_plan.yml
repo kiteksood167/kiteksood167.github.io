@@ -10,17 +10,6 @@
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# DONE, ALREADY SCHEDULED (5 Dec): Monday 7 Dec post is _posts/2026-12-07-macbook-neo-vs-macbook-air-m5.md
-# (Global, Kitek's approved Our take, real Wikimedia photos). It goes live by itself at 08:30 IST.
-# Do NOT write or publish any other post for 7 Dec. Only allowed change: recheck the two MacBook prices.
-- date: 2026-12-07
-  audience: Global
-  category: Global
-  title: "MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?"
-  slug: macbook-neo-vs-macbook-air-m5
-  image: macbook-neo-vs-macbook-air-m5.jpg
-  status: scheduled
-
 # DONE, ALREADY SCHEDULED (6 Dec): written with Kitek's approved answers, goes live 9 Dec 08:30 IST. Do not write another post for 9 Dec.
 # Moved from 7 Dec to Wed 9 Dec (5 Dec). Chosen with Kitek on 29 Nov. His 2019 32" Mi Smart TV sometimes hangs and Netflix/Prime don't run on it. Explain why older smart TVs lose app support, simple fixes (clear cache, update, reset), and when a streaming stick (Fire TV Stick, Chromecast-type devices sold in India) is enough instead of a new TV; check current Amazon.in prices on the day. Link /smart-tv-buying-guide/ and /best-43-inch-smart-tv-india/. Owner questions: how often it hangs, what he tried, would he buy a stick or a new TV.
 - date: 2026-12-09
