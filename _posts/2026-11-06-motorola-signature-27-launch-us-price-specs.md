@@ -1,10 +1,10 @@
 ---
 title: "Motorola Signature 27 Launched at $1,599: Specs, Release Date and India Launch"
 seo_title: "Motorola Signature 27: Price, Specs & India Launch"
-description: "Motorola's Signature 27 is official at $1,599 with a Snapdragon 8 Elite Extreme Gen 6, 200MP zoom and 7 years of updates. India launch and expected price."
+description: "Motorola's Signature 27 is official at $1,599 with a Snapdragon 8 Elite Extreme Gen 6, 200MP zoom and 7 years of updates. India price from ₹1,34,999, sale on December 16."
 date: 2026-11-06 07:45:00 +0530
-last_modified_at: 2026-12-05 19:10:00 +0530
-update_note: "Signature 27 launches in India on December 9; a Flipkart page is now live. India price still not out."
+last_modified_at: 2026-12-09 18:55:00 +0530
+update_note: "Launched in India at ₹1,34,999 (12GB + 256GB) and ₹1,49,999 (16GB + 512GB); sale from December 16."
 redirect_from:
   - /motorola-signature-27-india-launch-november-expected-price-specs/
 category: Global
@@ -15,6 +15,12 @@ image_alt: "A charcoal and an olive green phone with woven backs and large squar
 image_credit: "Illustration, not the actual product"
 tags: [motorola, motorola signature 27, flagship phones, snapdragon 8 elite extreme gen 6, launch, usa, uk, india, upcoming phones]
 sources:
+  - name: "Beebom: Motorola Signature 27 launched in India, price and sale date"
+    url: "https://gadgets.beebom.com/news/motorola-signature-27-launched-india-price-sale-date-specs"
+  - name: "iamabiker: Motorola Signature 27 launched in India"
+    url: "https://iamabiker.com/avin/2026/motorola-signature-27-launched-in-india-with-snapdragon-8-elite-extreme-gen-6-and-200-mp-periscope-camera/"
+  - name: "Nokiamob: Motorola Signature 27 India price, offers and sale date"
+    url: "https://nokiamob.net/2026/12/09/motorola-signature-27-debuts-in-india-starting-at-rs-124999-effectively-heres-everything-you-get-for-the-price"
   - name: "Cashify: Motorola Signature 27 India launch date confirmed, Flipkart listing reveals features"
     url: "https://www.cashify.in/news/motorola-signature-27-india-launch-date-confirmed-flipkart-listing-reveals-major-camera-and-audio-features"
   - name: "My Mobile India: Motorola Signature 27 Flipkart microsite goes live"
@@ -47,6 +53,8 @@ Motorola has officially launched the **Signature 27** in the US at **$1,599.99**
 
 <!--more-->
 
+**Update, December 9:** The Signature 27 is now **launched in India**. Prices are **₹1,34,999** for 12GB + 256GB and **₹1,49,999** for 16GB + 512GB, as reported by Beebom, iamabiker and Nokiamob. Sale starts on **December 16 at 12 noon** on **Flipkart** and **Motorola.in**. Launch offer: ₹10,000 instant discount with Axis Bank or HDFC Bank credit cards, or a ₹10,000 exchange bonus. Motorola says the effective price can come down to ₹99,999 with offers and an old-phone exchange, so the final price depends on your exchange value. The Indian model has the same 7,000mAh battery, 90W wired and 50W wireless charging, and 7 years of updates.
+
 **Update, December 5:** A **Flipkart** launch page for the Signature 27 is now live, so the phone will be sold on Flipkart as well as on Motorola's India website and in shops, as reported by Cashify and My Mobile India. The page shows the 200MP periscope camera, the 50MP Sony LYTIA main camera, Bang & Olufsen-tuned stereo speakers and the Coal Smoke and Capulet Olive colours. No Amazon listing has been confirmed. The launch is still on **December 9**; the India price and RAM/storage options are not announced, so the ₹1.2 lakh to ₹1.3 lakh figure from a tipster is not official.
 
 **Update, November 25:** Motorola India has now teased the December 9 launch publicly on its official X account, as reported by The Tech Outlook, and Beebom's briefing report matches it. The teaser confirms the **Snapdragon 8 Elite Extreme Gen 6** chip and two colours, **Pantone Coal Smoke** (dark grey) and **Pantone Capulet Olive** (green), the same as the US model. The poster says the phone will be sold on **Motorola's India website and in retail stores**; no Flipkart or Amazon page is live yet. The India price and launch time are still not announced, so the ₹95,000 to ₹1.3 lakh figures you may see are estimates.
@@ -70,15 +78,26 @@ US carriers haven't been confirmed, and Android Headlines reports that Motorola 
 
 ## India launch: what we know
 
-Motorola confirmed the India launch at the India Mobile Congress in October, and its India website said the phone was "coming this November". On November 23, Beebom and 91mobiles reported that the India launch is on **December 9**, a date Motorola shared at a media briefing and then teased on its official X account on November 24, along with the chip and the Coal Smoke and Capulet Olive colours. Motorola still hasn't announced the India price.
+Motorola launched the Signature 27 in India on **December 9**, after confirming it at the India Mobile Congress in October and teasing it on its official X account in November.
 
-**Expected India price:** Indian outlets don't agree. Digit's estimates range from about **₹69,999 to ₹89,999** for the base model, and some reports point closer to ₹1 lakh. For context, the US price of $1,599.99 works out to about ₹1.4 lakh before Indian taxes, but Motorola usually prices phones much lower in India. The current **Motorola Signature** launched in India in January at **₹59,999** for 12GB + 256GB, so expect the Signature 27 to cost noticeably more. Treat every India price as a guess until Motorola announces it.
+| | Motorola Signature 27 (India) |
+|---|---|
+| **12GB + 256GB** | ₹1,34,999 |
+| **16GB + 512GB** | ₹1,49,999 |
+| **Sale date** | December 16, 2026, 12 noon |
+| **Where to buy** | Flipkart and Motorola.in |
+| **Launch offer** | ₹10,000 off with Axis Bank or HDFC Bank credit cards, or ₹10,000 exchange bonus |
+| **Colours** | Pantone Coal Smoke, Pantone Capulet Olive |
 
-**Should you wait?** If you want a top-end Android phone with a strong zoom camera and long updates, and your budget can stretch past ₹80,000, it launches in India on December 9. If your budget is around ₹60,000, the current Motorola Signature already has a 165Hz LTPO screen, IP68 and IP69 protection, 90W charging and seven years of updates, and it may get cheaper once the Signature 27 arrives.
+Prices as reported by Beebom, iamabiker and Nokiamob on launch day. Motorola quotes an effective price of ₹99,999, but that needs the bank or exchange offer plus a good exchange value for your old phone. With only the ₹10,000 card discount, the base model works out to ₹1,24,999.
+
+**India vs US:** India gets a cheaper 12GB + 256GB model that the US doesn't sell. The 16GB + 512GB model at ₹1,49,999 is close to the US price of $1,599.99 (about ₹1.4 lakh before Indian taxes). Earlier estimates of ₹70,000 to ₹1 lakh turned out to be far too low.
+
+**Is it worth it in India?** At ₹1.35 lakh it competes with the top Samsung and Apple flagships, which keep better resale value. It makes sense if the 200MP zoom camera, the 7,000mAh battery and 90W charging matter most to you. If your budget is around ₹60,000, the current Motorola Signature already has a 165Hz LTPO screen, IP68 and IP69 protection, 90W charging and seven years of updates.
 
 {% include buy.html name="Motorola Signature" query="Motorola Signature 5G" note="The current model in India, from ₹59,999 at launch" %}
 
-We'll update this section when Motorola announces the India price.
+We'll add an India buy link for the Signature 27 once it goes on sale on December 16.
 
 ## Full specs
 

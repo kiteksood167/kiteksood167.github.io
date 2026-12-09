@@ -3,8 +3,8 @@ title: "Upcoming Phones Launching in India in November 2026: What's Confirmed"
 seo_title: "Upcoming Phones in India, November 2026"
 description: "Phones expected in India in November 2026: Motorola Signature 27, Vivo X500 series, iQOO 16 and Xiaomi 18 Pro. What's confirmed and what's rumoured."
 date: 2026-10-31 17:58:00 +0530
-last_modified_at: 2026-12-08 19:05:00 +0530
-update_note: "iQOO 16 and iQOO 16s launch in India on January 7, 2027, iQOO India's CEO announced. Prices not out yet."
+last_modified_at: 2026-12-09 18:55:00 +0530
+update_note: "Motorola Signature 27 launched in India at ₹1,34,999 (12GB + 256GB); sale from December 16."
 image: /assets/images/upcoming-phones-launching-india-november-2026.jpg
 image_alt: "Four flagship phones in black, gold, green and purple standing on a dark stage in front of a glowing calendar"
 image_credit: "Illustration, not the actual products"
@@ -56,11 +56,17 @@ sources:
     url: "https://www.androbranch.in/post/xiaomi-18-pro-confirmed-for-india-in-2027-with-200mp-cameras-and-a-secondary-rear-display"
   - name: "Matrix News: Xiaomi 18 Pro confirmed for India in 2027"
     url: "https://web.matrixnews.in/news/7jifvtenveupe/xiaomi-18-pro-confirmed-for-india-in-2027"
+  - name: "Beebom: Motorola Signature 27 launched in India, price and sale date"
+    url: "https://gadgets.beebom.com/news/motorola-signature-27-launched-india-price-sale-date-specs"
+  - name: "iamabiker: Motorola Signature 27 launched in India"
+    url: "https://iamabiker.com/avin/2026/motorola-signature-27-launched-in-india-with-snapdragon-8-elite-extreme-gen-6-and-200-mp-periscope-camera/"
 ---
 
 November looks like a flagship month in India. Motorola's Signature 27 was expected this month but has moved to December 9, while Vivo has confirmed November 26 for its X500 series. Two more big phones, the iQOO 16 and Xiaomi 18 Pro, are officially headed to India; the Xiaomi is now confirmed for 2027. Here's what's confirmed, what's only rumoured, and whether it's worth waiting.
 
 <!--more-->
+
+**Update, December 9:** The **Motorola Signature 27** launched in India today at **₹1,34,999** (12GB + 256GB) and **₹1,49,999** (16GB + 512GB), as reported by Beebom and iamabiker. Sale starts on **December 16 at 12 noon** on Flipkart and Motorola.in, with a ₹10,000 Axis Bank or HDFC Bank card discount or a ₹10,000 exchange bonus. That is well above the ₹70,000 to ₹1 lakh estimates. Details in our [Motorola Signature 27 post](/motorola-signature-27-launch-us-price-specs/).
 
 **Update, December 8:** The **iQOO 16** and **iQOO 16s** now have an India launch date: **January 7, 2027**. iQOO India CEO Nipun Marya announced it on X today, as reported by Business Today, TelecomTalk and The Tech Outlook. Both phones will be sold on **Amazon.in** (launch pages are already live there) and, per PhoneBunch, the iQOO India online store. The iQOO 16 uses the Snapdragon 8 Elite Extreme Gen 6 and the iQOO 16s the Snapdragon 8s Gen 4. India prices are not announced; Marya has only hinted that the 16s could cost under ₹75,000, and ₹1 lakh-plus figures for the iQOO 16 are leaks.
 
@@ -83,14 +89,14 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 | Phone | Expected in India | Status | Expected price |
 |---|---|---|---|
 | Motorola Edge 70 Neo | Launched November 24 (sale December 1) | Launched; Flipkart, Motorola.in and stores | ₹34,999 effective (8GB + 128GB) with launch offers |
-| Motorola Signature 27 | December 9 (moved from November) | Officially teased by Motorola India on November 24 (Coal Smoke and Capulet Olive colours) | Not announced; estimates range from ₹70,000 to about ₹1 lakh |
+| Motorola Signature 27 | Launched December 9 (sale December 16) | Launched; Flipkart and Motorola.in | ₹1,34,999 (12GB + 256GB) / ₹1,49,999 (16GB + 512GB) |
 | Vivo X500, X500 Pro, X500 Pro Max | Launched November 26 (sale December 3) | Launched; Vivo online store | ₹1,19,999 / ₹1,49,999 / ₹1,64,999 (12GB + 256GB) |
 | iQOO 16 and iQOO 16s | January 7, 2027 (announced by iQOO India CEO on December 8) | Confirmed; Amazon.in launch pages live | Not announced; 16s hinted under ₹75,000, iQOO 16 leaks say ₹1 lakh or more |
 | Xiaomi 18 Pro | 2027 (confirmed by Xiaomi India on December 1; no exact date) | Launched globally on November 17 (from €1,399) | Not announced; estimates say ₹1 lakh or more |
 
-Apart from the Edge 70 Neo and the Vivo X500 series, India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
+Apart from the Edge 70 Neo, the Vivo X500 series and the Signature 27, India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
 
-## Motorola Signature 27: now December 9
+## Motorola Signature 27: launched December 9
 
 Motorola's India website said this phone was "coming this November", and it launched globally on **November 5**. On November 23, Beebom and 91mobiles reported that the India launch is on **December 9**, so it slips out of November.
 
@@ -101,7 +107,7 @@ What Motorola has confirmed:
 - **Audio:** tuned by Bang & Olufsen
 - **Software:** Android 17, with 7 years of OS updates promised
 
-There's no official price yet. Estimates range from about ₹70,000 to close to ₹1 lakh, and the current Motorola Signature started at ₹59,999 in January. We've covered the full details in our [Motorola Signature 27 post](/motorola-signature-27-launch-us-price-specs/).
+It launched in India on December 9 at **₹1,34,999** for 12GB + 256GB and **₹1,49,999** for 16GB + 512GB, with sales from December 16 on Flipkart and Motorola.in. That's far above the ₹70,000 to ₹1 lakh estimates; the current Motorola Signature started at ₹59,999 in January. We've covered the full details in our [Motorola Signature 27 post](/motorola-signature-27-launch-us-price-specs/).
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/flagship-periscope-zoom-camera-closeup.jpg" alt="Close-up of a flagship phone's camera module with a large rectangular periscope zoom lens" loading="lazy">
@@ -175,4 +181,4 @@ Also keep an eye on budget phones: some brands have raised prices this month, in
 
 ## The bottom line
 
-The Vivo X500 series is now on sale from December 3, starting at ₹1,19,999, while the Motorola Signature 27 has moved to December 9. The iQOO 16 and iQOO 16s launch in India on January 7, 2027, and the Xiaomi 18 Pro is now officially coming in 2027. These phones have no India price yet, so if you're planning to spend on a flagship, waiting a few weeks makes sense.
+The Vivo X500 series is now on sale from December 3, starting at ₹1,19,999, while the Motorola Signature 27 launched on December 9 at ₹1,34,999 and goes on sale on December 16. The iQOO 16 and iQOO 16s launch in India on January 7, 2027, and the Xiaomi 18 Pro is now officially coming in 2027. The iQOO and Xiaomi phones have no India price yet, so if you're planning to spend on a flagship, waiting a few weeks makes sense.
