@@ -28,3 +28,20 @@
   title: "Cheap vs Expensive Smartwatch in India: What Actually Matters"
   slug: cheap-vs-expensive-smartwatch-india
   image: cheap-vs-expensive-smartwatch-india.jpg
+
+# Added 9 Dec (morning task). Global Monday. Kitek is a web/app developer who works on a laptop every day: ask what he plugs into his laptop (monitor, keyboard, charger, LAN), whether he uses a hub or dongle, what broke or got hot, and what he would tell a friend to buy. Explain ports (HDMI 4K60, USB-C power delivery pass-through, Ethernet, SD), cheap vs branded hubs, and Mac vs Windows quirks; US prices from Amazon.com (Anker, UGREEN, Belkin). Link /macbook-neo-vs-macbook-air-m5/ and /best-laptops-for-college-students-under-700/.
+- date: 2026-12-14
+  audience: Global
+  category: Global
+  also_in: [Laptops, Accessories]
+  title: "USB-C Hub for Your Laptop: What to Buy and What to Skip (2026)"
+  slug: usb-c-hub-for-laptop-what-to-buy
+  image: usb-c-hub-for-laptop-what-to-buy.jpg
+
+# Added 9 Dec (morning task). India Wednesday, Audio (no India Audio post in the last 14 days). Kitek takes work calls as a developer: ask what he uses for calls (earbuds, neckband, laptop mic), complaints from the other side about his voice, noise at home, and what he would buy for calls under ₹3,000. Explain mic count, ENC vs ANC, Bluetooth multipoint, and wired options; current Amazon.in prices. Link /best-tws-earbuds-under-3000/ and /neckband-vs-tws-earbuds/.
+- date: 2026-12-16
+  audience: India
+  category: Audio
+  title: "Best Earbuds for Work Calls in India: What Actually Makes a Good Mic"
+  slug: earbuds-for-work-calls-india
+  image: earbuds-for-work-calls-india.jpg
