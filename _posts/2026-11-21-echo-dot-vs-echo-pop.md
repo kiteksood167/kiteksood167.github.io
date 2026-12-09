@@ -7,6 +7,8 @@ category: Smart Home
 also_in: [Audio]
 tags: [echo dot, echo pop, echo dot 5th gen, echo dot max, alexa, smart speaker, smart home, india]
 affiliate: true
+last_modified_at: 2026-12-09 09:10:00 +0530
+update_note: "December prices rechecked: Echo Pop about ₹4,499, Echo Dot (5th Gen) about ₹5,499."
 image: /assets/images/echo-dot-vs-echo-pop.jpg
 image_alt: "A round smart speaker with a glowing base ring next to a smaller half-dome smart speaker on a dark marble table"
 image_credit: "Illustration, not the actual product"
@@ -21,20 +23,22 @@ sources:
     url: "https://www.aboutamazon.in/news/devices/amazon-echo-dot-max-echo-studio-india"
   - name: "91mobiles: Amazon launches Alexa+ in India with Hindi and Hinglish support"
     url: "https://www.91mobiles.com/hub/amazon-launches-alexa-plus-india-hindi-hinglish-support/"
-  - name: "Prices: Amazon.in, Smartprix and price-tracker listings, November 2026"
+  - name: "Flipkart: Echo Dot (5th Gen) listing with Alexa+ Early Access"
+    url: "https://www.flipkart.com/alexa-echo-dot-5th-gen-bluetooth-assistant-smart-speaker/p/itma28a01c546bd6"
+  - name: "Prices: Flipkart, Reliance Digital and Amazon.in listings, December 2026"
 ---
 
 The Echo Dot and the Echo Pop are Amazon's two cheapest Alexa speakers in India, and they look like they do the same job. They mostly do, but the Dot sounds fuller and has a couple of extra sensors, while the Pop is smaller and costs less. Here's how they differ in plain English, and which one makes sense for your room and budget.
 
 <!--more-->
 
-This is a spec-based comparison, not a hands-on review. We haven't tested these speakers ourselves; the details come from Amazon's official information and published reviews, and prices are from listings in November 2026.
+This is a spec-based comparison, not a hands-on review. We haven't tested these speakers ourselves; the details come from Amazon's official information and published reviews, and prices were rechecked on Flipkart and Reliance Digital listings on 9 December 2026.
 
 ## Quick comparison
 
 | | Echo Pop | Echo Dot (5th Gen) |
 |---|---|---|
-| Price (Nov 2026) | around ₹4,499 (MRP ₹4,999) | around ₹5,000 to ₹5,499 |
+| Price (Dec 2026) | around ₹4,499 (MRP ₹4,999); some colours out of stock | around ₹5,499, about ₹5,059 with bank offers |
 | Shape | Half-dome, flat front | Full ball |
 | Speaker | 1.95-inch, front-firing | 1.73-inch, front-firing, fuller bass |
 | Temperature sensor | No | Yes |
@@ -86,7 +90,7 @@ The Dot is rounder and heavier, so it looks better in the middle of a table or s
 
 ## What about Alexa+?
 
-Amazon started Alexa+, its new AI version of Alexa that understands Hindi and Hinglish, in India on September 16 as free early access. Amazon says it works on "eligible" Echo devices and will stay free for Prime members, while non-Prime users will need a Prime plan or a standalone subscription of ₹2,000 a month after early access. Amazon highlights the Echo Dot Max, Echo Studio and newer Echo Show models as designed for Alexa+. It hasn't clearly listed the Echo Dot (5th Gen) and Echo Pop in what we read, so check the Alexa app for eligibility if Alexa+ matters to you. Regular Alexa works on both either way.
+Amazon started Alexa+, its new AI version of Alexa that understands Hindi and Hinglish, in India on September 16 as free early access. Amazon says it works on "eligible" Echo devices and will stay free for Prime members, while non-Prime users will need a Prime plan or a standalone subscription of ₹2,000 a month after early access. Amazon highlights the Echo Dot Max, Echo Studio and newer Echo Show models as designed for Alexa+. In December 2026 the Echo Dot (5th Gen) listings on Amazon.in and Flipkart also mention Alexa+ early access; we didn't find the same for the Echo Pop, so check the Alexa app for eligibility if Alexa+ matters to you. Regular Alexa works on both either way.
 
 ## Our picks
 
@@ -94,13 +98,13 @@ Amazon started Alexa+, its new AI version of Alexa that understands Hindi and Hi
 
 If you want Alexa for alarms, reminders, music in a small room and basic smart home control, the Pop does it for less money. It's compact, light and comes in more colours.
 
-{% include buy.html name="Amazon Echo Pop" query="Amazon Echo Pop smart speaker" note="Around ₹4,499 (MRP ₹4,999); compact, good for small rooms" %}
+{% include buy.html name="Amazon Echo Pop" query="Amazon Echo Pop smart speaker" note="Around ₹4,499 in Dec 2026 (MRP ₹4,999); compact, good for small rooms" %}
 
 ### Echo Dot (5th Gen): best for most homes
 
 For a few hundred rupees more, you get fuller sound, a temperature sensor and motion detection for routines. If the speaker will sit in a living room or play music often, this is the safer pick.
 
-{% include buy.html name="Amazon Echo Dot (5th Gen)" query="Amazon Echo Dot 5th Gen smart speaker" note="Around ₹5,000 to ₹5,499; fuller sound, temperature sensor" %}
+{% include buy.html name="Amazon Echo Dot (5th Gen)" query="Amazon Echo Dot 5th Gen smart speaker" note="Around ₹5,499 in Dec 2026, less with bank offers; fuller sound, temperature sensor" %}
 
 <figure class="inline-figure">
   <img width="1200" height="1103" src="/assets/images/echo-dot-5th-gen-photo.jpg" alt="A grey Echo Dot 5th Gen with Clock smart speaker showing the word Hello on its LED display" loading="lazy">
@@ -129,7 +133,7 @@ The sound is quite good for the room. For a normal bedroom or a small room it is
 
 If someone is buying Alexa for the first time, I will suggest the Echo Dot. It is compact in size, the sound is also good and it is enough for daily use.
 
-**Related reading:** [Best Gift Gadgets Under ₹5,000 in India (2026)](/best-diwali-gift-gadgets-under-5000/) · [Best 43 Inch Smart TV in India (December 2026)](/best-43-inch-smart-tv-india/) · [Best Robot Vacuums Under $300 in 2026](/best-robot-vacuums-under-300/) · [Best Video Doorbells Under $150 in 2026](/best-video-doorbells-under-150/)
+**Related reading:** [Smart TV Without Netflix or Prime? Streaming Stick or New TV (India, 2026)](/smart-tv-no-netflix-prime-streaming-stick-or-new-tv/) · [Best 43 Inch Smart TV in India (December 2026)](/best-43-inch-smart-tv-india/) · [Best Gift Gadgets Under ₹5,000 in India (2026)](/best-diwali-gift-gadgets-under-5000/)
 
 ## The bottom line
 
