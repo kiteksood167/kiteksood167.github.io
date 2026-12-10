@@ -10,16 +10,6 @@
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# DONE, ALREADY SCHEDULED (6 Dec): written with Kitek's approved answers, goes live 9 Dec 08:30 IST. Do not write another post for 9 Dec.
-# Moved from 7 Dec to Wed 9 Dec (5 Dec). Chosen with Kitek on 29 Nov. His 2019 32" Mi Smart TV sometimes hangs and Netflix/Prime don't run on it. Explain why older smart TVs lose app support, simple fixes (clear cache, update, reset), and when a streaming stick (Fire TV Stick, Chromecast-type devices sold in India) is enough instead of a new TV; check current Amazon.in prices on the day. Link /smart-tv-buying-guide/ and /best-43-inch-smart-tv-india/. Owner questions: how often it hangs, what he tried, would he buy a stick or a new TV.
-- date: 2026-12-09
-  audience: India
-  category: "Smart Home"
-  title: "Smart TV Without Netflix or Prime? Streaming Stick or New TV (India, 2026)"
-  slug: smart-tv-no-netflix-prime-streaming-stick-or-new-tv
-  image: smart-tv-no-netflix-prime-streaming-stick-or-new-tv.jpg
-  status: scheduled
-
 # Kitek uses a boAt Wave Fury (bought on Amazon, 9-10 days of battery, steps and heart rate feel right to him). Compare budget (₹1,500-₹3,000) vs mid-range (₹5,000-₹15,000) smartwatches sold in India: what extra money actually buys (GPS, accuracy, app, build, updates). Link /best-smartwatches-under-5000/ and /best-fitness-bands-under-3000/#band-or-smartwatch. Owner questions: what he would pay more for, any feature he never uses.
 # Kitek's decision 7 Dec: keep this India post on Fri 11 Dec (one-week exception to Mon/Fri Global). Draft with 8 questions: _drafts_queue/cheap-vs-expensive-smartwatch-india.md (waiting for his Hindi answers).
 - date: 2026-12-11
