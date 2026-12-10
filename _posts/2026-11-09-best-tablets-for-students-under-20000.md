@@ -2,8 +2,8 @@
 title: "Best Tablets for Students in India Under ₹20,000"
 description: "The best student tablets under ₹20,000 in November 2026: Redmi Pad 2, Lenovo Idea Tab, OnePlus Pad Lite and OPPO Pad SE, with prices and who each suits."
 date: 2026-11-09 08:49:00 +0530
-last_modified_at: 2026-12-05 13:20:00 +0530
-update_note: "Redmi Pad 2 now costs around ₹21,000 after Xiaomi's November 19 price hike; OnePlus Pad Lite price updated. December: our tablet buying guide (8 specs to check, plus picks above ₹20,000) is now part of this page."
+last_modified_at: 2026-12-10 19:05:00 +0530
+update_note: "OnePlus Pad Go 2r (₹36,999, stylus in the box) and Pad Go 2r Lite (₹29,999) launched; sale from December 16."
 category: Tablets
 also_in: [Guides]
 affiliate: true
@@ -26,12 +26,18 @@ sources:
     url: "https://paidfreedroid.com/2026/11/xiaomi-tablet-price-hike-india-november-2026-pad-8-redmi-pad-2-pro-revised-rates.html"
   - name: "91mobiles: Xiaomi Pad 8, Redmi Pad 2 Pro and Redmi Pad 2 prices hiked in India"
     url: "https://www.91mobiles.com/hub/xiaomi-pad-8-redmi-pad-2-pro-india-prices-hiked/"
+  - name: "Beebom: OnePlus Pad Go 2r launched in India, price and sale date"
+    url: "https://gadgets.beebom.com/news/oneplus-pad-go-2r-launched-india-price-sale-date-specs"
+  - name: "Gizmochina: OnePlus Pad Go 2r and Pad Go 2r Lite launched in India"
+    url: "https://www.gizmochina.com/2026/12/10/oneplus-pad-go-2r-and-pad-go-2r-lite-launched-in-india/"
   - name: "Prices: Amazon.in, Flipkart and brand store listings, November 2026"
 ---
 
 A tablet is one of the cheapest ways for a student to get a big screen for online classes, PDFs and handwritten notes. But tablet prices in India have gone up this year, so ₹20,000 now buys a little less than it did in 2025. Here are the four tablets that still make sense for study under ₹20,000, and how to pick between them.
 
 <!--more-->
+
+**Update, December 10:** OnePlus launched the **Pad Go 2r** in India on December 9. It costs **₹36,999** (6GB + 128GB, Wi-Fi) and **₹39,999** for the LTE model, and a **Smart Stylus comes in the box**. A cheaper **Pad Go 2r Lite** (4GB + 64GB, Wi-Fi only) costs **₹29,999**. Both have a 12.61-inch 2400 x 1600 90Hz LCD, MediaTek Helio G200 Ultra chip and an 11,000mAh battery with 45W charging. Sale starts **December 16** on **Flipkart** and **OnePlus.in**, as reported by Beebom and Gizmochina (Beebom also mentions a ₹2,500 bank discount on the Pad Go 2r and ₹2,000 on the Lite). Both are above this guide's ₹20,000 budget, so they're listed in the [above ₹20,000 section](#above-20000).
 
 We haven't tested these tablets ourselves. The picks are based on official specs, current prices and published reviews.
 
@@ -129,6 +135,7 @@ Tablet prices have gone up several times in 2026 because memory chips cost more.
 - **Redmi Pad 2 (8GB/128GB, Wi-Fi), around ₹24,000:** the same 2.5K screen and 9,000mAh battery as the 4GB model above, with the RAM we recommend.
 - **Redmi Pad 2 Pro (8GB/128GB, Wi-Fi), ₹29,999:** 12.1-inch 2.5K 120Hz screen, Snapdragon 7s Gen 4, 12,000mAh battery with 33W charging, and five years of OS updates. Pen sold separately.
 - **OnePlus Pad Go 2 (8GB/128GB, Wi-Fi), around ₹29,999:** 12.1-inch 2800 x 1980 screen, Dimensity 7300 Ultra, 10,050mAh battery with 33W charging and stylus support.
+- **OnePlus Pad Go 2r (6GB/128GB, Wi-Fi), ₹36,999 (new, December 2026):** 12.61-inch 2.4K 90Hz screen, Helio G200 Ultra, 11,000mAh battery with 45W charging, and the stylus is included, which helps if you take handwritten notes. The **Pad Go 2r Lite** (4GB/64GB) is ₹29,999; at that price the Pad Go 2 above gives you more RAM and storage. Sale from December 16.
 - **Xiaomi Pad 8 (8GB/128GB), ₹39,999:** Snapdragon 8s Gen 4 and an 11.2-inch 144Hz screen with 45W charging. Only worth it if you game or edit.
 
 {% include buy.html name="Redmi Pad 2 Pro (8GB/128GB, Wi-Fi)" query="Redmi Pad 2 Pro 8GB 128GB Wi-Fi" note="Around ₹30,000 (Nov 2026); big battery, long updates" %}
