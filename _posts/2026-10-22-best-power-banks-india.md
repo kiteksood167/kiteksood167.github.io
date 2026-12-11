@@ -10,9 +10,17 @@ also_in: [Guides, Phones]
 tags: [power bank, buying guide, fast charging, Xiaomi, Ambrane, magnetic power bank]
 affiliate: true
 sources:
-  - name: "Prices: Amazon.in, Flipkart and brand store listings, October 2026"
-last_modified_at: 2026-11-25 19:11:00 +0530
-update_note: "Checked the Xiaomi 5i 67W price for November and linked our tablet and laptop guides."
+  - name: "Prices: Amazon.in, Flipkart, Reliance Digital and brand store listings, December 2026"
+  - name: "Smartprix: Xiaomi power banks price list in India"
+    url: "https://www.smartprix.com/mobile_power_banks/xiaomi-brand"
+  - name: "Xiaomi India: Xiaomi Power Bank 20000 165W overview"
+    url: "https://www.mi.com/in/product/xiaomi-power-bank-20000-165w/"
+  - name: "Ambrane India: Stylo Pro 27K product page"
+    url: "https://ambraneindia.com/products/ambrane-stylo-pro-27000-mah-power-bank"
+  - name: "MySmartPrice: URBN Flux Qi2 MagTag launches in India at Rs 3,499"
+    url: "https://www.mysmartprice.com/gear/accessories/accessories-news/urbn-flux-qi2-magtag-power-bank-launches-in-india-at-rs-3499-with-official-qi2-support-15w-magnetic-charging-and-smart-display/"
+last_modified_at: 2026-12-11 09:20:00 +0530
+update_note: "December prices checked: Xiaomi banks cost ₹50–₹500 more; Ambrane 27K out of stock on its store."
 ---
 
 A good power bank costs less than a single phone repair, yet most people pick one by looking only at the mAh number. Capacity matters, but so do the watts, the ports and the weight you're happy to carry every day. Here's how to choose, and six power banks worth buying in India right now.
@@ -21,16 +29,16 @@ A good power bank costs less than a single phone repair, yet most people pick on
 
 ## Quick comparison
 
-| Power bank | Price (Oct 2026) | Capacity | Max wired output | Weight | Best for |
+| Power bank | Price (Dec 2026) | Capacity | Max wired output | Weight | Best for |
 |---|---|---|---|---|---|
-| Xiaomi Power Bank 4i 10000 | around ₹1,250 | 10,000mAh | 22.5W | 280g | Everyday pocket use |
-| Xiaomi Power Bank 4i 20000 | around ₹1,900 | 20,000mAh | 33W | 440g | Best value 20,000mAh |
+| Xiaomi Power Bank 4i 10000 | around ₹1,300 | 10,000mAh | 22.5W | 280g | Everyday pocket use |
+| Xiaomi Power Bank 4i 20000 | around ₹2,150 | 20,000mAh | 33W | 440g | Best value 20,000mAh |
 | Ambrane Stylo Pro 27K | around ₹2,400 | 27,000mAh | 20W | 513g | Most charge for the money |
-| Xiaomi Power Bank 5i 20000 67W | around ₹3,200 | 20,000mAh | 67W | 420g | Fast charging, built-in cable |
-| Xiaomi Magnetic Power Bank 10000 45W | around ₹3,700 | 10,000mAh | 45W (plus Qi2.2 wireless) | 238g | iPhone and magnetic phones |
-| Xiaomi Power Bank 20000 165W | around ₹5,000 | 20,000mAh | 120W from one port | 486g | Laptops and tablets |
+| Xiaomi Power Bank 5i 20000 67W | around ₹3,300 | 20,000mAh | 67W | 420g | Fast charging, built-in cable |
+| Xiaomi Magnetic Power Bank 10000 45W | around ₹3,800 | 10,000mAh | 45W (plus Qi2.2 wireless) | 238g | iPhone and magnetic phones |
+| Xiaomi Power Bank 20000 165W | around ₹5,200–₹5,500 | 20,000mAh | 120W from one port | 486g | Laptops and tablets |
 
-Prices are the lowest we found on major Indian stores and brand sites in October 2026. They change often, especially during sales, so check before you buy. Specs are from the brands' own spec pages.
+Prices are the lowest we found on major Indian stores and brand sites in December 2026. They change often, especially during sales, so check before you buy. Specs are from the brands' own spec pages.
 
 ## Step 1: Pick the right capacity
 
@@ -68,37 +76,37 @@ Also look for the BIS registration number printed on the box or body. Power bank
 
 ### 1. Xiaomi Power Bank 4i 10000mAh: best for everyday use
 
-At around ₹1,250 on Amazon and Flipkart, this is the easy pick for daily carry. It has one USB-C and two USB-A outputs, up to 22.5W from a single port, and weighs 280g. It drops to a slower shared speed when all three ports are in use, which is normal at this price. It's slim at about 1.5cm thick, so it slips into most bags without much fuss.
+At around ₹1,300 on Amazon and Flipkart (December 2026), this is the easy pick for daily carry. It has one USB-C and two USB-A outputs, up to 22.5W from a single port, and weighs 280g. It drops to a slower shared speed when all three ports are in use, which is normal at this price. It's slim at about 1.5cm thick, so it slips into most bags without much fuss.
 
 {% include buy.html name="Xiaomi Power Bank 4i 10000mAh" query="Xiaomi Power Bank 4i 10000mAh 22.5W" note="Light, cheap and enough for one full phone charge" %}
 
 ### 2. Xiaomi Power Bank 4i 20000mAh: best value 20,000mAh
 
-If you want more capacity on a budget, the 20,000mAh 4i costs around ₹1,900 and supports up to 33W from its USB-C port, enough for fast charging on most phones. It also has two USB-A ports and recharges at up to 30W. At 440g it's noticeably heavier than the 10,000mAh model, so it's better for travel than a jeans pocket.
+If you want more capacity on a budget, the 20,000mAh 4i costs around ₹2,150 (December 2026) and supports up to 33W from its USB-C port, enough for fast charging on most phones. It also has two USB-A ports and recharges at up to 30W. At 440g it's noticeably heavier than the 10,000mAh model, so it's better for travel than a jeans pocket.
 
 {% include buy.html name="Xiaomi Power Bank 4i 20000mAh" query="Xiaomi Power Bank 4i 20000mAh 33W" note="33W USB-C, good value for 20,000mAh" %}
 
 ### 3. Ambrane Stylo Pro 27K: most capacity for the money
 
-The Ambrane Stylo Pro packs 27,000mAh and sells for around ₹2,400 on Ambrane's own store (sometimes lower with a discount code). It has two USB-A ports and one USB-C output, with fast charging up to about 20W. The trade-offs are weight (513g) and speed: it will take a while to charge your phone and longer still to refill itself. Buy it for long trips, power cuts or a family that shares one bank.
+The Ambrane Stylo Pro packs 27,000mAh is listed at ₹2,399 on Ambrane's own store, but it was out of stock there in December 2026, so check Flipkart, Croma or Reliance Digital. It has two USB-A ports and one USB-C output, with fast charging up to about 20W. The trade-offs are weight (513g) and speed: it will take a while to charge your phone and longer still to refill itself. Buy it for long trips, power cuts or a family that shares one bank.
 
 {% include buy.html name="Ambrane Stylo Pro 27000mAh" query="Ambrane Stylo Pro 27000mAh power bank" note="Most capacity for the money; also sold on Ambrane's own store" %}
 
 ### 4. Xiaomi Power Bank 5i 20000 67W: best for fast charging
 
-Launched in India in July 2026 at ₹3,499, the 5i sells for around ₹3,200 on Amazon (November 2026). It's the most practical all-rounder here: up to 67W output, a built-in USB-C cable plus a USB-C port and a USB-A port, and a digital display showing battery level and charging status. It also refills itself quickly, at up to 65W. 67W is also enough for many tablets and some thin laptops, including the student tablets in our [best tablets under ₹20,000 guide](/best-tablets-for-students-under-20000/).
+Launched in India in July 2026 at ₹3,499, the 5i sells for around ₹3,300 (December 2026). It's the most practical all-rounder here: up to 67W output, a built-in USB-C cable plus a USB-C port and a USB-A port, and a digital display showing battery level and charging status. It also refills itself quickly, at up to 65W. 67W is also enough for many tablets and some thin laptops, including the student tablets in our [best tablets under ₹20,000 guide](/best-tablets-for-students-under-20000/).
 
 {% include buy.html name="Xiaomi Power Bank 5i 20000mAh 67W" query="Xiaomi Power Bank 5i 20000mAh 67W" note="67W output, built-in cable and digital display" %}
 
 ### 5. Xiaomi Magnetic Power Bank 10000 45W: best for iPhone
 
-If you use a MagSafe-compatible iPhone (or an Android phone with magnetic Qi2 support), a magnetic bank simply snaps onto the back. Xiaomi's model, priced at around ₹3,700, supports the newer Qi2.2 standard, so it can charge supported phones wirelessly at higher speeds than older 7.5W magnetic banks. It also has a 45W built-in USB-C cable, a fold-out stand and weighs just 238g. A cheaper alternative is the URBN Flux Qi2 MagTag at around ₹3,500, which offers 15W Qi2 wireless and 20W wired charging.
+If you use a MagSafe-compatible iPhone (or an Android phone with magnetic Qi2 support), a magnetic bank simply snaps onto the back. Xiaomi's model, priced at around ₹3,800 (December 2026), supports the newer Qi2.2 standard, so it can charge supported phones wirelessly at higher speeds than older 7.5W magnetic banks. It also has a 45W built-in USB-C cable, a fold-out stand and weighs just 238g. A rival is the URBN Flux Qi2 MagTag, launched at ₹3,499 in June 2026, which offers 15W Qi2 wireless and 20W wired charging.
 
 {% include buy.html name="Xiaomi Magnetic Power Bank 10000mAh (Qi2)" query="Xiaomi Magnetic Power Bank 10000mAh Qi2 45W" note="Snaps onto MagSafe iPhones and Qi2 Android phones" %}
 
 ### 6. Xiaomi Power Bank 20000 165W: best for laptops
 
-This is the one to get if you want to top up a laptop on the move. It launched in September 2026 at an introductory ₹4,999 and costs around ₹5,000 now. One USB-C port gives up to 120W, a second gives up to 45W, and there's a 22.5W USB-A port plus a braided built-in cable that doubles as a carry loop. A colour screen shows input and output speeds. It's overkill if you only charge a phone, but a good match for the thin laptops in our [best laptops under ₹50,000 list](/best-laptops-under-50000-india/), most of which charge over USB-C.
+This is the one to get if you want to top up a laptop on the move. It launched in September 2026 at an introductory ₹4,999 and costs around ₹5,200–₹5,500 in December 2026 (Reliance Digital lists it at ₹5,499). One USB-C port gives up to 120W, a second gives up to 45W, and there's a 22.5W USB-A port plus a braided built-in cable that doubles as a carry loop. A colour screen shows input and output speeds. It's overkill if you only charge a phone, but a good match for the thin laptops in our [best laptops under ₹50,000 list](/best-laptops-under-50000-india/) and [under ₹40,000 list](/best-laptops-under-40000-india/), as long as your laptop charges over USB-C. For charging at a desk instead, a [65W GaN charger](/best-65w-gan-chargers-india/) is cheaper.
 
 {% include buy.html name="Xiaomi Power Bank 20000mAh 165W" query="Xiaomi Power Bank 20000mAh 165W" note="Up to 120W from one port, enough for many USB-C laptops" %}
 
@@ -125,4 +133,4 @@ While taking power bank, I will say that with the capacity, see its size and pri
 
 ## The bottom line
 
-For most people, a **10,000mAh bank with USB-C fast charging** is the right buy, and the **Xiaomi Power Bank 4i 10000mAh** does that well for about ₹1,250. Step up to the **Xiaomi Power Bank 5i 20000 67W** if you want faster charging, a built-in cable and enough power for a tablet. iPhone users should look at a **Qi2 magnetic bank**, and only buy a 120W-class model like the **Xiaomi Power Bank 20000 165W** if you really plan to charge a laptop. Whatever you pick, buy from the brand store or a trusted seller and check for the BIS mark.
+For most people, a **10,000mAh bank with USB-C fast charging** is the right buy, and the **Xiaomi Power Bank 4i 10000mAh** does that well for about ₹1,300. Step up to the **Xiaomi Power Bank 5i 20000 67W** if you want faster charging, a built-in cable and enough power for a tablet. iPhone users should look at a **Qi2 magnetic bank**, and only buy a 120W-class model like the **Xiaomi Power Bank 20000 165W** if you really plan to charge a laptop. Whatever you pick, buy from the brand store or a trusted seller and check for the BIS mark.
