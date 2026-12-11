@@ -3,7 +3,7 @@ title: "Xiaomi 18 Pro and 18 Pro Max Global Launch on November 17: Expected Pric
 seo_title: "Xiaomi 18 Pro Global Launch Nov 17: Price & Specs"
 description: "Xiaomi has confirmed a November 17 global launch in Paris for the 18 Pro and 18 Pro Max. China specs, prices, what may change globally, and India plans."
 date: 2026-11-17 09:00:00 +0530
-last_modified_at: 2026-12-01 18:55:00 +0530
+last_modified_at: 2026-12-11 19:15:00 +0530
 update_note: "Now official globally: Xiaomi 18 Pro from €1,399 and 18 Pro Max from €1,599, with smaller batteries."
 published: false
 category: Global
@@ -13,6 +13,8 @@ image_alt: "A white phone and a blue phone with large round camera modules and s
 image_credit: "Illustration, not the actual product"
 tags: [xiaomi, xiaomi 18 pro, xiaomi 18 pro max, leica, flagship phones, snapdragon 8 elite gen 6, launch, usa, uk, europe]
 sources:
+  - name: "Beebom: Xiaomi 18 Pro launch date in India confirmed"
+    url: "https://gadgets.beebom.com/news/xiaomi-18-pro-launch-date-in-india-confirmed"
   - name: "Xiaomi4Mi: Xiaomi 18 Pro and Pro Max go global, starting at €1,399"
     url: "https://www.xiaomi4mi.com/xiaomi-18-pro-and-pro-max-finally-go-global-starting-at-1399/"
   - name: "Gogi: Xiaomi 18 Pro series global launch, price and specifications"
@@ -36,6 +38,8 @@ sources:
 Xiaomi has confirmed that the **Xiaomi 18 Pro** and **18 Pro Max** will launch globally on **November 17, 2026**, at an event in **Paris** at 2:00 PM local time (8:00 AM ET, 1:00 PM UK, 6:30 PM IST). Both phones have been on sale in China since late September, so we already know most of the hardware. Here's what's confirmed, what may change for global buyers, and what it could cost.
 
 <!--more-->
+
+**Update, December 11:** Xiaomi India announced on X on December 10 that the **Xiaomi 18 Pro** launches in India on **January 7, 2027**, as reported by Beebom and The Tech Outlook. An Amazon.in page is live. The India model has the global 6,000mAh battery with 90W charging. The India price is not announced, and there is still no word on the 18 Pro Max for India.
 
 **Update, December 1:** Xiaomi India has said on X that the **Xiaomi 18 Pro** is "coming 2027", as reported by AndroBranch and Matrix News. There is no exact date or India price yet, and the post does not mention the 18 Pro Max.
 
@@ -100,7 +104,7 @@ Xiaomi's flagships usually cost much more in Europe than in China once taxes are
 
 ## Will it come to India?
 
-Xiaomi has teased the **Xiaomi 18 Pro** for India, but it isn't clear whether India is part of the Paris event. On December 1, Xiaomi India confirmed on X that the **Xiaomi 18 Pro** is coming in **2027**, without an exact date, so the earlier December 2026 rumour was wrong. Xiaomi hasn't said anything about the Pro Max for India, and a tipster cited by The Tech Outlook says it may not come at all.
+Xiaomi has teased the **Xiaomi 18 Pro** for India, but it isn't clear whether India is part of the Paris event. On December 1, Xiaomi India confirmed on X that the **Xiaomi 18 Pro** is coming in **2027**, and on December 10 it announced the date: **January 7, 2027**, with sales on Amazon.in. Xiaomi hasn't said anything about the Pro Max for India, and a tipster cited by The Tech Outlook says it may not come at all.
 
 ## Who should wait for it?
 
