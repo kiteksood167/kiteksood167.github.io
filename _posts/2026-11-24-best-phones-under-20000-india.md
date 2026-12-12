@@ -134,7 +134,7 @@ Yes, if I have to suggest phone to some friend, then according to his budget and
 
 According to me, while taking budget phone, people see only camera or processor. Battery, updates and how the phone will be in daily use, this also should be seen. Taking phone only by seeing features, later it can be wrong decision.
 
-**Related reading:** [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/)
+**Related reading:** [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/) · [Using the OnePlus 9RT in 2026: What Nearly 5 Years Taught Me](/oneplus-9rt-long-term-2026/)
 
 ## The bottom line
 

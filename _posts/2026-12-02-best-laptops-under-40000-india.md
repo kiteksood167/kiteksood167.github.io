@@ -115,7 +115,7 @@ If some friend or student comes to take a ₹40,000 laptop, I will tell him to c
 
 In ₹40,000 budget I will tell to take a Windows laptop, because in this budget good options are getting. If somebody's work is basic then Windows laptop is enough. But if somebody wants to take laptop for coding or for long-term use and can increase the budget a little, then MacBook is also a good option. I myself use MacBook M1 and my experience has been quite good. Battery and performance both are still good, and in working with multiple apps also there is no problem.
 
-**Related reading:** [Laptop Buying Guide for College Students](/laptop-buying-guide-for-college-students/) · [Laptop or Tablet for Study: Which Is Better?](/tablet-vs-laptop-for-students/) · [How to Speed Up a Slow Windows Laptop](/speed-up-slow-windows-laptop/)
+**Related reading:** [Laptop Buying Guide for College Students](/laptop-buying-guide-for-college-students/) · [Laptop or Tablet for Study: Which Is Better?](/tablet-vs-laptop-for-students/) · [How to Speed Up a Slow Windows Laptop](/speed-up-slow-windows-laptop/) · [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/)
 
 ## The bottom line
 

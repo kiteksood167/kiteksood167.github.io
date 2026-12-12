@@ -136,7 +136,7 @@ The steps etc. seem right to me, and heart rate also seems fine. Battery of it r
 
 My advice is that before taking watch, see its reviews for sure. Don't take it only by seeing long list of features. How much the battery runs and how the watch is in daily use, this also should be seen.
 
-**Related reading:** [Best Fitness Bands Around ₹3,000 in India (2026)](/best-fitness-bands-under-3000/) · [Apple Watch SE vs Samsung Galaxy Watch: Which Budget Smartwatch to Buy](/apple-watch-se-vs-samsung-galaxy-watch/) · [12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Work)](/make-phone-battery-last-longer/)
+**Related reading:** [Best Fitness Bands Around ₹3,000 in India (2026)](/best-fitness-bands-under-3000/) · [Apple Watch SE vs Samsung Galaxy Watch: Which Budget Smartwatch to Buy](/apple-watch-se-vs-samsung-galaxy-watch/) · [12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Work)](/make-phone-battery-last-longer/) · [Cheap vs Expensive Smartwatch in India: What Actually Matters](/cheap-vs-expensive-smartwatch-india/)
 
 ## The bottom line
 

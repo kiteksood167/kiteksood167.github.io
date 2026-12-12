@@ -91,7 +91,7 @@ Battery of my watch runs 9-10 days. For me battery being good is necessary, beca
 
 If someone has to take smartwatch or fitness band, then first I will tell to see that what he has to do with it. If only steps and time have to be seen then fitness band is also enough. But if notifications, calls and other things are needed, then taking smartwatch will be better.
 
-**Related reading:** [Best Smartwatches Under ₹5,000 in India (2026)](/best-smartwatches-under-5000/) · [Best Fitness Bands Around ₹3,000 in India (2026)](/best-fitness-bands-under-3000/) · [Best Smartwatches for iPhone in 2026](/best-smartwatches-for-iphone/)
+**Related reading:** [Best Smartwatches Under ₹5,000 in India (2026)](/best-smartwatches-under-5000/) · [Best Fitness Bands Around ₹3,000 in India (2026)](/best-fitness-bands-under-3000/) · [Best Smartwatches for iPhone in 2026](/best-smartwatches-for-iphone/) · [Cheap vs Expensive Smartwatch in India: What Actually Matters](/cheap-vs-expensive-smartwatch-india/)
 
 ## The bottom line
 

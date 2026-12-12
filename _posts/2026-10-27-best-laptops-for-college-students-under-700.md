@@ -124,7 +124,7 @@ For student I will suggest a Windows laptop, if the budget is less. MacBook is a
 
 My old Dell laptop started running slow, mainly when I did many work at one time. From this I understood that while taking a laptop, we should give attention to RAM and SSD also. We should not take a laptop only by seeing the processor or brand.
 
-**Related reading:** [How to Speed Up a Slow Windows Laptop: 10 Fixes That Work](/speed-up-slow-windows-laptop/) · [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Tablets Under $300 in 2026: iPad, Galaxy Tab and Budget Picks](/best-tablets-under-300/)
+**Related reading:** [How to Speed Up a Slow Windows Laptop: 10 Fixes That Work](/speed-up-slow-windows-laptop/) · [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Tablets Under $300 in 2026: iPad, Galaxy Tab and Budget Picks](/best-tablets-under-300/) · [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/)
 
 ## The bottom line
 

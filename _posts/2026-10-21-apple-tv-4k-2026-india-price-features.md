@@ -96,7 +96,7 @@ If the TV screen is fine and only the apps are not running, then instead of taki
 
 If someone's old smart TV has started running slow, I will tell him first to put a streaming device. If the TV screen and other things are fine, then there is no need to take a new TV only for apps.
 
-**Related reading:** [Smart TV Buying Guide: The Specs That Actually Matter](/smart-tv-buying-guide/) · [Best 43 Inch Smart TV in India (November 2026)](/best-43-inch-smart-tv-india/) · [Apple iPhone Duo Launched in India: Price, Specs and Sale Date](/apple-iphone-duo-launched-india-price-specs-sale-date/)
+**Related reading:** [Smart TV Buying Guide: The Specs That Actually Matter](/smart-tv-buying-guide/) · [Best 43 Inch Smart TV in India (November 2026)](/best-43-inch-smart-tv-india/) · [Apple iPhone Duo Launched in India: Price, Specs and Sale Date](/apple-iphone-duo-launched-india-price-specs-sale-date/) · [Smart TV Without Netflix or Prime? Streaming Stick or New TV (India, 2026)](/smart-tv-no-netflix-prime-streaming-stick-or-new-tv/)
 
 ## The bottom line
 
