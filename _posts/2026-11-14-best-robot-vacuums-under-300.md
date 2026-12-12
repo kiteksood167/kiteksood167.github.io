@@ -1,8 +1,8 @@
 ---
 title: "Best Robot Vacuums Under $300 in 2026"
 description: "The best robot vacuums under $300 right now: Roborock Q7 M5+, Dreame D20 Air Plus and MOVA S10, with current US prices and what each one misses."
-last_modified_at: 2026-12-05 16:05:00 +0530
-update_note: "December prices: Roborock Q7 M5+ has sold for $200 to $250 at Amazon; Dreame's sale ends December 6."
+last_modified_at: 2026-12-12 15:20:00 +0530
+update_note: "December prices: Roborock Q7 M5+ has sold for $200 to $250 at Amazon; Dreame D20 Air Plus around $220 to $240 after Dreame's early-December sale."
 date: 2026-11-14 08:48:00 +0530
 image: /assets/images/best-robot-vacuums-under-300.jpg
 image_alt: "A round robot vacuum gliding across a wooden living room floor at night, leaving green and orange light trails"
@@ -12,6 +12,10 @@ also_in: [Smart Home, Guides]
 tags: [robot vacuum, roborock q7 m5, dreame d20 air plus, mova s10, holiday deals, budget, usa]
 affiliate: true
 sources:
+  - name: "Dreame US store: D20 Air Plus ($219.99, regular $269.99; checked 12 Dec 2026)"
+    url: "https://www.dreametech.com/products/d20-air-plus-robot-vacuum"
+  - name: "Smart Home Compared: Dreame D20 Air Plus price ($239.99 on Amazon, December 2026)"
+    url: "https://smarthomecompared.com/robot-vacuums/dreame-d20-air-plus"
   - name: "RTINGS: The best budget robot vacuums"
     url: "https://www.rtings.com/robot-vacuum/reviews/best/budget"
   - name: "Vacuum Wars: Best robot vacuums under $300"
@@ -36,7 +40,7 @@ We haven't tested these robots ourselves. The picks are based on specs, current 
 | Robot | Price (early Dec 2026) | Navigation | Self-empty dock | Mopping | Best for |
 |---|---|---|---|---|---|
 | **Roborock Q7 M5+** | around $200–$300 | LiDAR | Yes (2.7L bag, up to 7 weeks) | Basic pad | Most homes |
-| **Dreame D20 Air Plus** | around $228 | LiDAR | Yes (4L bag, up to 120 days) | Basic pad | Best value with a dock |
+| **Dreame D20 Air Plus** | around $220–$240 | LiDAR | Yes (4L bag, up to 120 days) | Basic pad | Best value with a dock |
 | **Roborock Q7 M5** (no dock) | around $200 | LiDAR | No | Basic pad | Smaller homes |
 | **MOVA S10** | often under $200 | LiDAR | No (Plus version has one) | Vibrating pad with carpet lift | Tightest budgets |
 
@@ -73,9 +77,9 @@ The **Dreame D20 Air Plus** gets you LiDAR and a self-emptying dock for less tha
 
 Mopping happens in the same pass as vacuuming, with an electronically controlled water tank. But the pad doesn't lift on carpet, so you'll want to remove it or set no-go zones over rugs when mopping.
 
-It cost around $228 on Dreame's US store in a holiday sale that Dreame said runs until December 6, 2026; check the price after that. The downsides: like most budget robots, it can't spot small objects such as cables, it connects only to 2.4GHz Wi-Fi, and the LiDAR turret makes it too tall for some low sofas. If you see the closely related **Dreame D20 Plus** under $300 instead, Vacuum Wars rates it highly for carpet and pet hair pickup, though it scored poorly on obstacle avoidance.
+It cost around $228 in Dreame's early-December holiday sale, which ended on December 6. In mid-December 2026 it was around $220 to $240 (list price $269.99), with Dreame's own store showing $219.99 but sometimes sold out, so check Amazon too. The downsides: like most budget robots, it can't spot small objects such as cables, it connects only to 2.4GHz Wi-Fi, and the LiDAR turret makes it too tall for some low sofas. If you see the closely related **Dreame D20 Plus** under $300 instead, Vacuum Wars rates it highly for carpet and pet hair pickup, though it scored poorly on obstacle avoidance.
 
-{% include buy.html name="Dreame D20 Air Plus" query="Dreame D20 Air Plus robot vacuum" store="us" note="Around $228 in Dreame's sale until December 6" %}
+{% include buy.html name="Dreame D20 Air Plus" query="Dreame D20 Air Plus robot vacuum" store="us" note="Around $220 to $240 (Dec 2026); list $269.99" %}
 
 ## 3. Roborock Q7 M5 (no dock): best for smaller homes
 
@@ -127,4 +131,4 @@ With a $300 budget, I would give the most importance to mapping, so that the rob
 
 ## The bottom line
 
-For most homes, the **Roborock Q7 M5+** is the safest buy under $300: reliable LiDAR mapping, good carpet cleaning and a dock that empties it for weeks. If you want the longest gap between bag changes for less money, the **Dreame D20 Air Plus** at around $228 is the value pick. In a small apartment, the dockless **Roborock Q7 M5** or the **MOVA S10** keeps your floors clean for around $200 or less. Whichever you choose, clear cables off the floor first, and treat the mop as a quick wipe rather than a replacement for real mopping.
+For most homes, the **Roborock Q7 M5+** is the safest buy under $300: reliable LiDAR mapping, good carpet cleaning and a dock that empties it for weeks. If you want the longest gap between bag changes for less money, the **Dreame D20 Air Plus** at around $220 to $240 is the value pick. In a small apartment, the dockless **Roborock Q7 M5** or the **MOVA S10** keeps your floors clean for around $200 or less. Whichever you choose, clear cables off the floor first, and treat the mop as a quick wipe rather than a replacement for real mopping.
