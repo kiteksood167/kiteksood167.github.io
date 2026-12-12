@@ -1,7 +1,7 @@
 ---
 title: "Motorola Signature 27 Launched at $1,599: Specs, Release Date and India Launch"
 seo_title: "Motorola Signature 27: Price, Specs & India Launch"
-description: "Motorola's Signature 27 is official at $1,599 with a Snapdragon 8 Elite Extreme Gen 6, 200MP zoom and 7 years of updates. India price from ₹1,34,999, sale on December 16."
+description: "Motorola Signature 27 is official at $1,599 with Snapdragon 8 Elite Extreme Gen 6, 200MP zoom and 7 years of updates. India: from ₹1,34,999, sale December 16."
 date: 2026-11-06 07:45:00 +0530
 last_modified_at: 2026-12-09 18:55:00 +0530
 update_note: "Launched in India at ₹1,34,999 (12GB + 256GB) and ₹1,49,999 (16GB + 512GB); sale from December 16."
