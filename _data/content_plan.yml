@@ -10,7 +10,7 @@
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# 11 Dec entry removed (past). Its draft waits for Kitek's Hindi answers: _drafts_queue/cheap-vs-expensive-smartwatch-india.md
+# 11 Dec smartwatch post published 12 Dec with Kitek's approved Our take: _posts/2026-12-12-cheap-vs-expensive-smartwatch-india.md
 
 # Added 9 Dec (morning task). Global Monday. Kitek is a web/app developer who works on a laptop every day: ask what he plugs into his laptop (monitor, keyboard, charger, LAN), whether he uses a hub or dongle, what broke or got hot, and what he would tell a friend to buy. Explain ports (HDMI 4K60, USB-C power delivery pass-through, Ethernet, SD), cheap vs branded hubs, and Mac vs Windows quirks; US prices from Amazon.com (Anker, UGREEN, Belkin). Link /macbook-neo-vs-macbook-air-m5/ and /best-laptops-for-college-students-under-700/.
 - date: 2026-12-14
