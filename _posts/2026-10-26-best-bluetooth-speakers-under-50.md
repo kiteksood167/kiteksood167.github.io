@@ -3,8 +3,8 @@ title: "Best Bluetooth Speakers Under $50 in 2026: Small, Waterproof and Loud En
 seo_title: "Best Bluetooth Speakers Under $50 (2026)"
 description: "The best cheap Bluetooth speakers under $50 right now, from Soundcore and JBL to Tribit, with current US prices, battery life and waterproof ratings."
 date: 2026-10-26 18:54:00 +0530
-last_modified_at: 2026-12-05 14:55:00 +0530
-update_note: "December prices: JBL Go 5 $39.95 and Clip 5 $49.95 until Dec 6; Select 4 Go down to $19.99."
+last_modified_at: 2026-12-12 15:00:00 +0530
+update_note: "Mid-December: JBL's early-December sale has ended, so check Go 5 and Clip 5 prices; Clip 5 still seen around $50."
 image: /assets/images/best-bluetooth-speakers-under-50.jpg
 image_alt: "Four small portable Bluetooth speakers of different shapes on a dark reflective table with glowing green and orange sound waves"
 image_credit: "Illustration, not the actual products"
@@ -40,7 +40,7 @@ You don't need to spend $100 or more to get a portable speaker that survives the
 | Tribit StormBox Micro 2 | around $60 list, under $50 only on sale | up to 12 hours | IP67 | Best sound and features, if you catch a deal |
 | JBL Clip 5 | around $50 on sale ($80 list) | up to 12 hours (+3 with Playtime Boost) | IP67 | Clipping to a bag |
 
-Several JBL sale prices on JBL.com and Amazon end on December 6, and prices move a lot before Christmas, so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check a "deal" against a product's usual price.
+JBL's early-December sale on JBL.com ended on December 6, and prices move a lot before Christmas, so check the current price before you buy. Our guide on [how to spot a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check a "deal" against a product's usual price.
 
 ## What actually matters in a cheap speaker
 
@@ -76,7 +76,7 @@ The Go 4 also supports Auracast, JBL's newer way to link speakers. You can pair 
 
 ## 3. JBL Go 5: the newer, tougher Go
 
-JBL released the Go 5 in spring 2026 as the Go 4's successor. It lists at $54.95, but JBL.com and Amazon have it at $39.95 (early December 2026; JBL's sale ends December 6), which puts it inside this budget. Compared with the Go 4, it gets a longer rated battery (8 hours, or up to 10 with Playtime Boost), a tougher IP68 rating, Bluetooth 6.0 with the LC3 codec, and lighting strips along the edges. You can pair two Go 5s for stereo by tapping them together, and it supports Auracast for linking more speakers.
+JBL released the Go 5 in spring 2026 as the Go 4's successor. It lists at $54.95, but JBL.com and Amazon had it at $39.95 in early December 2026, and it has hit that price several times this year, which puts it inside this budget. At its $44.95 to $54.95 regular price, the Go 4 or Select 4 Go is better value. Compared with the Go 4, it gets a longer rated battery (8 hours, or up to 10 with Playtime Boost), a tougher IP68 rating, Bluetooth 6.0 with the LC3 codec, and lighting strips along the edges. You can pair two Go 5s for stereo by tapping them together, and it supports Auracast for linking more speakers.
 
 It's a little heavier than the Go 4 at about 0.5 lb (230 g), and output is still modest at 4.8W, so it's a pocket speaker, not a party speaker. Tom's Guide picked the Go 5 over the Go 4 in a head-to-head, mainly for its fuller bass and better battery. At $40 it's the better JBL; if the Go 4 stays near $32, that one is still the better pure bargain.
 
@@ -101,7 +101,7 @@ It's fairly heavy for its size at about 315 g (11 ounces), and it does not float
 
 ## 5. JBL Clip 5: worth it on sale
 
-The JBL Clip 5 is not an under-$50 speaker at full price. It lists at around $80, but JBL.com and Amazon have it at $49.95 (early December 2026; the deal ends December 6), and it has dropped to about $45 at other retailers before. Near $50, it's a strong pick.
+The JBL Clip 5 is not an under-$50 speaker at full price. It lists at around $80, but it was $49.95 at JBL.com, Amazon and other big US stores in early December 2026, and deal sites still showed it around $50 in mid-December, and it has dropped to about $45 at other retailers before. Near $50, it's a strong pick.
 
 What you get over the Go 4 is a built-in carabiner with a wider opening than the Clip 4, a 7W driver, and a much longer rated battery: up to 12 hours plus up to 3 more with Playtime Boost. It's IP67 rated and supports Auracast, so it links with a Go 4 or another Clip 5. RTINGS notes it has slightly better bass than the Go 4 and sounds more even when you're not directly in front of it. Just don't pay full price unless the carabiner matters a lot to you.
 

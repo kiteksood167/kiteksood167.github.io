@@ -7,9 +7,13 @@ category: Gaming
 also_in: [Accessories]
 tags: [gaming controller, gamepad, xbox controller, dualsense, hall effect, mobile controller, pc gaming, india]
 affiliate: true
-last_modified_at: 2026-12-08 09:20:00 +0530
-update_note: "DualSense ₹4,390 is a ₹2,000-off offer price (MRP ₹6,390); clip-on prices re-dated."
+last_modified_at: 2026-12-12 15:00:00 +0530
+update_note: "December: the DualSense ₹4,390 Black Friday offer has ended; it is close to MRP again."
 sources:
+  - name: "Zoutons: Flipkart gaming controller prices, 8 December 2026 (Sony DualSense about 11% off)"
+    url: "https://zoutons.com/news/flipkart-gaming-controller-price-december-2026"
+  - name: "FoneArena: PlayStation India Holiday Sale 2025 (DualSense ₹4,890 from 23 December)"
+    url: "https://www.fonearena.com/blog/471611/sony-holiday-sale-2025-playstation-5-accessories-games.html/amp"
   - name: "PlayStation: How to use DualSense wireless controllers with PC, Mac and mobile devices"
     url: "https://www.playstation.com/en-in/support/hardware/pair-dualsense-controller-bluetooth/"
   - name: "Apple Support: Connect an Xbox wireless game controller to your Apple device"
@@ -40,7 +44,7 @@ This is a research-based guide, not a hands-on review: details come from officia
 | 8BitDo Ultimate 2C Wired | PC on a desk | Wired USB-C | around ₹1,799 (Nov 2026) |
 | EvoFox Elite X2 Pro | Best value for PC, phone and TV | 2.4GHz, Bluetooth, USB-C | around ₹2,249 (Nov 2026) |
 | GameSir Nova Lite | PC, iPhone and Android | 2.4GHz, Bluetooth, USB-C | around ₹2,469 (Nov 2026) |
-| Sony DualSense | PC and PS5 owners | Bluetooth, USB-C | around ₹4,390 offer price (Nov 2026; MRP ₹6,390) |
+| Sony DualSense | PC and PS5 owners | Bluetooth, USB-C | near MRP ₹6,390 in Dec 2026 (₹4,390 in Nov sale) |
 | Xbox Wireless Controller | Best overall for PC games | Bluetooth, USB-C, Xbox Wireless | around ₹5,900 (Nov 2026) |
 | GameSir G8 Plus | Phone-only (clip-on) gaming | Bluetooth | around ₹6,499 (last listed price, Jun 2026) |
 
@@ -66,7 +70,7 @@ The downsides are its price, around ₹5,900 (November 2026), and the AA batteri
 
 ## Best for PS5 owners: Sony DualSense
 
-The DualSense was around ₹4,390 in November 2026, a flat ₹2,000 off its ₹6,390 MRP in PlayStation's Black Friday offers, which makes it cheaper than the Xbox pad. Retailers listed that offer "while stocks last" with no end date, so if it's back near MRP, the Xbox pad becomes the better deal for PC. Sony officially supports it on Windows 10 and 11, macOS, iPhone and iPad (iOS 14.5 or later) and Android 12 or later, over Bluetooth or USB.
+The DualSense dropped to around ₹4,390 in November 2026, a flat ₹2,000 off its ₹6,390 MRP in PlayStation's Black Friday offers. By early December that offer was gone: Flipkart showed it only about 11% below MRP, which puts it near the Xbox pad's price. Last year PlayStation India ran a holiday sale from 23 December with the DualSense at ₹4,890, so if you're not in a hurry, it may be worth waiting for a similar sale. At near-MRP prices, the Xbox pad is the better deal for PC. Sony officially supports it on Windows 10 and 11, macOS, iPhone and iPad (iOS 14.5 or later) and Android 12 or later, over Bluetooth or USB.
 
 There are catches. According to Sony, its special haptic feedback on PC needs a USB cable and doesn't work on Mac or phones, and its adaptive triggers don't work on Android. Some PC games also show Xbox buttons instead of PlayStation ones. It's the right pick if you already own a PS5 or want one pad for both; otherwise the cheaper options below give you more for less.
 
