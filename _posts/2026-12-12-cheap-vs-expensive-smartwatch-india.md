@@ -8,7 +8,7 @@ also_in: [Guides]
 audience: India
 affiliate: true
 tags: [smartwatch, budget smartwatch, boat wave fury, redmi watch 5 lite, amazfit bip 6, cmf watch 3 pro, galaxy watch fe, india]
-image: cheap-vs-expensive-smartwatch-india.jpg
+image: /assets/images/cheap-vs-expensive-smartwatch-india.jpg
 image_alt: "A person checking a smartwatch on their wrist"
 image_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Smartwatch-828786.jpg" rel="nofollow noopener">Crew / Wikimedia Commons</a>, CC0'
 description: "A ₹1,400 smartwatch or a ₹8,000–₹12,000 one? What the extra money really buys in India: screen, GPS, accuracy, app, build and battery."
