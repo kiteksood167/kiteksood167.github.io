@@ -23,6 +23,8 @@ sources:
     url: "https://www.tomsguide.com/audio/bluetooth-speakers/jbl-go-5-versus-jbl-go-4-face-off"
   - name: "Prices: Amazon US, JBL.com, Soundcore.com and Tribit.com listings, early December 2026"
 ---
+<!-- Owner (12 Dec 2026): has not used Bluetooth speakers, so no Our take for this post. Do not ask him again or write one; keep it a sourced guide and keep prices fresh. -->
+
 
 You don't need to spend $100 or more to get a portable speaker that survives the beach, the shower and a backpack. In 2026 the sub-$50 market is full of small, waterproof speakers from JBL, Anker's Soundcore brand and Tribit, and the differences come down to size, battery life and how much bass you expect from something that fits in a jacket pocket. Here are the ones worth buying this holiday season, with prices rechecked in early December 2026, plus two that make sense only on sale.
 

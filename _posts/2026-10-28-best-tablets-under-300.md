@@ -19,6 +19,8 @@ sources:
     url: "https://macrumors.com/2026/07/22/12th-generation-ipad-rumor-recap"
   - name: "TechRadar (Amazon Fire tablet coverage)"
 ---
+<!-- Owner (12 Dec 2026): has not used tablets, so no Our take for this post. Do not ask him again or write one; keep it a sourced guide and keep prices fresh. -->
+
 
 You don't need to spend $500 to get a good tablet. Under $300 you can get an iPad when it's on sale, a Samsung tablet with seven years of updates, or a perfectly good streaming screen for under $100. Here are the five best options right now, and how to choose between them.
 
