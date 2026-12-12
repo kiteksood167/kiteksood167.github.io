@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 title: "Apple Admits iPhone Duo Inner Screen Problem: What Owners in India Should Do"
 seo_title: "iPhone Duo Inner Screen Problem: What to Do"
 description: "Apple says a small number of iPhone Duo units have a faulty inner display. Here are the symptoms to check and what to do if your phone is affected."

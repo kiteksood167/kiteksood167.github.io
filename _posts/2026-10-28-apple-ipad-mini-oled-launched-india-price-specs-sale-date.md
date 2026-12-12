@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 title: "Apple iPad mini with OLED Launched in India: Price, Specs and Sale Date"
 seo_title: "iPad mini OLED India Price, Specs and Sale Date"
 description: "Apple's new iPad mini with an 8.5-inch OLED screen and A20 Pro starts at ₹82,900 in India. All variant prices, pre-order and sale dates, specs and rivals."

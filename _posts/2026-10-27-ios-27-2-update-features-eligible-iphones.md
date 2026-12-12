@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 title: "iOS 27.2 Update Released: New Features and Which iPhones Get It"
 seo_title: "iOS 27.2 Update: New Features, Eligible iPhones"
 description: "Apple's iOS 27.2 is out with a smarter Siri AI, Messages suggestions and Shared Albums upgrades. See what's new, which iPhones get it and how to update."
