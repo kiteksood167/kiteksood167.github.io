@@ -10,14 +10,7 @@
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
-# Kitek uses a boAt Wave Fury (bought on Amazon, 9-10 days of battery, steps and heart rate feel right to him). Compare budget (₹1,500-₹3,000) vs mid-range (₹5,000-₹15,000) smartwatches sold in India: what extra money actually buys (GPS, accuracy, app, build, updates). Link /best-smartwatches-under-5000/ and /best-fitness-bands-under-3000/#band-or-smartwatch. Owner questions: what he would pay more for, any feature he never uses.
-# Kitek's decision 7 Dec: keep this India post on Fri 11 Dec (one-week exception to Mon/Fri Global). Draft with 8 questions: _drafts_queue/cheap-vs-expensive-smartwatch-india.md (waiting for his Hindi answers).
-- date: 2026-12-11
-  audience: India
-  category: Wearables
-  title: "Cheap vs Expensive Smartwatch in India: What Actually Matters"
-  slug: cheap-vs-expensive-smartwatch-india
-  image: cheap-vs-expensive-smartwatch-india.jpg
+# 11 Dec entry removed (past). Its draft waits for Kitek's Hindi answers: _drafts_queue/cheap-vs-expensive-smartwatch-india.md
 
 # Added 9 Dec (morning task). Global Monday. Kitek is a web/app developer who works on a laptop every day: ask what he plugs into his laptop (monitor, keyboard, charger, LAN), whether he uses a hub or dongle, what broke or got hot, and what he would tell a friend to buy. Explain ports (HDMI 4K60, USB-C power delivery pass-through, Ethernet, SD), cheap vs branded hubs, and Mac vs Windows quirks; US prices from Amazon.com (Anker, UGREEN, Belkin). Link /macbook-neo-vs-macbook-air-m5/ and /best-laptops-for-college-students-under-700/.
 - date: 2026-12-14

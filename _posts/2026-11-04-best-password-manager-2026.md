@@ -9,6 +9,8 @@ category: Global
 also_in: [Guides]
 tags: [password manager, bitwarden, 1password, proton pass, apple passwords, google password manager, passkeys, online security]
 affiliate: true
+last_modified_at: 2026-12-12 09:01:00 +0530
+update_note: "Prices rechecked for December 2026; Black Friday deals on Proton Pass have ended."
 sources:
   - name: "Bitwarden Help: Password Manager plans"
     url: "https://bitwarden.com/help/password-manager-plans/"
@@ -20,6 +22,8 @@ sources:
     url: "https://www.macrumors.com/2026/02/24/1password-march-price-increase/"
   - name: "Proton: Proton Pass pricing and plans"
     url: "https://proton.me/pass/pricing"
+  - name: "Dashlane: The Dashlane Free plan is ending soon"
+    url: "https://www.dashlane.com/blog/dashlane-free-ending"
   - name: "Apple Support: Use the Passwords app"
     url: "https://support.apple.com/en-lamr/120758"
   - name: "Google: Sync passkeys securely across your devices"
@@ -42,7 +46,7 @@ Below are the best picks right now, what each one costs after this year's price 
 | Apple Passwords | iPhone, iPad and Mac users | Free, built in | — |
 | Google Password Manager | Android and Chrome users | Free, built in | — |
 
-Prices are list prices from each company's site, around November 2026. Promotions for new customers are common, so check before you pay.
+Prices are regular list prices from each company's site, checked in December 2026. First-year discounts for new customers come and go (Proton cut Pass Plus to $1.99 a month for Black Friday), so check the renewal price, not just the first-year price, before you pay.
 
 ## 1. Bitwarden: the best free password manager
 
@@ -58,7 +62,7 @@ Premium went up in early 2026, from $10 to **$19.80 a year**, and now includes 5
 
 1Password is the one to pick if you want things to just work, especially when setting it up for less tech-savvy family members. Its Watchtower feature flags weak, reused and leaked passwords, and you get 1GB of storage per person, secure item sharing, and apps on every major platform.
 
-There's no free plan, only a 14-day trial with no card required. Prices also rose in March 2026: Individual is now **$3.99 a month ($47.88 a year)**, and Families is **$5.99 a month ($71.88 a year)** for up to five people with unlimited shared vaults. At the time of writing, 1Password's own site offers new customers a first-year discount (Individual at $2.99 a month and Families at $4.49 a month, billed yearly). It's not available through the app stores.
+There's no free plan, only a 14-day trial with no card required. Prices also rose in March 2026: Individual is now **$3.99 a month ($47.88 a year)**, and Families is **$5.99 a month ($71.88 a year)** for up to five people with unlimited shared vaults. In December 2026, 1Password's own site offers new customers a first-year discount (Individual at $2.99 a month and Families at $4.49 a month, billed yearly). It's not available through the app stores.
 
 **Good for:** households that want shared vaults and simple admin controls, and people happy to pay for a smoother experience.
 
@@ -71,7 +75,7 @@ There's no free plan, only a 14-day trial with no card required. Prices also ros
 
 Proton Pass comes from the company behind Proton Mail and is open source. The free plan has no limit on logins or devices and stores credit cards too, so it's a real alternative to Bitwarden Free. Its standout feature is **hide-my-email aliases**: throwaway addresses that forward to your real inbox, so shops and newsletters never see your actual email. Free accounts get 10 aliases, two vaults and can share with two people.
 
-Pass Plus costs **$35.88 a year** ($2.99 a month) and adds unlimited aliases, a built-in two-factor code generator and dark web monitoring. Pass Family costs **$59.88 a year**. If you'd also like Proton's mail, VPN and cloud storage, Proton Unlimited bundles everything for $119.88 a year.
+Pass Plus costs **$35.88 a year** ($2.99 a month) at the regular price and adds unlimited aliases, a built-in two-factor code generator and dark web monitoring. Pass Family costs **$59.88 a year** for up to six people. If you'd also like Proton's mail, VPN and cloud storage, Proton Unlimited bundles everything for $119.88 a year.
 
 **Good for:** privacy-minded people, and anyone who's tired of spam after signing up for things.
 
@@ -79,7 +83,7 @@ Pass Plus costs **$35.88 a year** ($2.99 a month) and adds unlimited aliases, a 
 
 You may not need a separate app at all.
 
-**Apple Passwords** is built into iPhone, iPad and Mac (iOS 18, iPadOS 18 and macOS Sequoia or later). It stores passwords, passkeys, Wi-Fi passwords and two-factor codes, warns you about weak, reused or leaked passwords, and lets you share selected logins with family through shared groups. On a Windows PC you can use it in Chrome or Edge through iCloud for Windows. The big gap is Android: there's no app, so it's a poor fit if you own an Android phone.
+**Apple Passwords** is built into iPhone, iPad and Mac (iOS 18, iPadOS 18 and macOS Sequoia or later). It stores passwords, passkeys, Wi-Fi passwords and two-factor codes, warns you about weak, reused or leaked passwords, and lets you share selected logins with family through shared groups. On a Windows PC you can use it in Chrome or Edge through iCloud for Windows. The big gap is Android: there's no app, so it's a poor fit if you own an Android phone. Moving the other way, from Android to iPhone? Our [Android to iPhone transfer guide](/how-to-transfer-data-from-android-to-iphone/) covers the rest of your data.
 
 **Google Password Manager** lives in Chrome and on Android. It syncs passwords and passkeys across Windows, Mac, Linux and Android, and you can protect your passkeys with a Google Password Manager PIN. It's the easiest choice if you already use Chrome everywhere, but it's tied to Chrome, so you're stuck if you prefer Safari or Firefox.
 
@@ -89,7 +93,7 @@ Both are much better than reusing passwords. Switch to a standalone app like Bit
 
 ## What about Dashlane and the others?
 
-Dashlane is a solid, easy-to-use manager, but it ended its free plan in September 2025, and its paid plans cost more than the picks above. RoboForm, NordPass and Keeper are also reputable, often with cheap first-year deals. Just check the renewal price before you buy. For most people, though, Bitwarden, 1Password or Proton Pass covers every need.
+Dashlane is a solid, easy-to-use manager, but it [ended its free plan](https://www.dashlane.com/blog/dashlane-free-ending) in September 2025, and its paid plans cost more than the picks above. RoboForm, NordPass and Keeper are also reputable, often with cheap first-year deals. Just check the renewal price before you buy. For most people, though, Bitwarden, 1Password or Proton Pass covers every need.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/woman-laptop-security-shield-key-neon.jpg" alt="A woman smiling at her laptop at night with a glowing shield and key hologram above it" loading="lazy">
@@ -126,7 +130,7 @@ For normal users, a free password manager is enough. If you need more features a
 
 Set a unique and strong password for each account, and always keep two-factor authentication turned on.
 
-**Related reading:** [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
+**Related reading:** [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/) · [How to Speed Up a Slow Windows Laptop: 10 Fixes That Work](/speed-up-slow-windows-laptop/)
 
 ## The bottom line
 
