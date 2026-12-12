@@ -7,6 +7,10 @@
 # - Topics must be ones the owner can add his own experience to (web/app developer in
 #   Mohali; phones used: Redmi Note 4, POCO, OnePlus 6T, OnePlus 9RT since Jan 2022).
 # - No Launches or news entries. Since 5 Dec 2026: 2 Global entries a week (Mon, Fri), India on Wed.
+# - OWNER'S DECISION (12 Dec 2026): affiliate sales come from buying guides, so at least 2 of the 3 weekly
+#   posts are buying guides ("best X", "what to buy", "X under ₹Y/$Y") with buy boxes for every product
+#   (Amazon; Cuelinks alt-store button where a campaign is active, see _data/alt_stores.yml). Each still
+#   needs the owner's own experience in Our take. Launch news still only updates existing posts.
 # - Entries with `status: scheduled` are already written and scheduled in _posts/: skip them.
 # If an image with the listed `image` file name exists in assets/images/, it is used as the cover.
 
@@ -28,3 +32,12 @@
   title: "Best Earbuds for Work Calls in India: What Actually Makes a Good Mic"
   slug: earbuds-for-work-calls-india
   image: earbuds-for-work-calls-india.jpg
+
+# Added 12 Dec (owner asked for more buying guides). Global Friday, buying guide. Kitek works on a laptop all day as a web/app developer: ask which mouse he uses now and since when, wired or wireless, Bluetooth or USB dongle, battery or rechargeable, any wrist pain, whether he uses it with a laptop stand or monitor, what annoyed him with cheap mice, and what he would buy a friend for $20, $50 and $100. Cover sensor/DPI basics, silent clicks, multi-device switching, ergonomic/vertical mice and Mac vs Windows; US prices from Amazon.com (Logitech, Razer, Anker, Microsoft) with store="us" buy boxes for every pick. Link /usb-c-hub-for-laptop-what-to-buy/ (if published) and /macbook-neo-vs-macbook-air-m5/.
+- date: 2026-12-18
+  audience: Global
+  category: Global
+  also_in: [Accessories, Guides]
+  title: "Best Wireless Mouse for Work and Coding (2026): What to Buy at Every Budget"
+  slug: best-wireless-mouse-for-work
+  image: best-wireless-mouse-for-work.jpg
