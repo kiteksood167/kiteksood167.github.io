@@ -3,8 +3,8 @@ title: "Upcoming Phones Launching in India in November 2026: What's Confirmed"
 seo_title: "Upcoming Phones in India, November 2026"
 description: "Phones expected in India in November 2026: Motorola Signature 27, Vivo X500 series, iQOO 16 and Xiaomi 18 Pro. What's confirmed and what's rumoured."
 date: 2026-10-31 17:58:00 +0530
-last_modified_at: 2026-12-11 19:15:00 +0530
-update_note: "Xiaomi 18 Pro launches in India on January 7, 2027, the same day as the iQOO 16; price not announced yet."
+last_modified_at: 2026-12-13 18:51:00 +0530
+update_note: "Vivo V80 FE launches in India on December 17 at 12 noon, sold on Flipkart; price not announced yet."
 image: /assets/images/upcoming-phones-launching-india-november-2026.jpg
 image_alt: "Four flagship phones in black, gold, green and purple standing on a dark stage in front of a glowing calendar"
 image_credit: "Illustration, not the actual products"
@@ -64,11 +64,19 @@ sources:
     url: "https://gadgets.beebom.com/news/motorola-signature-27-launched-india-price-sale-date-specs"
   - name: "iamabiker: Motorola Signature 27 launched in India"
     url: "https://iamabiker.com/avin/2026/motorola-signature-27-launched-in-india-with-snapdragon-8-elite-extreme-gen-6-and-200-mp-periscope-camera/"
+  - name: "Beebom: Vivo V80 FE India launch date set for December 17, key specs confirmed"
+    url: "https://gadgets.beebom.com/news/vivo-v80-fe-india-launch-date-key-specs-confirmed"
+  - name: "91mobiles: Vivo V80 FE India launch date officially revealed"
+    url: "https://www.91mobiles.com/hub/vivo-v80-fe-india-launch-date/"
+  - name: "The Tech Outlook: Vivo V80 FE India launch confirmed for December 17, Flipkart microsite live"
+    url: "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/vivo-v80-fe-india-launch-confirmed-for-december-17th-flipkart-microsite-teases-canyon-red-colour-option/"
 ---
 
 November looks like a flagship month in India. Motorola's Signature 27 was expected this month but has moved to December 9, while Vivo has confirmed November 26 for its X500 series. Two more big phones, the iQOO 16 and Xiaomi 18 Pro, are officially headed to India; the Xiaomi is now confirmed for January 7, 2027. Here's what's confirmed, what's only rumoured, and whether it's worth waiting.
 
 <!--more-->
+
+**Update, December 13:** Vivo has confirmed that the **Vivo V80 FE** launches in India on **December 17 at 12 noon**, with sales on **Flipkart**, as reported by Beebom, 91mobiles and The Tech Outlook. Confirmed details include a 6.59-inch 1.5K AMOLED screen at 120Hz, 50MP ZEISS cameras (main with OIS, ultrawide and selfie), a 7,000mAh battery with 90W charging, Android 17 with OriginOS 7, and Canyon Red, Mist Green and Space Black colours. Beebom says it uses the Dimensity 7400 Turbo chip. The price and RAM/storage options are not announced; the ₹45,000 to ₹60,000 figures you may see are estimates and tips. For reference, the regular Vivo V80 launched at ₹62,999.
 
 **Update, December 11:** The **Xiaomi 18 Pro** now has an India launch date: **January 7, 2027**, the same day as the iQOO 16. Xiaomi India announced it on X on December 10, as reported by Beebom and The Tech Outlook, and an **Amazon.in** page with a "Notify Me" button is live. The India model gets the global version's **6,000mAh** battery with **90W** wired and 50W wireless charging, the Snapdragon 8 Elite Gen 6 chip, and White, Velvet Red and Cosmic Blue colours. The India price is not announced, and Xiaomi still hasn't said anything about the 18 Pro Max for India.
 
@@ -98,6 +106,7 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 | Motorola Signature 27 | Launched December 9 (sale December 16) | Launched; Flipkart and Motorola.in | ₹1,34,999 (12GB + 256GB) / ₹1,49,999 (16GB + 512GB) |
 | Vivo X500, X500 Pro, X500 Pro Max | Launched November 26 (sale December 3) | Launched; Vivo online store | ₹1,19,999 / ₹1,49,999 / ₹1,64,999 (12GB + 256GB) |
 | iQOO 16 and iQOO 16s | January 7, 2027 (announced by iQOO India CEO on December 8) | Confirmed; Amazon.in launch pages live | Not announced; 16s hinted under ₹75,000, iQOO 16 leaks say ₹1 lakh or more |
+| Vivo V80 FE | December 17, 12 noon (confirmed by Vivo) | Confirmed; Flipkart | Not announced; estimates say ₹45,000 to ₹60,000 |
 | Xiaomi 18 Pro | January 7, 2027 (announced by Xiaomi India on December 10) | Confirmed; Amazon.in page live; launched globally on November 17 (from €1,399) | Not announced; estimates say ₹1 lakh or more |
 
 Apart from the Edge 70 Neo, the Vivo X500 series and the Signature 27, India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
