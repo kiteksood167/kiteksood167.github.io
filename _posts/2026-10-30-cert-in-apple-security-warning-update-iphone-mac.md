@@ -78,7 +78,7 @@ Attacks could be triggered by getting you to open a specially crafted web page, 
 
 If your iPhone is too old to get iOS 27.2, check whether it can install iOS 26.7.2 or 18.7.11 instead, since CERT-In lists those as fixed versions too. If your device no longer gets any updates, be careful about opening links and files from unknown senders, and consider that it may be time to upgrade.
 
-For what else the latest iPhone update brings, see our guide to [iOS 27.2 features and eligible iPhones](/ios-27-2-update-features-eligible-iphones/).
+If you do upgrade, wipe and reset the old phone first; our steps to [sell your old phone safely](/sell-old-phone-safely-india-steps/) explain how.
 
 ## Our take
 
@@ -88,7 +88,7 @@ Till now after update no big problem has come. Sometimes after update some thing
 
 In my OnePlus 9RT also, when update comes I do the update. I try that the phone stays updated, specially when security update comes. Only before doing update, I see that battery is good or the phone is on charging.
 
-**Related reading:** [iOS 27.2 Update Released: New Features and Which iPhones Get It](/ios-27-2-update-features-eligible-iphones/) · [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [Caller Name Display (CNAP) Starts in India From November 1: What Changes for You](/cnap-caller-name-display-india-november-1/)
+**Related reading:** [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [Caller Name Display (CNAP) Starts in India From November 1: What Changes for You](/cnap-caller-name-display-india-november-1/)
 
 ## The bottom line
 

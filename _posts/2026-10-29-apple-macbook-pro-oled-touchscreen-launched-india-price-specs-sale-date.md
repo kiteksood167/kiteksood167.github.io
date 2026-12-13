@@ -114,7 +114,7 @@ Now the new OLED touchscreen MacBook Pro has come, but I will not take it now it
 
 In my opinion, the M1 MacBook Pro user has no need to upgrade now. If the laptop is running fine and there is no problem in work, then you can run it more. Taking new laptop is right when you start getting problem in working on the old one.
 
-**Related reading:** [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Apple iPad mini with OLED Launched in India: Price, Specs and Sale Date](/apple-ipad-mini-oled-launched-india-price-specs-sale-date/)
+**Related reading:** [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/)
 
 ## The bottom line
 

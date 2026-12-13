@@ -105,7 +105,7 @@ I do the update as soon as it comes. I don't stop the update for many days, main
 
 Yes, while taking phone I see the updates also. How many years the phone will run and till how much time the company will give update, this is also important. We don't take phone only for today, we have to use it for some years also.
 
-**Related reading:** [OnePlus ColorOS 17 Update Rolls Out in India: Which Phones Get It and When](/oneplus-coloros-17-update-india-schedule/) · [Nothing OS 5.0 Update Rolls Out to Phone (4a) and (3a) Series: What's New](/nothing-os-5-update-phone-4a-3a-series/) · [iOS 27.2 Update Released: New Features and Which iPhones Get It](/ios-27-2-update-features-eligible-iphones/)
+**Related reading:** [OnePlus ColorOS 17 Update Rolls Out in India: Which Phones Get It and When](/oneplus-coloros-17-update-india-schedule/) · [Nothing OS 5.0 Update Rolls Out to Phone (4a) and (3a) Series: What's New](/nothing-os-5-update-phone-4a-3a-series/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/)
 
 ## The bottom line
 

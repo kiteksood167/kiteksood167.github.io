@@ -91,7 +91,7 @@ Two close alternatives:
 
 {% include buy.html name="Apple iPhone Duo" query="Apple iPhone Duo" note="From ₹2,99,900; on sale from October 23, stock limited" %}
 
-**Related reading:** [OPPO Find X10 and Find X10 Pro Max Launched in India: Price, Specs and Sale Date](/oppo-find-x10-launched-india-price-specs-sale-date/) · [iOS 27.2 Update Released: New Features and Which iPhones Get It](/ios-27-2-update-features-eligible-iphones/) · [Apple Admits iPhone Duo Inner Screen Problem: What Owners in India Should Do](/iphone-duo-inner-display-issue-replacement/)
+**Related reading:** [OPPO Find X10 and Find X10 Pro Max Launched in India: Price, Specs and Sale Date](/oppo-find-x10-launched-india-price-specs-sale-date/) · [CERT-In Warns iPhone, iPad and Mac Users: Update Now to Fix High-Risk Flaws](/cert-in-apple-security-warning-update-iphone-mac/) · [How to Check Phone Warranty Status in India: Samsung, Apple, Xiaomi and More](/check-phone-warranty-status-india/)
 
 ## The bottom line
 

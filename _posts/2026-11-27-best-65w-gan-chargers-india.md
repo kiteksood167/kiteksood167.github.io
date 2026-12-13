@@ -91,7 +91,7 @@ One time I used a cheap local charger and it was getting very hot during chargin
 
 My opinion is simple. If you have a laptop and a phone both and you travel often, a GaN charger is very useful. But if you only charge your phone and you are mostly at home, the normal phone charger is enough.
 
-**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Best Power Banks in India: How to Choose the Right One](/best-power-banks-india/)
+**Related reading:** [Fast Charging Explained: Watts, USB-C PD and the Right Charger](/fast-charging-explained/) · [Best Power Banks in India: How to Choose the Right One](/best-power-banks-india/) · [Best Laptops Under ₹50,000 in India: What You Can Actually Get](/best-laptops-under-50000-india/)
 
 ## The bottom line
 
