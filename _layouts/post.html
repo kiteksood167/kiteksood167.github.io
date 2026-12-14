@@ -40,8 +40,10 @@ layout: default
     {% include ad.html slot="top" %}
 
     <div class="prose">
-      {% assign h2parts = content | split: '<h2' %}
-      {% if h2parts.size > 4 and page.news != true and page.category != "Launches" and page.category != "Global" %}{% for part in h2parts %}{% if forloop.first %}{{ part }}{% else %}{% if forloop.index == 4 %}{% include newsletter.html uid="-mid" %}{% endif %}<h2{{ part }}{% endif %}{% endfor %}{% else %}{{ content }}{% endif %}
+      {%- comment %} Mark the "Related reading" line so its links never break across lines (QA scanners click the centre of a link's box). {% endcomment -%}
+      {% assign body = content | replace: '<p><strong>Related reading:</strong>', '<p class="related-reading"><strong>Related reading:</strong>' %}
+      {% assign h2parts = body | split: '<h2' %}
+      {% if h2parts.size > 4 and page.news != true and page.category != "Launches" and page.category != "Global" %}{% for part in h2parts %}{% if forloop.first %}{{ part }}{% else %}{% if forloop.index == 4 %}{% include newsletter.html uid="-mid" %}{% endif %}<h2{{ part }}{% endif %}{% endfor %}{% else %}{{ body }}{% endif %}
     </div>
 
     <aside class="follow-box follow-cta" aria-label="Follow GadgetGyaan">
