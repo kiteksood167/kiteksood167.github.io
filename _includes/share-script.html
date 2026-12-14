@@ -12,7 +12,12 @@
     /* Show 'More' only on phones/tablets: desktop browsers often have navigator.share but no share sheet, so the button looked dead. */
     if (native && navigator.share && window.matchMedia && matchMedia('(pointer: coarse)').matches) {
       native.hidden = false;
-      native.addEventListener('click', function () { navigator.share({ title: title, url: url }).catch(function () {}); });
+      native.addEventListener('click', function () {
+        /* If the share sheet can't open, copy the link instead, so the tap always does something. */
+        var label = native.querySelector('span');
+        function fallback() { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(function () {}); label.textContent = 'Link copied'; setTimeout(function () { label.textContent = 'More'; }, 2000); }
+        try { navigator.share({ title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') fallback(); }); } catch (e) { fallback(); }
+      });
     }
   });
 })();
