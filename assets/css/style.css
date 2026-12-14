@@ -44,7 +44,7 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 124px; } /* sticky header is ~107px: jumps and scrollIntoView land below it */
 body {
   margin: 0;
   background: var(--bg);
@@ -427,7 +427,7 @@ img.logo-mark { display: block; width: 34px; height: 34px; border-radius: 0; bac
 .translate summary:hover, .translate[open] summary { border-color: var(--ink); }
 .translate[open] { flex-basis: 100%; } /* open menu sits in the page flow: nothing can cover it and it covers nothing */
 .translate-menu { margin-top: 8px; max-width: 620px; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 2px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-.translate-menu a { display: block; min-width: 0; overflow-wrap: anywhere; scroll-margin-top: 80px; padding: 8px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .9rem; }
+.translate-menu a { display: block; min-width: 0; overflow-wrap: anywhere; padding: 8px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .9rem; }
 .translate-menu a:hover, .translate-menu a:focus-visible { background: var(--bg); color: var(--accent); }
 
 /* Post view counter */
@@ -679,4 +679,4 @@ html.qs-open { overflow: hidden; }
 .prose tr.row-link { cursor: pointer; }
 .prose a.row-jump { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
 .prose a.row-jump::after { content: " ↓"; color: var(--accent); font-weight: 600; }
-.prose h2[id], .prose h3[id], .prose .buy-box[id] { scroll-margin-top: 80px; }
+.prose h2[id], .prose h3[id], .prose .buy-box[id] { scroll-margin-top: 0; } /* offset now comes from html scroll-padding-top */
