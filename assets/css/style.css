@@ -449,7 +449,7 @@ img.logo-mark { display: block; width: 34px; height: 34px; border-radius: 0; bac
 .update-bar { background: var(--ink); color: var(--bg); font-size: .88rem; }
 .update-bar[hidden] { display: none; }
 .update-bar-inner { display: flex; align-items: center; gap: 12px; min-height: 42px; padding-top: 6px; padding-bottom: 6px; }
-.update-bar-tag { flex: none; background: #22c55e; color: #06210f; font-weight: 700; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; padding: 3px 9px; border-radius: 999px; text-decoration: none; }
+.update-bar-tag { flex: none; background: #22c55e; color: #06210f; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; padding: 3px 9px; border-radius: 999px; text-decoration: none; }
 .update-bar-items { flex: 1; min-width: 0; }
 .update-bar-items .update-bar-link { display: block; }
 .update-bar-items .update-bar-link[hidden] { display: none; }
