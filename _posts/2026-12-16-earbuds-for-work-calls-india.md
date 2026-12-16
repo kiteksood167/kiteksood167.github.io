@@ -3,7 +3,7 @@ title: "Best Earbuds for Work Calls in India: What Actually Makes a Good Mic"
 seo_title: "Best Earbuds for Work Calls in India (2026)"
 description: "Mic count, ENC vs ANC, multipoint and wired options explained, with four picks for work calls in India under ₹3,500 and current prices."
 layout: post
-date: 2026-12-16 10:15:00 +0530
+date: 2026-12-16 09:45:00 +0530
 category: Audio
 also_in: [Guides]
 tags: [earbuds for calls, work from home, ENC, multipoint, OnePlus Nord Buds 4, Realme Buds T310, OnePlus Bullets Wireless Z3, Logitech H390, india]
