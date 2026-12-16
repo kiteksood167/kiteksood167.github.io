@@ -39,3 +39,21 @@
   title: "Best Wireless Mouse for Work and Coding (2026): What to Buy at Every Budget"
   slug: best-wireless-mouse-for-work
   image: best-wireless-mouse-for-work.jpg
+
+# Added 16 Dec (morning task). Global Monday, buying guide, Smart Home/networking (no Global networking post yet). Kitek works from home as a web/app developer: ask which router and internet plan he uses, whether the ISP's free router was enough, dead zones and video-call drops, if he ever bought a mesh system or extender, wired Ethernet vs Wi-Fi for his laptop, and what he would tell a friend to buy for $50, $100 and $200. Cover Wi-Fi 6 vs 6E vs 7, mesh vs single router, ISP-rented vs own router; US prices from Amazon.com (TP-Link, ASUS, Eero, Netgear) with store="us" buy boxes for every pick. Link /usb-c-hub-for-laptop-what-to-buy/ and /best-wireless-mouse-for-work/ (if published).
+- date: 2026-12-21
+  audience: Global
+  category: Global
+  also_in: [Smart Home, Guides]
+  title: "Best Wi-Fi Router for Working From Home (2026): What to Buy at Every Budget"
+  slug: best-wifi-router-for-working-from-home
+  image: best-wifi-router-for-working-from-home.jpg
+
+# Added 16 Dec (morning task). India Wednesday, Laptops (no India-category Laptops post in the last 14 days), buying guide. Kitek is a web/app developer: ask which laptop he codes on now and why he chose it, how much RAM he really needs (VS Code, Android Studio, browsers, emulators), SSD size, Windows vs Mac vs Linux for development, battery and keyboard complaints, and what he would buy a junior developer for ₹50,000 and ₹70,000. Current Amazon.in/Flipkart prices, buy boxes for every pick. Link /best-laptops-under-50000-india/ and /speed-up-slow-windows-laptop/.
+- date: 2026-12-23
+  audience: India
+  category: Laptops
+  also_in: [Guides]
+  title: "Best Laptops for Coding and Web Development in India Under ₹70,000 (2026)"
+  slug: best-laptops-for-coding-india
+  image: best-laptops-for-coding-india.jpg
