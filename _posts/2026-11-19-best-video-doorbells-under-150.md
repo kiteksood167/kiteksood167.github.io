@@ -129,7 +129,7 @@ The subscription fee is very important to me when buying a doorbell. I would pre
 
 I would prefer a battery doorbell because there is no hassle of wires and it is easy to install.
 
-**Related reading:** [Best Robot Vacuums Under $300 in 2026](/best-robot-vacuums-under-300/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday)
+**Related reading:** [Best Robot Vacuums Under $300 in 2026](/best-robot-vacuums-under-300/) · [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday) · [Best 65 Inch TV in 2026: Top Picks for the Holidays](/best-65-inch-tv-2026/)
 
 ## The bottom line
 
