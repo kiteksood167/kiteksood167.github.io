@@ -25,7 +25,7 @@ Lava, the Indian smartphone brand, will raise the prices of its phones by **up t
 
 <!--more-->
 
-> **This has happened.** For the latest details, read: [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/).
+> **This has happened.** For the latest details, read: [Best Phones Under ₹15,000 in India (December 2026)](/best-phones-under-15000-india/).
 
 **Update, November 15:** The price revision is now in effect from today, as Lava announced. When we checked on November 15, Lava still hadn't published a model-by-model list of new prices, so check the current price of the exact model on Amazon, Flipkart or Lava's store before you buy, and compare it with similar phones from other brands.
 
@@ -71,7 +71,7 @@ Budget phones feel this the most, because memory makes up a bigger share of thei
 
 We'll update this post when Lava shares the new price list.
 
-**Related reading:** [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/) · [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [Karbonn Rebel and Rebel Pro Launched in India: Price, Specs and Sale Date](/karbonn-rebel-rebel-pro-5g-india-launch-november-2/)
+**Related reading:** [Best Phones Under ₹15,000 in India (December 2026)](/best-phones-under-15000-india/) · [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [Karbonn Rebel and Rebel Pro Launched in India: Price, Specs and Sale Date](/karbonn-rebel-rebel-pro-5g-india-launch-november-2/)
 
 ## The bottom line
 

@@ -109,7 +109,7 @@ If your budget is strictly ₹5,000, the five watches above are still the better
 
 **Health readings are estimates.** Heart rate, SpO2 and sleep data from budget watches are useful for spotting trends, not for medical decisions. None of these watches is a medical device.
 
-**The app matters.** You'll use the companion app every day, so make sure it supports your phone. If you mostly want steps, sleep and long battery, a band may be enough; see [smartwatch or fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch). Check the store listing for iPhone support before you buy; most budget watches work with both Android and iPhone, though iPhone users usually get fewer features, such as quick replies.
+**The app matters.** You'll use the companion app every day, so make sure it supports your phone. If you mostly want steps, sleep and long battery, a band may be enough; see [smartwatch or fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch). Check the store listing for iPhone support before you buy; most budget watches work with both Android and iPhone, though iPhone users usually get fewer features, such as quick replies. And if you're wondering whether a ₹20,000-plus watch is worth it, read [cheap vs expensive smartwatch: what actually matters](/cheap-vs-expensive-smartwatch-india/).
 
 > **Tip:** Smartwatch prices in India drop sharply during big sales. If the watch you want is close to its launch price, check Amazon and Flipkart again during the next sale event, as discounts of ₹500–₹1,000 are common in this segment.
 

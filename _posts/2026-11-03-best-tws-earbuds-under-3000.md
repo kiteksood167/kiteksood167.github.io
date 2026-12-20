@@ -144,7 +144,7 @@ ANC is good feature, but for me it is not necessary. If you use more outside or 
 
 My advice is that while taking earbuds, not only sound, give attention on battery and fitting in the ear also. And before taking very cheap earbuds, see their reviews for sure, so that later the money does not get wasted.
 
-**Related reading:** [Best Gift Gadgets Under ₹2,000 and ₹5,000](/best-diwali-gift-gadgets-under-5000/#gifts-under-2000) · [Neckband vs TWS Earbuds: Which Should You Buy?](/neckband-vs-tws-earbuds/)
+**Related reading:** [Best Gift Gadgets Under ₹2,000 and ₹5,000](/best-diwali-gift-gadgets-under-5000/#gifts-under-2000) · [Neckband vs TWS Earbuds: Which Should You Buy?](/neckband-vs-tws-earbuds/) · [Best Earbuds for Work Calls in India](/earbuds-for-work-calls-india/)
 
 ## The bottom line
 

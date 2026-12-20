@@ -125,7 +125,7 @@ From my experience, I would add a little more money and go up to ₹80,000 to �
 
 For me, the graphics card and RAM are the most important, because I play games, but along with that I also have to do coding and web development.
 
-**Related reading:** [Best Laptops Under ₹50,000 in India (November 2026): What You Can Actually Get](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Best Laptops Under ₹40,000 in India (December 2026): What's Still Worth Buying](/best-laptops-under-40000-india/)
+**Related reading:** [Best Laptops Under ₹50,000 in India (December 2026): What You Can Actually Get](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/) · [Best Laptops Under ₹40,000 in India (December 2026): What's Still Worth Buying](/best-laptops-under-40000-india/)
 
 ## The bottom line
 

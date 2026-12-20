@@ -75,7 +75,7 @@ For running, gym sessions and sports, TWS earbuds are usually the better pick, b
 
 Both types now use several mics and AI noise reduction for calls, so the gap is smaller than it used to be. Neckbands have one practical advantage: you can take a call with one bud in and let the other hang, without worrying about where you put it. Delivery riders, salespeople and anyone on calls all day often prefer neckbands for this reason.
 
-TWS earbuds let you do the same with one bud, but the other one has to go back in the case or your pocket.
+TWS earbuds let you do the same with one bud, but the other one has to go back in the case or your pocket. If office calls are the main reason you're buying, our guide to the [best earbuds for work calls](/earbuds-for-work-calls-india/) explains ENC, mic count and multipoint, and which models do calls well.
 
 ## Losing them (and replacing them)
 

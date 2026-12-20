@@ -172,7 +172,7 @@ If you use the tablet mostly at home or office, the Wi-Fi one is enough. If you 
 
 I think there is no need to pay extra for camera or high refresh rate. Battery, performance and a good display are more important. I have seen people buy a tablet just for a good camera, but in daily use the display and performance matter more for them.
 
-**Related reading:** [Tablet vs Laptop for Students: Which Is Better for Study?](/tablet-vs-laptop-for-students/) · [Best Laptops Under ₹50,000 in India (November 2026)](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/)
+**Related reading:** [Tablet vs Laptop for Students: Which Is Better for Study?](/tablet-vs-laptop-for-students/) · [Best Laptops Under ₹50,000 in India (December 2026)](/best-laptops-under-50000-india/) · [Laptop Buying Guide for College Students in India: What Specs You Really Need](/laptop-buying-guide-for-college-students/)
 
 ## The bottom line
 

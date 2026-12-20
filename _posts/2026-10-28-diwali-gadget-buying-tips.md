@@ -130,7 +130,7 @@ Before taking anything in sale, I check its price on other websites. I see the b
 
 My advice is that before taking anything in sale, check its price on other websites also. Don't take only by seeing discount. If anyway there is need of the thing and price is getting right, then taking is better.
 
-**Related reading:** [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/)
+**Related reading:** [Best Phones Under ₹20,000: What to Check Before You Buy](/best-phones-under-20000-india/#what-to-check) · [How to Check a New Phone Is Genuine Before You Accept the Delivery](/check-new-phone-genuine-before-accepting-delivery/) · [Best Phones Under ₹15,000 in India (December 2026)](/best-phones-under-15000-india/)
 
 ## The bottom line
 

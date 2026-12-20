@@ -107,7 +107,7 @@ Yes, if I have to suggest phone to some friend, then according to his budget and
 
 According to me, while taking budget phone, people see only camera or processor. Battery, updates and how the phone will be in daily use, this also should be seen. Taking phone only by seeing features, later it can be wrong decision.
 
-**Related reading:** [12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Work)](/make-phone-battery-last-longer/) · [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Best Phones Under ₹15,000 in India (November 2026)](/best-phones-under-15000-india/) · [Best Phones Under ₹20,000 in India (November 2026)](/best-phones-under-20000-india/)
+**Related reading:** [12 Simple Ways to Make Your Phone Battery Last Longer (That Actually Work)](/make-phone-battery-last-longer/) · [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Best Phones Under ₹15,000 in India (December 2026)](/best-phones-under-15000-india/) · [Best Phones Under ₹20,000 in India (November 2026)](/best-phones-under-20000-india/)
 
 > **Still not sure?** Try our free [Phone Finder](/phone-finder/): answer 4 quick questions and get the 3 best phones for your budget.
 
