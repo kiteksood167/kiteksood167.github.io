@@ -25,7 +25,7 @@ disqus_shortname: "thegadgetgyaan"   # Disqus comments (loads when the reader sc
 cusdis_app_id: ""                 # <-- Cusdis App ID; comments appear on posts once this is filled in
 
 # Money settings — leave empty until you are approved.
-adsense_client: ""          # <-- e.g. "ca-pub-1234567890123456" after AdSense approval
+adsense_client: "ca-pub-8817951284869816"   # AdSense account of Kitek (site review requested 22 Dec 2026)
 amazon_tag: "gadgetgyaan00-21"              # <-- Amazon.in Associates tag, e.g. "gadgetgyaan-21"
 amazon_tags_social:                       # Amazon.in tracking IDs used when the visitor came from that social site
   facebook: "gadgetgyaan-facebook-21"
