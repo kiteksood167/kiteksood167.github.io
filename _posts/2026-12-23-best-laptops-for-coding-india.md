@@ -8,6 +8,7 @@ category: Laptops
 also_in: [Guides]
 tags: [laptops for coding, programming laptop, web development, 16gb ram laptop, Acer Aspire 15, Acer Aspire Lite, Lenovo IdeaPad Slim 3, MacBook Neo, india]
 audience: India
+sidebar_topic: coding-laptops
 affiliate: true
 image: /assets/images/best-laptops-for-coding-india.jpg
 image_alt: "Code in a dark-theme editor on a laptop screen"

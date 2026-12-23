@@ -64,6 +64,17 @@ speakers:
     - name: JBL Clip 5 Portable Speaker
       query: JBL Clip 5
       store: us
+coding-laptops:
+  in:
+    guide: /best-laptops-for-coding-india/
+    title: 'Best Laptops for Coding and Web Development in India Under ₹70,000 (2026)'
+    picks:
+    - name: Acer Aspire 15 Metal Body (Core 5 120U, 16GB/512GB)
+      query: Acer Aspire 15 A15-51M Core 5 120U 16GB 512GB
+    - name: Acer Aspire Lite (Core 5 210H, 16GB/512GB)
+      query: Acer Aspire Lite AL15-52H Core 5 210H 16GB 512GB
+    - name: Lenovo IdeaPad Slim 3 (Ryzen 3 30, 16GB/512GB)
+      query: Lenovo IdeaPad Slim 3 Ryzen 3 30 16GB 512GB 82XQ01MAIN
 laptops:
   in:
     guide: /best-laptops-under-50000-india/

@@ -26,6 +26,7 @@ cusdis_app_id: ""                 # <-- Cusdis App ID; comments appear on posts 
 
 # Money settings — leave empty until you are approved.
 adsense_client: "ca-pub-8817951284869816"   # AdSense account of Kitek (site review requested 22 Dec 2026)
+ads_enabled: false          # turn on only after AdSense approval and Kitek's OK (shows the in-post ad slots)
 amazon_tag: "gadgetgyaan00-21"              # <-- Amazon.in Associates tag, e.g. "gadgetgyaan-21"
 amazon_tags_social:                       # Amazon.in tracking IDs used when the visitor came from that social site
   facebook: "gadgetgyaan-facebook-21"
