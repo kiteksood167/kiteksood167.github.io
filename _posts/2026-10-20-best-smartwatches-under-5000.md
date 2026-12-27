@@ -7,14 +7,18 @@ image_alt: "Four budget smartwatches, two square and two round, with colourful s
 category: Wearables
 tags: [smartwatch, budget smartwatch, buying guide, Redmi, realme, CMF]
 affiliate: true
-last_modified_at: 2026-12-07 09:30:00 +0530
-update_note: "December price check: realme Watch 5 is down to ₹3,999 on Flipkart; realme Watch S5 now about ₹7,300."
+last_modified_at: 2026-12-27 08:56:00 +0530
+update_note: "Late-December prices: realme Watch 5 back at ₹4,499; Redmi Watch 6 Lite launches in India on 5 January."
 sources:
-  - name: "Prices: Amazon.in, Flipkart and Croma listings, early December 2026"
+  - name: "Prices: Amazon.in, Flipkart and Myntra listings via Smartprix, 25-26 December 2026"
   - name: "PriceBefore: realme Watch 5 Flipkart price history"
     url: "https://www.pricebefore.com/realme-watch-5-1-97-amoled-p868697.html"
   - name: "Smartprix: realme Watch S5 price in India"
     url: "https://www.smartprix.com/smartwatches/realme-watch-s5-ppd1ags9rkft"
+  - name: "Smartprix: Redmi Watch Move price in India"
+    url: "https://www.smartprix.com/smartwatches/redmi-watch-move-ppd1c35zwif9"
+  - name: "91mobiles: Redmi Watch 6 Lite to launch in India on January 5"
+    url: "https://www.91mobiles.com/hub/redmi-watch-6-lite-launch-india-january-5/"
   - name: "Smartprix: Redmi Watch 5 Lite price in India"
     url: "https://www.smartprix.com/smartwatches/redmi-watch-5-lite-smartwatch-ppd1bpk6h5tt"
   - name: "Smartprix: CMF Watch Pro 2 price in India"
@@ -31,19 +35,19 @@ Under ₹5,000 you can now get an AMOLED screen, Bluetooth calling and a week or
 
 ## Quick comparison
 
-| Watch | Price (Dec 2026) | Display | Battery (claimed) | Built-in GPS | Water rating |
+| Watch | Price (late Dec 2026) | Display | Battery (claimed) | Built-in GPS | Water rating |
 |---|---|---|---|---|---|
-| Redmi Watch Move | around ₹2,000 | 1.85" AMOLED, 600 nits | Up to 14 days | No | IP68 |
+| Redmi Watch Move | around ₹2,300–₹2,500 | 1.85" AMOLED, 600 nits | Up to 14 days | No | IP68 |
 | realme Watch S2 | around ₹3,300 | 1.43" AMOLED (round), 600 nits | Up to 20 days (14 typical) | No | IP68 |
-| realme Watch 5 | ₹3,999 (Flipkart) | 1.97" AMOLED, 600 nits | Up to 16 days (20 in light mode) | Yes, 5-system | IP68 |
-| Redmi Watch 5 Lite | around ₹3,700 | 1.96" AMOLED, 600 nits | Up to 18 days | Yes, 5-system | 5ATM |
-| CMF Watch Pro 2 | around ₹4,200 | 1.32" AMOLED (round), 620 nits | Up to 11 days | Yes | IP68 |
+| realme Watch 5 | ₹4,499 (Flipkart) | 1.97" AMOLED, 600 nits | Up to 16 days (20 in light mode) | Yes, 5-system | IP68 |
+| Redmi Watch 5 Lite | around ₹4,000 | 1.96" AMOLED, 600 nits | Up to 18 days | Yes, 5-system | 5ATM |
+| CMF Watch Pro 2 | around ₹4,800–₹5,000 | 1.32" AMOLED (round), 620 nits | Up to 11 days | Yes | IP68 |
 
-Prices are the lowest listed on major Indian stores in early December 2026 and move often during sales, so check before you buy. Battery figures are the brands' own claims, and real-world numbers drop if you use always-on display, calling or GPS a lot.
+Prices are the lowest listed on major Indian stores on 25–26 December 2026. Some listings show out of stock as newer models arrive, and prices move often during sales, so check before you buy. Battery figures are the brands' own claims, and real-world numbers drop if you use always-on display, calling or GPS a lot.
 
-## 1. Redmi Watch Move: best under ₹2,500
+## 1. Redmi Watch Move: best for a tight budget
 
-The Redmi Watch Move launched in April 2025 at ₹1,999, and that is still roughly what it costs on Flipkart and Croma (Amazon lists it a little higher, around ₹2,200). For that money you get a 1.85-inch AMOLED screen with up to 600 nits of brightness and an always-on mode, Bluetooth calling, and a claimed battery life of up to 14 days.
+The Redmi Watch Move launched in April 2025 at ₹1,999, but in late December 2026 it costs around ₹2,300 on Amazon and ₹2,499 on Flipkart. For that money you get a 1.85-inch AMOLED screen with up to 600 nits of brightness and an always-on mode, Bluetooth calling, and a claimed battery life of up to 14 days.
 
 It uses Xiaomi's Mi Fitness app for heart rate, SpO2 and sleep tracking, and it's rated IP68 for dust and water. The main thing missing is built-in GPS, so if you run outdoors and want an accurate route map, your phone has to come along.
 
@@ -61,7 +65,7 @@ realme claims up to 20 days of battery, or about 14 days in standard use. It has
 
 The Redmi Watch 5 Lite gets the most right for the money. It has a big 1.96-inch AMOLED display at up to 600 nits, Bluetooth calling with dual-mic noise reduction, and a claimed battery life of up to 18 days in typical use (12 days with heavy use).
 
-The big upgrade over cheaper watches is **built-in GPS** that works with five satellite systems, so you can track runs, walks and rides without carrying your phone. It also has 5ATM water resistance (good for swimming), over 160 sports modes, Alexa built in, and works with both Android and iPhone. It launched at ₹3,999 and now sells for around ₹3,700, with Smartprix showing the lowest price on Amazon.
+The big upgrade over cheaper watches is **built-in GPS** that works with five satellite systems, so you can track runs, walks and rides without carrying your phone. It also has 5ATM water resistance (good for swimming), over 160 sports modes, Alexa built in, and works with both Android and iPhone. It launched at ₹3,999 and that is roughly its price again in late December 2026. Stock is patchy at some stores, and its successor, the Redmi Watch 6 Lite, launches in India on 5 January (see below), so wait a week if you are not in a hurry.
 
 **Best for:** most people. It's the safest all-round pick in this budget, especially if you walk, run or cycle outdoors.
 
@@ -69,7 +73,7 @@ The big upgrade over cheaper watches is **built-in GPS** that works with five sa
 
 ## 4. realme Watch 5: biggest screen with GPS
 
-The realme Watch 5 is the newest watch here. It launched in India in December 2025 at ₹4,499, and on 7 December 2026 Flipkart listed it at ₹3,999, its lowest price in the last ten months on PriceBefore's tracker. It has the largest screen in this list, a 1.97-inch AMOLED at up to 600 nits, and **built-in GPS** that works with five satellite systems.
+The realme Watch 5 is the newest watch here. It launched in India in December 2025 at ₹4,499, which is what Flipkart charges again in late December 2026. It briefly dropped to ₹3,999 on 22 December, its lowest price in nearly a year on PriceBefore's tracker, so watch for that price to come back. It has the largest screen in this list, a 1.97-inch AMOLED at up to 600 nits, and **built-in GPS** that works with five satellite systems.
 
 realme claims up to 16 days of battery in normal use and up to 20 days in a lighter mode. It also has Bluetooth calling, NFC and IP68 dust and water resistance. Its rating is IP68 rather than 5ATM, so the Redmi Watch 5 Lite is the safer choice if you want to swim with your watch.
 
@@ -79,17 +83,19 @@ realme claims up to 16 days of battery in normal use and up to 20 days in a ligh
 
 Nothing's sub-brand CMF makes one of the better-looking budget watches. The Watch Pro 2 has a round 1.32-inch AMOLED screen at 466 x 466 resolution and up to 620 nits, with always-on display support. It includes built-in GPS, Bluetooth calling, IP68 protection and up to 11 days of claimed battery life.
 
-It's currently around ₹4,200, with Croma listing the lowest price, so it's still the most expensive watch here. You pay a bit extra for the design and the CMF Watch app, which is cleaner than many budget apps. The screen is smaller than the Redmi Watch 5 Lite's, which matters if you read a lot of messages on your wrist.
+It's now around ₹4,800 on Amazon and ₹4,999 on Flipkart and Myntra, right at the top of this budget and the most expensive watch here. You pay a bit extra for the design and the CMF Watch app, which is cleaner than many budget apps. The screen is smaller than the Redmi Watch 5 Lite's, which matters if you read a lot of messages on your wrist.
 
 **Best for:** people who want a stylish round watch that can also track outdoor workouts accurately.
 
 {% include buy.html name="CMF Watch Pro 2" query="CMF Watch Pro 2 smartwatch" note="Round AMOLED design with built-in GPS" %}
 
-## Newer watches if you can spend a little more
+## Newer watches worth knowing about
 
-Two newer watches with built-in GPS sit just above this budget and are worth knowing about:
+**Update, December 27:** Xiaomi has confirmed that the **Redmi Watch 6 Lite** launches in India on 5 January 2027. The global model has a 1.96-inch AMOLED screen rated up to 1,500 nits, built-in GPS, Bluetooth calling and 5ATM water resistance. Indian price and specs are not out yet; if it lands near ₹4,000, it will replace the Watch 5 Lite as the pick to buy.
 
-- **realme Watch S5 (around ₹7,300 now, launched at ₹7,999):** launched in India in June 2026 with a round 1.43-inch AMOLED screen, built-in GPS, 5ATM water resistance and up to 20 days of claimed battery. It's a good step up from the realme Watch S2 if you want GPS in a round watch.
+Two newer watches with built-in GPS sit just above this budget:
+
+- **realme Watch S5 (launched at ₹7,999):** launched in India in June 2026 with a round 1.43-inch AMOLED screen, built-in GPS, 5ATM water resistance and up to 20 days of claimed battery. It's a good step up from the realme Watch S2 if you want GPS in a round watch.
 - **CMF Watch 3 Pro (₹7,999 list price):** the successor to the Watch Pro 2, launched in May 2026 with dual-band GPS, an AI running coach and up to 13 days of claimed battery. It launched at an introductory ₹6,999.
 
 If your budget is strictly ₹5,000, the five watches above are still the better buys.
@@ -109,7 +115,7 @@ If your budget is strictly ₹5,000, the five watches above are still the better
 
 **Health readings are estimates.** Heart rate, SpO2 and sleep data from budget watches are useful for spotting trends, not for medical decisions. None of these watches is a medical device.
 
-**The app matters.** You'll use the companion app every day, so make sure it supports your phone. If you mostly want steps, sleep and long battery, a band may be enough; see [smartwatch or fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch). Check the store listing for iPhone support before you buy; most budget watches work with both Android and iPhone, though iPhone users usually get fewer features, such as quick replies. And if you're wondering whether a ₹20,000-plus watch is worth it, read [cheap vs expensive smartwatch: what actually matters](/cheap-vs-expensive-smartwatch-india/).
+**The app matters.** You'll use the companion app every day, so make sure it supports your phone. If you mostly want steps, sleep and long battery, a band may be enough; see [smartwatch or fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch). Check the store listing for iPhone support before you buy; most budget watches work with both Android and iPhone, though iPhone users usually get fewer features, such as quick replies. If you use an iPhone and can spend more, see [Apple Watch SE vs Samsung Galaxy Watch](/apple-watch-se-vs-samsung-galaxy-watch/). And if you're wondering whether a ₹20,000-plus watch is worth it, read [cheap vs expensive smartwatch: what actually matters](/cheap-vs-expensive-smartwatch-india/).
 
 > **Tip:** Smartwatch prices in India drop sharply during big sales. If the watch you want is close to its launch price, check Amazon and Flipkart again during the next sale event, as discounts of ₹500–₹1,000 are common in this segment.
 
@@ -120,13 +126,13 @@ If your budget is strictly ₹5,000, the five watches above are still the better
   <figcaption>Illustration</figcaption>
 </figure>
 
-- **Tightest budget:** Redmi Watch Move at around ₹2,000 covers the basics well.
+- **Tightest budget:** Redmi Watch Move at around ₹2,300 covers the basics well.
 - **Classic look and long battery:** realme Watch S2 at around ₹3,300.
-- **Best all-rounder:** Redmi Watch 5 Lite at around ₹3,700, thanks to its large screen, built-in GPS and 5ATM rating.
-- **Biggest screen with GPS:** realme Watch 5 at around ₹4,000.
-- **Style plus GPS:** CMF Watch Pro 2 at around ₹4,200.
+- **Best all-rounder:** Redmi Watch 5 Lite at around ₹4,000, thanks to its large screen, built-in GPS and 5ATM rating.
+- **Biggest screen with GPS:** realme Watch 5 at ₹4,499.
+- **Style plus GPS:** CMF Watch Pro 2 at around ₹4,800.
 
-{% include buy.html name="Redmi Watch Move" query="Redmi Watch Move" note="Best under ₹2,500: AMOLED and Bluetooth calling" %}
+{% include buy.html name="Redmi Watch Move" query="Redmi Watch Move" note="Tight budget: AMOLED and Bluetooth calling" %}
 
 ## Our take
 
@@ -140,4 +146,4 @@ My advice is that before taking watch, see its reviews for sure. Don't take it o
 
 ## The bottom line
 
-For most buyers, the **Redmi Watch 5 Lite** is the best smartwatch under ₹5,000 right now: a large AMOLED screen, built-in GPS, calling and long battery at well under the limit. If you only need notifications and calls, the **Redmi Watch Move** does the job for about half the price. Choose the **realme Watch 5** for the biggest screen with GPS, the **realme Watch S2** for a round, classic look, or the **CMF Watch Pro 2** if design matters and you still want GPS. Not sure whether you need a smartwatch at all? Read our guide on choosing between a [smartwatch and a fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch).
+For most buyers, the **Redmi Watch 5 Lite** is the best smartwatch under ₹5,000 right now: a large AMOLED screen, built-in GPS, calling and long battery for about ₹4,000 (or wait for the Redmi Watch 6 Lite on 5 January). If you only need notifications and calls, the **Redmi Watch Move** does the job for about half the price. Choose the **realme Watch 5** for the biggest screen with GPS, the **realme Watch S2** for a round, classic look, or the **CMF Watch Pro 2** if design matters and you still want GPS. Not sure whether you need a smartwatch at all? Read our guide on choosing between a [smartwatch and a fitness band](/best-fitness-bands-under-3000/#band-or-smartwatch).
