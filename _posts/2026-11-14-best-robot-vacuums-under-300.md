@@ -127,7 +127,7 @@ In my view, a self-emptying dock is better because we don't have to empty the du
 
 With a $300 budget, I would give the most importance to mapping, so that the robot can clean the whole house efficiently and doesn't miss any area. The suction should also be good.
 
-**Related reading:** [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday) · [Best 65 Inch TV in 2026: Top Picks for the Holidays](/best-65-inch-tv-2026/) · [Best Video Doorbells Under $150 in 2026](/best-video-doorbells-under-150/)
+**Related reading:** [Gadget Buying Tips for Online Sales: How to Get the Real Best Deal](/diwali-gadget-buying-tips/#black-friday) · [Best 65 Inch TV in 2026: Top Picks and Prices](/best-65-inch-tv-2026/) · [Best Video Doorbells Under $150 in 2026](/best-video-doorbells-under-150/)
 
 ## The bottom line
 

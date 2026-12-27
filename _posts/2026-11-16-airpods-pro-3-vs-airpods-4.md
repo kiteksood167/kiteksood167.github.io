@@ -1,10 +1,10 @@
 ---
-title: "AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Holiday Season"
+title: "AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which Should You Buy?"
 seo_title: "AirPods Pro 3 vs AirPods 4 vs AirPods 5"
-description: "AirPods Pro 3 vs AirPods 4 and the new AirPods 5: noise cancellation, fit, battery and holiday prices compared, so you buy the right pair."
+description: "AirPods Pro 3 vs AirPods 4 and the new AirPods 5: noise cancellation, fit, battery and current prices compared, so you buy the right pair."
 date: 2026-11-16 08:46:00 +0530
-last_modified_at: 2026-12-05 14:25:00 +0530
-update_note: "December prices: AirPods 5 dropped to $99, AirPods Pro 3 around $199."
+last_modified_at: 2026-12-27 10:30:00 +0530
+update_note: "Late December prices: AirPods Pro 3 around $199 and AirPods 5 around $99.99 on Amazon."
 image: /assets/images/airpods-pro-3-vs-airpods-4.jpg
 image_alt: "Two pairs of white wireless earbuds with open charging cases on a dark desk, one pair with silicone ear tips and one without"
 image_credit: "Illustration, not the actual products"
@@ -25,6 +25,10 @@ sources:
     url: "https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/"
   - name: "Macworld: Best AirPods Black Friday deals 2026"
     url: "https://www.macworld.com/article/1377158/best-airpods-black-friday-deals-2026.html"
+  - name: "9to5Mac: Christmas Apple deals on AirPods, MacBook Air and more (Dec 19, 2026)"
+    url: "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/"
+  - name: "AppleInsider: Year-end AirPods deals drive prices down to $99 (Dec 26, 2026)"
+    url: "https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99"
 ---
 
 If you searched "AirPods Pro 3 vs AirPods 4," there's one big change you need to know first: Apple replaced AirPods 4 with AirPods 5 in September 2026, and the new model includes noise cancellation at the old entry-level price. So the real choice this holiday season is between AirPods Pro 3 and AirPods 5, with AirPods 4 worth buying only as a true clearance deal.
@@ -109,17 +113,17 @@ All three cases charge over USB-C, and a five-minute top-up gives roughly an hou
 
 ## Holiday prices: what's a good deal?
 
-Here's what prices looked like in early December 2026, after Black Friday:
+Here's what prices looked like in December 2026, after Black Friday:
 
-- **AirPods Pro 3:** around $199 on Amazon (early December 2026), $50 below the $249 list price. Around Black Friday they briefly dropped as low as $149. Anything at or under $199 is a solid deal; $149 to $179 would be excellent.
-- **AirPods 5:** the base model dropped to $99 at Amazon, Best Buy and Target on December 4, 2026, its first real discount ($30 off $129). The version with the wireless charging case was still $149. At $99, AirPods 5 are a very easy pick.
+- **AirPods Pro 3:** around $199 on Amazon (late December 2026), $50 below the $249 list price. Around Black Friday and again before Christmas (9to5Mac, December 19) they briefly dropped to $149. Anything at or under $199 is a solid deal; $149 to $179 would be excellent.
+- **AirPods 5:** the base model dropped to $99 at Amazon, Best Buy and Target on December 4, 2026, its first real discount ($30 off $129). Before Christmas, Amazon briefly had the base model at $89 and the wireless charging case version at $104 (9to5Mac, December 19); on December 26 the base model was back at $99.99 (AppleInsider). At around $99, AirPods 5 are a very easy pick.
 - **AirPods 4 with ANC:** only worth it well below AirPods 5's price.
 
 Watch out for listings that just say "AirPods 4" without "Active Noise Cancellation," and for old AirPods Pro 2 deals made to look like Pro 3. Our guide to [spotting a real Black Friday discount](/diwali-gadget-buying-tips/#black-friday) explains how to check price history before you buy.
 
-{% include buy.html name="Apple AirPods Pro 3" query="Apple AirPods Pro 3" note="Around $199 (early Dec 2026); best ANC, fit and battery" store="us" %}
+{% include buy.html name="Apple AirPods Pro 3" query="Apple AirPods Pro 3" note="Around $199 (late Dec 2026); best ANC, fit and battery" store="us" %}
 
-{% include buy.html name="Apple AirPods 5" query="Apple AirPods 5" note="Hit $99 (from $129) in early Dec 2026" store="us" %}
+{% include buy.html name="Apple AirPods 5" query="Apple AirPods 5" note="Around $99.99 (from $129) in late Dec 2026" store="us" %}
 
 ## Which one should you buy?
 

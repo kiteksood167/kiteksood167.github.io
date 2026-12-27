@@ -1,6 +1,6 @@
 ---
-title: "Best Gaming Laptops Under ₹70,000 in India (November 2026): What's Left"
-seo_title: "Gaming Laptops Under ₹70,000 in India (Nov 2026)"
+title: "Best Gaming Laptops Under ₹70,000 in India (2026): What's Left"
+seo_title: "Gaming Laptops Under ₹70,000 in India (2026)"
 description: "Gaming laptops under ₹70,000 are rare after 2026's price hikes. The RTX 3050 models still near that price, what to check, and when to stretch your budget."
 date: 2026-11-18 08:55:00 +0530
 last_modified_at: 2026-12-06 09:05:00 +0530

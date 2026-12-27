@@ -107,7 +107,7 @@ If you take a lot of calls, this is the deciding factor. RTINGS says the Sony ha
 
 If you can spend a little more, Anker's **Soundcore Space One Pro** adds a more premium design and longer battery life.
 
-**Related reading:** [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which to Buy This Holiday Season](/airpods-pro-3-vs-airpods-4/)
+**Related reading:** [Best Noise Cancelling Headphones Under $100 in 2026](/best-noise-cancelling-headphones-under-100/) · [Best Workout Earbuds Under $50 in 2026: Sweatproof Picks That Stay Put](/best-workout-earbuds-under-50/) · [AirPods Pro 3 vs AirPods 4 (and AirPods 5): Which Should You Buy?](/airpods-pro-3-vs-airpods-4/)
 
 ## The bottom line
 

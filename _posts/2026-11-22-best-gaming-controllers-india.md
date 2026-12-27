@@ -124,7 +124,7 @@ First I will see the price, and that it works on both phone and PC or not. Along
 
 If you are buying in ₹2,000–2,500, first check the reviews. Take one that is comfortable to hold and doesn't get spoiled quickly.
 
-**Related reading:** [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Best Gaming Phones Under ₹30,000 in India (November 2026)](/best-gaming-phones-under-30000/) · [Best Gaming Laptops Under ₹70,000 in India (November 2026): What's Left](/best-gaming-laptops-under-70000/)
+**Related reading:** [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Best Gaming Phones Under ₹30,000 in India](/best-gaming-phones-under-30000/) · [Best Gaming Laptops Under ₹70,000 in India (2026): What's Left](/best-gaming-laptops-under-70000/)
 
 ## The bottom line
 

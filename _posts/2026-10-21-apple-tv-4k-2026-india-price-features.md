@@ -1,7 +1,7 @@
 ---
 title: "New Apple TV 4K (2026) Launched in India at ₹39,900: What's New and Is It Worth It?"
 seo_title: "Apple TV 4K (2026) India Price ₹39,900: What's New"
-description: "The new Apple TV 4K costs ₹39,900 in India and goes on sale November 13. Here's what the A19 chip, Siri AI and new remote bring, and who should buy it."
+description: "The new Apple TV 4K costs ₹39,900 in India and has been in stores since November 13. What the A19 chip, Siri AI and new remote bring, and who should buy it."
 date: 2026-10-21 11:36:00 +0530
 last_modified_at: 2026-11-26 13:12:00 +0530
 image: /assets/images/apple-tv-4k-2026-india-price-features.jpg

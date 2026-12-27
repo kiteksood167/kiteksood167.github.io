@@ -3,8 +3,8 @@ title: "Best Tablets Under $300 in 2026: iPad, Galaxy Tab and Budget Picks"
 seo_title: "Best Tablets Under $300 in 2026"
 description: "The best tablets under $300 right now, from the A16 iPad on sale to Samsung's Galaxy Tab A11+ and a $75 Fire tablet, with prices and who each suits."
 date: 2026-10-28 20:38:00 +0530
-last_modified_at: 2026-12-05 15:45:00 +0530
-update_note: "December: the A16 iPad is $379 to $399 on sale, still above $300; seasonal lines updated."
+last_modified_at: 2026-12-27 10:30:00 +0530
+update_note: "Late December: the A16 iPad is $399 on Amazon, and the Galaxy Tab A11+ has sold for $200."
 image: /assets/images/best-tablets-under-300.jpg
 image_alt: "Four tablets of different sizes with colourful screens lined up on a wooden desk next to a stylus and a blank price tag"
 image_credit: "Illustration, not the actual products"
@@ -18,6 +18,10 @@ sources:
   - name: "MacRumors: 12th-generation iPad"
     url: "https://macrumors.com/2026/07/22/12th-generation-ipad-rumor-recap"
   - name: "TechRadar (Amazon Fire tablet coverage)"
+  - name: "MacPrices: Amazon takes $50 off 11-inch iPad (A16), starting at $399 (Dec 3, 2026)"
+    url: "https://www.macprices.net/2026/12/03/amazon-takes-50-off-11-inch-ipad-a16-prices-for-the-holidays-starting-at-399/"
+  - name: "Kotaku: Samsung Galaxy Tab A11+ deal on Amazon (Dec 16, 2026)"
+    url: "https://kotaku.com/samsung-galaxy-tab-a11-undercuts-the-entry-level-ipad-and-costs-just-10-more-than-buying-used-2001009352"
 ---
 <!-- Owner (12 Dec 2026): has not used tablets, so no Our take for this post. Do not ask him again or write one; keep it a sourced guide and keep prices fresh. -->
 
@@ -40,7 +44,7 @@ Prices move a lot in December, so check the current price before you buy.
 
 ## 1. Apple iPad (A16): best overall
 
-The 11th-generation iPad launched in March 2025 at $349 for 128GB, and Amazon dropped it to $299 in May this year, according to MacRumors. **Update:** Apple raised its list price to **$449** on June 25, according to 9to5Mac, so it now only fits this budget if a big deal brings it close to $300; if one does, nothing else here comes close. Around Black Friday and in early December 2026 Amazon had it at $379 to $399, so it's still about $80 over budget. The A16 chip handles games, video editing and split-screen apps easily, and the 11-inch screen is sharp and bright.
+The 11th-generation iPad launched in March 2025 at $349 for 128GB, and Amazon dropped it to $299 in May this year, according to MacRumors. **Update:** Apple raised its list price to **$449** on June 25, according to 9to5Mac, so it now only fits this budget if a big deal brings it close to $300; if one does, nothing else here comes close. Around Black Friday and through December 2026 Amazon had it at $379 to $399 ($399, or $50 off, in December according to MacPrices), so it's still about $100 over budget. The A16 chip handles games, video editing and split-screen apps easily, and the 11-inch screen is sharp and bright.
 
 You also get Touch ID, USB-C, a 12MP front camera in landscape position for video calls, and support for the Apple Pencil (USB-C) and Magic Keyboard Folio. iPads also get software updates for many years, so this one should stay useful for a long time.
 
@@ -52,7 +56,7 @@ The downsides are small but real. It doesn't support Apple Intelligence, the scr
 
 ## 2. Samsung Galaxy Tab A11+: best Android tablet
 
-Samsung's newest budget tablet went on sale in the US in January at $249.99. It's a big step up from older Galaxy Tab A models, thanks to the MediaTek Dimensity 7300 chip, which Android Authority found smooth for everyday use and light gaming.
+Samsung's newest budget tablet went on sale in the US in January at $249.99. In mid-December 2026, Kotaku spotted it at $200 on Amazon. It's a big step up from older Galaxy Tab A models, thanks to the MediaTek Dimensity 7300 chip, which Android Authority found smooth for everyday use and light gaming.
 
 It has an 11-inch 90Hz screen, quad speakers, a headphone jack, a microSD slot and a 7,040mAh battery with 25W charging. The biggest selling point is support: Samsung promises up to seven years of software and security updates, which is rare at this price.
 

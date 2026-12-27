@@ -97,7 +97,7 @@ If you'd rather have one powerful router with fast wired ports everywhere, the *
 
 Put the router (or the main mesh unit) high up and in the open, near the middle of the home, not in a cabinet, on the floor or behind the TV. Keep it away from thick walls and the microwave. Restart it once in a while and keep its firmware updated; most new routers do this automatically.
 
-**Related reading:** [USB-C Hub for Your Laptop: What to Buy and What to Skip](/usb-c-hub-for-laptop-what-to-buy/) · [Best Wireless Mouse for Work and Coding](/best-wireless-mouse-for-work/)
+**Related reading:** [USB-C Hub for Your Laptop: What to Buy and What to Skip](/usb-c-hub-for-laptop-what-to-buy/) · [Best Wireless Mouse for Work and Coding](/best-wireless-mouse-for-work/) · [Best Monitor for Coding and Working From Home](/best-monitor-for-coding-work-from-home/)
 
 ## Our take
 

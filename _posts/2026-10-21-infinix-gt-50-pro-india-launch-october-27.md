@@ -107,7 +107,7 @@ While taking a gaming phone I will see processor, cooling and battery first. Pho
 
 In my opinion, taking a separate gaming phone is not needed for everyone. If game is running well in normal phone and there is no problem, then there is no need to take separate gaming phone. Gaming phone is right to take when you play a lot of games and normal phone is not doing the work.
 
-**Related reading:** [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Red Magic 12 Pro+ Launched: 185Hz Screen, Liquid Cooling, Price and Specs](/red-magic-12-pro-plus-launched-price-specs/) · [Best Gaming Phones Under ₹30,000 in India (November 2026)](/best-gaming-phones-under-30000/)
+**Related reading:** [How to Improve Gaming Performance on Your Android Phone](/improve-gaming-performance-android-phone/) · [Red Magic 12 Pro+ Launched: 185Hz Screen, Liquid Cooling, Price and Specs](/red-magic-12-pro-plus-launched-price-specs/) · [Best Gaming Phones Under ₹30,000 in India](/best-gaming-phones-under-30000/)
 
 ## The bottom line
 

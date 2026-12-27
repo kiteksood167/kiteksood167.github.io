@@ -100,7 +100,7 @@ If your hand feels tired or your wrist aches after long days, a vertical mouse k
 
 All the Logitech mice here work with both macOS and Windows, and the Logi Options+ app lets you set what the extra buttons do on either system. On a MacBook with only USB-C ports, a Bluetooth mouse or one with a Logi Bolt receiver plugged into a USB-C hub avoids using up a port. Apple's own Magic Mouse is slim and works well with gestures, but many people find it less comfortable than a full-size mouse for long coding sessions.
 
-**Related reading:** [USB-C Hub for Your Laptop: What to Buy and What to Skip](/usb-c-hub-for-laptop-what-to-buy/) · [MacBook Neo vs MacBook Air M5](/macbook-neo-vs-macbook-air-m5/)
+**Related reading:** [USB-C Hub for Your Laptop: What to Buy and What to Skip](/usb-c-hub-for-laptop-what-to-buy/) · [Best Monitor for Coding and Working From Home](/best-monitor-for-coding-work-from-home/) · [Best Wi-Fi Router for Working From Home](/best-wifi-router-for-working-from-home/)
 
 ## Our take
 

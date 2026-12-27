@@ -124,7 +124,7 @@ I try not to play games while charging. And if the phone is getting too hot, I t
 
 If someone plays games casually, I will just say that before playing, close the extra apps and keep the phone a little free.
 
-**Related reading:** [Best Gaming Controllers for Phone and PC in India (2026)](/best-gaming-controllers-india/) · [Best Gaming Phones Under ₹30,000 in India (November 2026)](/best-gaming-phones-under-30000/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/)
+**Related reading:** [Best Gaming Controllers for Phone and PC in India (2026)](/best-gaming-controllers-india/) · [Best Gaming Phones Under ₹30,000 in India](/best-gaming-phones-under-30000/) · [Phone Overheating? 10 Simple Fixes That Actually Work](/phone-overheating-fixes/)
 
 ## The bottom line
 

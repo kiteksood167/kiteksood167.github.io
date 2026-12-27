@@ -1,6 +1,6 @@
 ---
 title: "Best Tablets for Students in India Under ₹20,000"
-description: "The best student tablets under ₹20,000 in November 2026: Redmi Pad 2, Lenovo Idea Tab, OnePlus Pad Lite and OPPO Pad SE, with prices and who each suits."
+description: "The best student tablets under ₹20,000 in India: Redmi Pad 2, Lenovo Idea Tab, OnePlus Pad Lite and OPPO Pad SE, with prices and who each suits."
 date: 2026-11-09 08:49:00 +0530
 last_modified_at: 2026-12-10 19:05:00 +0530
 update_note: "OnePlus Pad Go 2r (₹36,999, stylus in the box) and Pad Go 2r Lite (₹29,999) launched; sale from December 16."
