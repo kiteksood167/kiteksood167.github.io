@@ -3,8 +3,8 @@ title: "Upcoming Phones Launching in India in November 2026: What's Confirmed"
 seo_title: "Upcoming Phones in India, November 2026"
 description: "Phones expected in India in November 2026: Motorola Signature 27, Vivo X500 series, iQOO 16 and Xiaomi 18 Pro. What's confirmed and what's rumoured."
 date: 2026-10-31 17:58:00 +0530
-last_modified_at: 2026-12-24 18:50:00 +0530
-update_note: "Nothing has confirmed the Phone (4c) launches in India on December 28. Price and specs not announced yet."
+last_modified_at: 2026-12-28 18:50:00 +0530
+update_note: "Nothing Phone (4c) launched in India at ₹23,999 (4GB + 128GB); first sale on January 8 on Flipkart."
 image: /assets/images/upcoming-phones-launching-india-november-2026.jpg
 image_alt: "Four flagship phones in black, gold, green and purple standing on a dark stage in front of a glowing calendar"
 image_credit: "Illustration, not the actual products"
@@ -12,6 +12,12 @@ category: Launches
 also_in: [Phones]
 tags: [upcoming phones, nothing phone 4c, motorola signature 27, motorola edge 70 neo, vivo x500, iqoo 16, xiaomi 18 pro, flagship phones, launch]
 sources:
+  - name: "Beebom: Nothing Phone 4c launched in India, key specs, price and availability"
+    url: "https://gadgets.beebom.com/news/nothing-phone-4c-launched-in-india-key-specs-price-availability"
+  - name: "Gizbot: Nothing Phone (4c) launched in India at Rs 23,999"
+    url: "https://www.gizbot.com/mobile/news/nothing-phone-4c-launched-in-india-at-rs-23-999-check-price-specs-and-all-details-130709.html"
+  - name: "TelecomTalk: Nothing Phone 4C goes official in India, sale date announced"
+    url: "https://telecomtalk.info/nothing-phone4c-goes-official-india-sale-date/1015661/"
   - name: "Beebom: Nothing Phone 4c launch date in India confirmed"
     url: "https://gadgets.beebom.com/news/nothing-phone-4c-launch-date-in-india-confirmed"
   - name: "Smartprix: Nothing Phone (4c) officially teased, launching in India on December 28"
@@ -86,6 +92,8 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 
 <!--more-->
 
+**Update, December 28:** The **Nothing Phone (4c)** launched in India today in one version, **4GB + 128GB at ₹23,999**, in black, white and blue, as reported by Beebom, Gizbot and TelecomTalk. The first sale is on **January 8, 2027** (12 noon per TelecomTalk) on **Flipkart**; Gizbot also lists Croma, Reliance Digital and Vijay Sales. Gizbot reports a **₹2,000 bank card offer** that brings it to ₹21,999. Confirmed specs are modest for the price: a Dimensity 6300 chip, a 6.67-inch **HD+ LCD** at 120Hz, a 50MP main camera, a 5,200mAh battery with 18W charging, and Android 16 with 2 OS updates and 4 years of security patches. It keeps a headphone jack and microSD slot. Compare it with our [best phones under ₹20,000](/best-phones-under-20000-india/) before you pay ₹22,000 to ₹24,000 for an HD+ screen.
+
 **Update, December 24:** Nothing has confirmed that the **Nothing Phone (4c)** launches in India on **December 28**. The date and a first design teaser (a white phone with two rear cameras in a pill-shaped module) came from the official Nothing India account on X, as reported by Beebom and Smartprix. Nothing has not shared the price, specs, launch time or the store yet. Co-founder Akis Evangelidis has hinted that it is aimed at buyers spending under ₹25,000, but that is a hint, not a price. Leaked specs (a Dimensity 6300 chip and an HD+ LCD screen) are not confirmed, so wait for the launch before deciding.
 
 **Update, December 17:** The **Vivo V80 FE** is now launched in India. It costs **₹52,999** for 8GB + 128GB and **₹59,999** for 8GB + 256GB, as reported by 91mobiles, Beebom and Gizbot. Pre-booking is open now on **Flipkart**, **Amazon** and Vivo's website, and in shops. 91mobiles and Beebom say the first sale is on **December 24** (Gizbot says December 23). Launch offers include a **10% instant discount** on selected bank cards, no-cost EMI for up to 18 months and one year of free extended warranty. It uses the Dimensity 7400 Turbo chip with a 7,000mAh battery and 90W charging. It has no telephoto camera. The regular Vivo V80 launched at ₹62,999, so check its current price too before you pre-book.
@@ -122,9 +130,9 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 | iQOO 16 and iQOO 16s | January 7, 2027 (announced by iQOO India CEO on December 8) | Confirmed; Amazon.in launch pages live | Not announced; 16s hinted under ₹75,000, iQOO 16 leaks say ₹1 lakh or more |
 | Vivo V80 FE | Launched December 17 (sale December 24) | Launched; pre-booking on Flipkart, Amazon and Vivo.com | ₹52,999 (8GB + 128GB) / ₹59,999 (8GB + 256GB) |
 | Xiaomi 18 Pro | January 7, 2027 (announced by Xiaomi India on December 10) | Confirmed; Amazon.in page live; launched globally on November 17 (from €1,399) | Not announced; estimates say ₹1 lakh or more |
-| Nothing Phone (4c) | December 28 (announced by Nothing India on X on December 24) | Confirmed; store not announced | Not announced; hinted for under-₹25,000 buyers |
+| Nothing Phone (4c) | Launched December 28 (sale January 8, 2027) | Launched; Flipkart (and some offline stores) | ₹23,999 (4GB + 128GB); ₹21,999 with bank offer |
 
-Apart from the Edge 70 Neo, the Vivo X500 series, the Signature 27 and the V80 FE, India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
+Apart from the Edge 70 Neo, the Vivo X500 series, the Signature 27, the V80 FE and the Phone (4c), India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
 
 ## Motorola Signature 27: launched December 9
 
