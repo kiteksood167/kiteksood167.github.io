@@ -3,15 +3,25 @@ title: "Upcoming Phones Launching in India in November 2026: What's Confirmed"
 seo_title: "Upcoming Phones in India, November 2026"
 description: "Phones expected in India in November 2026: Motorola Signature 27, Vivo X500 series, iQOO 16 and Xiaomi 18 Pro. What's confirmed and what's rumoured."
 date: 2026-10-31 17:58:00 +0530
-last_modified_at: 2026-12-28 18:50:00 +0530
-update_note: "Nothing Phone (4c) launched in India at ₹23,999 (4GB + 128GB); first sale on January 8 on Flipkart."
+last_modified_at: 2026-12-29 18:55:00 +0530
+update_note: "Redmi Note 17 Aura Edition confirmed for January 5; iQOO 16s price range given as ₹60,000 to ₹70,000."
 image: /assets/images/upcoming-phones-launching-india-november-2026.jpg
 image_alt: "Four flagship phones in black, gold, green and purple standing on a dark stage in front of a glowing calendar"
 image_credit: "Illustration, not the actual products"
 category: Launches
 also_in: [Phones]
-tags: [upcoming phones, nothing phone 4c, motorola signature 27, motorola edge 70 neo, vivo x500, iqoo 16, xiaomi 18 pro, flagship phones, launch]
+tags: [upcoming phones, redmi note 17 aura edition, nothing phone 4c, motorola signature 27, motorola edge 70 neo, vivo x500, iqoo 16, xiaomi 18 pro, flagship phones, launch]
 sources:
+  - name: "Beebom: Redmi Note 17 Aura Edition launch date in India confirmed for January 5"
+    url: "https://gadgets.beebom.com/news/redmi-note-17-aura-edition-5g-india-launch-date-confirmed"
+  - name: "91mobiles: Redmi Note 17 Aura Edition to launch in India on January 5, design revealed"
+    url: "https://www.91mobiles.com/hub/redmi-note-17-aura-edition-india-launch-january-5-design/"
+  - name: "The Tech Outlook: Redmi Note 17 5G Aura Edition launching in India on 5th January"
+    url: "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/redmi-note-17-5g-aura-edition-launching-in-india-on-5th-january/"
+  - name: "91mobiles: iQOO 16s price in India to be under Rs 70,000"
+    url: "https://www.91mobiles.com/hub/iqoo-16s-price-india-under-rs-70000-confirmed/"
+  - name: "Gizbot: iQOO 16s will be priced under Rs 70,000 in India"
+    url: "https://www.gizbot.com/mobile/news/iqoo-16s-will-be-priced-under-rs-70-000-in-india-heres-what-we-know-130367.html"
   - name: "Beebom: Nothing Phone 4c launched in India, key specs, price and availability"
     url: "https://gadgets.beebom.com/news/nothing-phone-4c-launched-in-india-key-specs-price-availability"
   - name: "Gizbot: Nothing Phone (4c) launched in India at Rs 23,999"
@@ -92,6 +102,8 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 
 <!--more-->
 
+**Update, December 29:** The **Redmi Note 17 Aura Edition 5G** launches in India on **January 5, 2027**. Redmi India announced the date on X on December 22, and teaser pages are live on **Amazon.in** and Xiaomi's India website, as reported by Beebom, 91mobiles and The Tech Outlook. So far Redmi has only shown the design: two colours with a vegan leather back, a curved screen and a square camera module with a gold ring. Specs, the launch time and the price are not official; the ₹35,000 to ₹42,000 figures you may see are leaks. Also, for the **iQOO 16s** (launching January 7), iQOO India CEO Nipun Marya told the media at a Delhi briefing that it will cost between **₹60,000 and ₹70,000**, per 91mobiles and Gizbot. The exact price and whether that includes offers come on launch day.
+
 **Update, December 28:** The **Nothing Phone (4c)** launched in India today in one version, **4GB + 128GB at ₹23,999**, in black, white and blue, as reported by Beebom, Gizbot and TelecomTalk. The first sale is on **January 8, 2027** (12 noon per TelecomTalk) on **Flipkart**; Gizbot also lists Croma, Reliance Digital and Vijay Sales. Gizbot reports a **₹2,000 bank card offer** that brings it to ₹21,999. Confirmed specs are modest for the price: a Dimensity 6300 chip, a 6.67-inch **HD+ LCD** at 120Hz, a 50MP main camera, a 5,200mAh battery with 18W charging, and Android 16 with 2 OS updates and 4 years of security patches. It keeps a headphone jack and microSD slot. Compare it with our [best phones under ₹20,000](/best-phones-under-20000-india/) before you pay ₹22,000 to ₹24,000 for an HD+ screen.
 
 **Update, December 24:** Nothing has confirmed that the **Nothing Phone (4c)** launches in India on **December 28**. The date and a first design teaser (a white phone with two rear cameras in a pill-shaped module) came from the official Nothing India account on X, as reported by Beebom and Smartprix. Nothing has not shared the price, specs, launch time or the store yet. Co-founder Akis Evangelidis has hinted that it is aimed at buyers spending under ₹25,000, but that is a hint, not a price. Leaked specs (a Dimensity 6300 chip and an HD+ LCD screen) are not confirmed, so wait for the launch before deciding.
@@ -127,9 +139,10 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 | Motorola Edge 70 Neo | Launched November 24 (sale December 1) | Launched; Flipkart, Motorola.in and stores | ₹34,999 effective (8GB + 128GB) with launch offers |
 | Motorola Signature 27 | Launched December 9 (sale December 16) | Launched; Flipkart and Motorola.in | ₹1,34,999 (12GB + 256GB) / ₹1,49,999 (16GB + 512GB) |
 | Vivo X500, X500 Pro, X500 Pro Max | Launched November 26 (sale December 3) | Launched; Vivo online store | ₹1,19,999 / ₹1,49,999 / ₹1,64,999 (12GB + 256GB) |
-| iQOO 16 and iQOO 16s | January 7, 2027 (announced by iQOO India CEO on December 8) | Confirmed; Amazon.in launch pages live | Not announced; 16s hinted under ₹75,000, iQOO 16 leaks say ₹1 lakh or more |
+| iQOO 16 and iQOO 16s | January 7, 2027 (announced by iQOO India CEO on December 8) | Confirmed; Amazon.in launch pages live | Not announced; iQOO CEO says 16s will be ₹60,000 to ₹70,000, iQOO 16 leaks say ₹1 lakh or more |
 | Vivo V80 FE | Launched December 17 (sale December 24) | Launched; pre-booking on Flipkart, Amazon and Vivo.com | ₹52,999 (8GB + 128GB) / ₹59,999 (8GB + 256GB) |
 | Xiaomi 18 Pro | January 7, 2027 (announced by Xiaomi India on December 10) | Confirmed; Amazon.in page live; launched globally on November 17 (from €1,399) | Not announced; estimates say ₹1 lakh or more |
+| Redmi Note 17 Aura Edition 5G | January 5, 2027 (announced by Redmi India on December 22) | Confirmed; Amazon.in and Xiaomi India teaser pages live | Not announced; leaks say ₹35,000 to ₹42,000 |
 | Nothing Phone (4c) | Launched December 28 (sale January 8, 2027) | Launched; Flipkart (and some offline stores) | ₹23,999 (4GB + 128GB); ₹21,999 with bank offer |
 
 Apart from the Edge 70 Neo, the Vivo X500 series, the Signature 27, the V80 FE and the Phone (4c), India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
@@ -171,7 +184,7 @@ These are the China specs; launch reports show the India models match, except th
 
 iQOO's India CEO Nipun Marya confirmed the **iQOO 16** for India at India Mobile Congress 2026 in October, with a "coming soon" teaser. On December 8 he announced the launch date on X: the iQOO 16 and the smaller **iQOO 16s** launch in India on **January 7, 2027**, and will be sold on Amazon.in.
 
-The iQOO 16 uses the Snapdragon 8 Elite Extreme Gen 6 chip, and the China model has a 2K AMOLED screen at up to 165Hz and a very large 8,400mAh battery, but iQOO hasn't confirmed every India spec yet. The iQOO 16s uses the Snapdragon 8s Gen 4, and Marya has hinted it will cost under ₹75,000. A tipster suggests the price could start above ₹1 lakh. For reference, the iQOO 15 launched in India at ₹85,999.
+The iQOO 16 uses the Snapdragon 8 Elite Extreme Gen 6 chip, and the China model has a 2K AMOLED screen at up to 165Hz and a very large 8,400mAh battery, but iQOO hasn't confirmed every India spec yet. The iQOO 16s uses the Snapdragon 8s Gen 4, and Marya first hinted it will cost under ₹75,000, then told the media in mid-December that it will be priced between ₹60,000 and ₹70,000. A tipster suggests the price could start above ₹1 lakh. For reference, the iQOO 15 launched in India at ₹85,999.
 
 <figure class="inline-figure">
   <img width="1200" height="675" src="/assets/images/man-choosing-flagship-phone-store-festive.jpg" alt="A man thinking while looking at a row of new flagship phones on display stands in a festive electronics store" loading="lazy">
