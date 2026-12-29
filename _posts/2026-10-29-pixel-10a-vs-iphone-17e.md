@@ -3,8 +3,8 @@ title: "Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes"
 seo_title: "Pixel 10a vs iPhone 17e: Which to Buy?"
 description: "Both phones now cost $699 with 256GB. We compare the Pixel 10a and iPhone 17e on screen, speed, cameras, battery and updates to help you choose."
 date: 2026-10-29 20:00:00 +0530
-last_modified_at: 2026-12-05 16:00:00 +0530
-update_note: "December: Pixel 10a still around $549 on sale; the Google Store deal ran until December 5."
+last_modified_at: 2026-12-29 09:30:00 +0530
+update_note: "Late December: Pixel 10a about $550 at Amazon ($50 off); iPhone 17e still $699 unlocked."
 category: Global
 also_in: [Phones]
 image: /assets/images/pixel-10a-vs-iphone-17e.jpg
@@ -17,10 +17,10 @@ sources:
     url: "https://www.tomsguide.com/phones/i-put-the-iphone-17e-vs-pixel-10a-through-a-7-round-face-off-heres-the-winner"
   - name: "9to5Google: Pixel 10a price hike"
     url: "https://9to5google.com/2026/10/02/google-pixel-10a-price-hike/"
-  - name: "Google Store: Black Friday deals (US)"
-    url: "https://store.google.com/us/magazine/black-friday-deals"
-  - name: "PhoneArena: Pixel 10a Black Friday deal at Amazon"
-    url: "https://www.phonearena.com/news/google-pixel-10a-black-friday-deal_id184854"
+  - name: "PhoneArena: Pixel 10a $50 off at Amazon (Dec 24, 2026)"
+    url: "https://www.phonearena.com/news/pixel-10a-christmas-sale_id185702"
+  - name: "MacPrices: Week's best iPhone deals, iPhone 17e $699 MSRP (Dec 16, 2026)"
+    url: "https://www.macprices.net/2026/12/16/weeks-best-iphone-deals-save-up-to-699-with-iphone-17e-at-0-mo-and-iphone-18-pro-max-at-999-99/"
   - name: "Android Central: iPhone 17e vs Google Pixel 10a"
     url: "https://www.androidcentral.com/phones/apple-iphone/iphone-17e-vs-google-pixel-10a"
 ---
@@ -33,7 +33,7 @@ The Google Pixel 10a and Apple iPhone 17e were the two best phones you could buy
 
 | | Pixel 10a | iPhone 17e |
 |---|---|---|
-| **US price (Oct 2026)** | $599 (128GB), $699 (256GB) | $699 (256GB) |
+| **US list price (Dec 2026)** | $599 (128GB), $699 (256GB) | $699 (256GB) |
 | **Display** | 6.3-inch OLED, up to 120Hz | 6.1-inch OLED, 60Hz |
 | **Chip** | Google Tensor G4 | Apple A19 |
 | **RAM** | 8GB | 8GB |
@@ -53,7 +53,7 @@ Both phones went up by $100 this autumn, as memory chip costs rose across the in
 
 If 128GB is enough for you, and it is for most people who keep photos in the cloud, the Pixel saves you $100.
 
-**Holiday deals (December 2026):** The Google Store's **$50 off the unlocked Pixel 10a** (128GB for $549) was extended to December 5, and Amazon has also listed it at around $549. Woot has sold it for $450 for a limited time. At $549, the Pixel is $150 below the iPhone 17e's $699 list price.
+**Prices at the end of December 2026:** The Google Store's holiday deal ended on December 5, but Amazon had the unlocked Pixel 10a **$50 off, at about $550**, on December 24, and PhoneArena warned the deal may end soon. The iPhone 17e is still **$699** unlocked; its big discounts are at carriers (for example $0 a month at Total Wireless with a qualifying plan in mid-December), which tie you to that carrier. At $550, the Pixel is about $150 cheaper.
 
 ## Display: Pixel wins clearly
 
@@ -91,7 +91,7 @@ The iPhone fights back with **MagSafe**. Magnetic chargers, wallets, car mounts 
 
 The Pixel runs clean Android with Google's AI features, such as Gemini and its photo editing tools, and Google promises **seven years** of updates. Apple doesn't publish an update promise for the 17e, but iPhones usually get around six years or more of iOS updates. Either phone should last most people well over five years.
 
-The bigger question is which system you already use. If you have a Mac, an Apple Watch or AirPods, the iPhone fits in far better. If you use Android or Windows, the Pixel is the easier choice.
+The bigger question is which system you already use. If you have a Mac, an Apple Watch or AirPods, the iPhone fits in far better (our [smartwatches for iPhone](/best-smartwatches-for-iphone/) and [AirPods Pro 3 vs AirPods 4](/airpods-pro-3-vs-airpods-4/) guides cover the add-ons). If you use Android or Windows, the Pixel is the easier choice.
 
 ## Which should you buy?
 
@@ -109,7 +109,7 @@ The bigger question is which system you already use. If you have a Mac, an Apple
 
 {% include buy.html name="Apple iPhone 17e" query="Apple iPhone 17e 256GB" store="us" note="A19 chip, MagSafe, 256GB as standard" %}
 
-The Pixel 10a is often $50 off, so it's worth checking for deals before you buy (here's [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday)). After two price hikes, though, we wouldn't expect either phone to drop back to its spring price.
+The Pixel 10a is often $50 off at Amazon, so check before paying $599 (here's [how to spot a real discount](/diwali-gadget-buying-tips/#black-friday)). After the autumn price hikes, we wouldn't expect either phone to drop back to its spring price.
 
 **Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Best Budget Phones Under $300 in 2026](/best-budget-phones-under-300/) · [How to Transfer Data from Android to iPhone](/how-to-transfer-data-from-android-to-iphone/)
 
