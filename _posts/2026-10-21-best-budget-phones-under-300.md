@@ -2,8 +2,8 @@
 title: "Best Budget Phones Under $300 in 2026"
 description: "Phone prices went up in 2026, but $300 still buys a good phone. Our picks from Samsung and Motorola, with current prices, specs and update support."
 date: 2026-10-21 08:49:00 +0530
-last_modified_at: 2026-12-13 08:55:00 +0530
-update_note: "Prices checked for December 2026: Galaxy A17 now around $180–200; Moto G Play $199.99 at Motorola."
+last_modified_at: 2026-12-30 09:30:00 +0530
+update_note: "Prices rechecked 30 Dec: Galaxy A17 $219.99 at Best Buy, Moto G $249.99 at Amazon, A27 back at $379.99."
 image: /assets/images/best-budget-phones-under-300.jpg
 image_alt: "Four budget smartphones in black, blue, silver and green standing in a row"
 category: Global
@@ -13,7 +13,11 @@ affiliate: true
 sources:
   - name: "Tom's Guide: Best phones under $300"
     url: "https://www.tomsguide.com/best-picks/best-cheap-phones-under-300-dollars"
-  - name: "Prices: Amazon US, Walmart, Newegg and brand store listings, December 2026"
+  - name: "Prices: Amazon US, Best Buy, Woot and brand store listings, late December 2026"
+  - name: "iDevice: Should you buy the Galaxy A17 5G now or wait? (price checked Dec 29, 2026)"
+    url: "https://idevice.com/should-i-buy/galaxy-a17"
+  - name: "iDevice: Motorola moto g (2026) price and specs (price checked Dec 29, 2026)"
+    url: "https://idevice.com/phones/motorola-moto-g-2026/roadmap"
   - name: "PhoneArena: Moto G Play (2026) is even cheaper with Motorola's latest deal"
     url: "https://www.phonearena.com/news/moto-g-play-2026-cheaper-at-motorola_id185501"
   - name: "PhoneArena: Galaxy A27 record-breaking $150 discount"
@@ -32,16 +36,16 @@ Buying a cheap phone got harder in 2026. Motorola raised the prices of its whole
 
 | Phone | Price (Dec 2026) | Screen | Battery | Updates | Best for |
 |---|---|---|---|---|---|
-| Samsung Galaxy A17 5G | around $180–220 (list $269.99) | 6.7" AMOLED, 90Hz | 5,000mAh, 25W | 6 OS upgrades, 6 years security | Most people |
-| Motorola Moto G (2026) | around $220–250 on sale (list $299) | 6.7" LCD, 120Hz | 5,200mAh, 30W | 2 OS upgrades, 3 years security | Battery life and extras |
-| Motorola Moto G Play (2026) | list $249.99, $199.99 at Motorola in Dec | 6.7" 720p LCD, 120Hz | 5,200mAh | Short | Lowest possible price |
-| Samsung Galaxy A27 5G | list $379.99, has dropped to $229.99 on sale | 6.7" AMOLED, 120Hz | 5,000mAh, 25W | 6 OS upgrades, 6 years security | Stretching for speed |
+| Samsung Galaxy A17 5G | around $210–220 (list $269.99) | 6.7" AMOLED, 90Hz | 5,000mAh, 25W | 6 OS upgrades, 6 years security | Most people |
+| Motorola Moto G (2026) | around $250 on sale (list $299.99) | 6.7" LCD, 120Hz | 5,200mAh, 30W | 2 OS upgrades, 3 years security | Battery life and extras |
+| Motorola Moto G Play (2026) | list $249.99, $180–200 on sale | 6.7" 720p LCD, 120Hz | 5,200mAh | Short | Lowest possible price |
+| Samsung Galaxy A27 5G | list $379.99, $229.99 at its lowest sale | 6.7" AMOLED, 120Hz | 5,000mAh, 25W | 6 OS upgrades, 6 years security | Stretching for speed |
 
-Prices are unlocked US prices seen at major retailers in December 2026. They move often, so check the current price before you buy.
+Prices are unlocked US prices seen at major retailers in late December 2026. They move often, so check the current price before you buy.
 
 ## 1. Samsung Galaxy A17 5G: the best pick for most people
 
-The Galaxy A17 5G is the easy recommendation at this budget. It went on sale in the US in January at $199.99, and Samsung has since raised its list price twice, to $269.99 in October. In December 2026 it sells for around $180 at Walmart and around $200 at Amazon, well below Samsung's list price. In the UK, it has a starting price of around £169.
+The Galaxy A17 5G is the easy recommendation at this budget. It went on sale in the US in January at $199.99, and Samsung has since raised its list price twice, to $269.99 in October. In late December 2026 it costs $219.99 at Best Buy, while Samsung's own store still asks $269.99; its lowest price so far was $209.99 around Black Friday. In the UK, it has a starting price of around £169.
 
 What you get is a 6.7-inch Super AMOLED screen at full HD+, which looks richer than the LCD panels on most phones in this price range, though its refresh rate is 90Hz rather than 120Hz. Inside is Samsung's Exynos 1330 chip with 4GB of RAM, 128GB or 256GB of storage, and a microSD slot for more. The 5,000mAh battery charges at up to 25W, and the phone has IP54 splash and dust resistance.
 
@@ -53,7 +57,7 @@ The trade-offs: 4GB of RAM means apps reload more often than on pricier phones, 
 
 ## 2. Motorola Moto G (2026): the best battery and extras
 
-The standard Moto G launched at $199 late last year, then Motorola raised its list price to $299 in April. Amazon has sold it for around $220 to $250 on recent deals, which makes it worth a look again; at the full $299 it is harder to recommend over the Galaxy A17.
+The standard Moto G launched at $199 late last year, then Motorola raised its list price to $299 in April. In late December 2026 Amazon sells it for $249.99, while Best Buy still lists it at $299.99. At $250 it is worth a look; at the full $299.99 it is harder to recommend over the Galaxy A17.
 
 It runs on a MediaTek Dimensity 6300 chip with 4GB of RAM and 128GB of storage plus microSD. The 6.7-inch LCD screen refreshes at 120Hz, so scrolling feels smooth, and the 5,200mAh battery is a standout: Tom's Guide rated it the best battery life among the cheap phones it reviewed. Charging tops out at 30W wired, with no wireless charging.
 
@@ -65,7 +69,7 @@ The catch is software support. Motorola promises only two Android upgrades and t
 
 ## 3. Motorola Moto G Play (2026): the cheapest that's still usable
 
-If your budget is closer to $150 to $200, the Moto G Play (2026) is the phone to watch. Its list price rose to $249.99 this year, but it regularly shows up on sale for less: Motorola's own store had it at $199.99 in December 2026, and Woot sold it for $160 in late October. Mint Mobile also sells it for $80, but only with a prepaid plan, so that is not an unlocked price.
+If your budget is closer to $150 to $200, the Moto G Play (2026) is the phone to watch. Its list price rose to $249.99 this year, but it regularly shows up on sale for less: Motorola's own store had it at $199.99 in mid-December 2026, and Woot sold new unlocked units for $160 to $180 in October and November. Mint Mobile also sells it for $80, but only with a prepaid plan, so that is not an unlocked price.
 
 It shares the Dimensity 6300 chip and 5,200mAh battery with the Moto G, and it also has a 6.7-inch 120Hz screen. The difference is in the details: the screen is only 720p, storage is a tight 64GB, and the rear has a single 32MP camera. It's a solid choice for calls, messaging, maps and streaming, especially as a first phone or a backup, but don't expect great photos.
 
@@ -80,7 +84,7 @@ It shares the Dimensity 6300 chip and 5,200mAh battery with the Moto G, and it a
 
 ## Worth stretching for: Samsung Galaxy A27 5G
 
-If you can go slightly over $300, the Galaxy A27 5G is the faster phone. It launched in the US in July and now carries a list price of $379.99 on Samsung's store. Samsung's US store runs short promotions on it, and in late November 2026 it dropped to $229.99, its lowest price so far, which put it under $300. The unlocked US model is hard to find at Amazon and Best Buy, so check Samsung's store first, and don't pay the full list price.
+If you can go slightly over $300, the Galaxy A27 5G is the faster phone. It launched in the US in July and now carries a list price of $379.99 on Samsung's store. Samsung's US store runs short promotions on it: in late November 2026 it dropped to $229.99, its lowest price so far, but by the end of December it was back at the full $379.99. Only buy it when a sale brings it under $300; the unlocked US model is hard to find at Amazon and Best Buy, so check Samsung's store first.
 
 The big upgrade is the Snapdragon 6 Gen 3 chip, which is noticeably quicker than the Exynos and MediaTek chips in the phones above. You also get a 6.7-inch Super AMOLED screen at 120Hz, 6GB of RAM, a 50MP main camera with optical image stabilization, and the same six years of Android and security updates as the A17. Water resistance is IP64, which handles splashes and rain but not a dunk in the pool.
 
@@ -88,7 +92,7 @@ The big upgrade is the Snapdragon 6 Gen 3 chip, which is noticeably quicker than
 
 ## Just outside the budget
 
-A few popular phones no longer fit under $300 at full price. The Moto G Power (2026), with its rugged IP68/IP69 build and 5,200mAh battery, now lists at $399.99 after Motorola's price increase, so it's only worth buying on a deep sale. Google raised the Pixel 10a's price to $599 in October, and stock of last year's Pixel 9a is running low at some sellers.
+A few popular phones no longer fit under $300 at full price. The Moto G Power (2026), with its rugged IP68/IP69 build and 5,200mAh battery, now lists at $399.99 after Motorola's price increase, so it's only worth buying on a deep sale. Google raised the Pixel 10a's price to $599 in October, and stock of last year's Pixel 9a is running low at some sellers. If you can spend more and want a phone for five years, see our [phones under $500 that last](/best-phones-under-500-that-last/).
 
 ## How to choose
 
@@ -118,8 +122,8 @@ While taking a cheap phone, I first see the processor and battery. Phone has to 
 
 If someone has to take a phone in less budget, I will tell that first see your need. Don't take only by seeing the camera or look of the phone. Battery, processor and how smooth the phone runs, this also should be seen. If good phone is getting in less price then there is no need to take costly one.
 
-**Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/)
+**Related reading:** [Unlocked vs Carrier Phones: Which Should You Buy in 2026?](/unlocked-vs-carrier-phones/) · [Pixel 10a vs iPhone 17e: Which to Buy After the Price Hikes](/pixel-10a-vs-iphone-17e/) · [Best Phones Under $500 That Will Last 5 Years (2026)](/best-phones-under-500-that-last/)
 
 ## The bottom line
 
-For most people, the **Samsung Galaxy A17 5G** at around $180 to $220 is the best phone under $300 right now, thanks to its AMOLED screen and six years of updates. Choose the **Moto G (2026)** on sale at around $220 to $250 if battery life and a headphone jack matter more than long-term support, and watch for **Moto G Play (2026)** deals if you want to spend under $200. If you can stretch a little, the **Galaxy A27 5G** on sale is the fastest of the group.
+For most people, the **Samsung Galaxy A17 5G** at around $210 to $220 is the best phone under $300 right now, thanks to its AMOLED screen and six years of updates. Choose the **Moto G (2026)** on sale at around $250 if battery life and a headphone jack matter more than long-term support, and watch for **Moto G Play (2026)** deals if you want to spend under $200. If you can stretch a little, the **Galaxy A27 5G** on sale is the fastest of the group.
