@@ -3,15 +3,21 @@ title: "Upcoming Phones Launching in India in November 2026: What's Confirmed"
 seo_title: "Upcoming Phones in India, November 2026"
 description: "Phones expected in India in November 2026: Motorola Signature 27, Vivo X500 series, iQOO 16 and Xiaomi 18 Pro. What's confirmed and what's rumoured."
 date: 2026-10-31 17:58:00 +0530
-last_modified_at: 2026-12-29 18:55:00 +0530
-update_note: "Redmi Note 17 Aura Edition confirmed for January 5; iQOO 16s price range given as ₹60,000 to ₹70,000."
+last_modified_at: 2026-12-31 19:05:00 +0530
+update_note: "OPPO Reno 17 and Reno 17c confirmed for India on January 7, with a 50MP 3.5x telephoto camera."
 image: /assets/images/upcoming-phones-launching-india-november-2026.jpg
 image_alt: "Four flagship phones in black, gold, green and purple standing on a dark stage in front of a glowing calendar"
 image_credit: "Illustration, not the actual products"
 category: Launches
 also_in: [Phones]
-tags: [upcoming phones, redmi note 17 aura edition, nothing phone 4c, motorola signature 27, motorola edge 70 neo, vivo x500, iqoo 16, xiaomi 18 pro, flagship phones, launch]
+tags: [upcoming phones, oppo reno 17, redmi note 17 aura edition, nothing phone 4c, motorola signature 27, motorola edge 70 neo, vivo x500, iqoo 16, xiaomi 18 pro, flagship phones, launch]
 sources:
+  - name: "91mobiles: OPPO Reno 17, Reno 17c to launch in India on January 7"
+    url: "https://www.91mobiles.com/hub/oppo-reno-17-reno-17c-launch-india-january-7/"
+  - name: "TelecomTalk: OPPO Reno 17, Reno 17c India launch date confirmed"
+    url: "https://telecomtalk.info/oppo-reno-17-reno-17c-india-launch/1015782/"
+  - name: "The Tech Outlook: OPPO Reno17 series India launch confirmed for January 7"
+    url: "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/oppo-reno17-series-india-launch-officially-confirmed-for-january-7th-2027-50mp-3-5x-telephoto-camera-4k-60fps-hdr-video-recording-and-more-teased/"
   - name: "Beebom: Redmi Note 17 Aura Edition launch date in India confirmed for January 5"
     url: "https://gadgets.beebom.com/news/redmi-note-17-aura-edition-5g-india-launch-date-confirmed"
   - name: "91mobiles: Redmi Note 17 Aura Edition to launch in India on January 5, design revealed"
@@ -102,6 +108,8 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 
 <!--more-->
 
+**Update, December 31:** The **OPPO Reno 17** and **Reno 17c** launch in India on **January 7, 2027**, the same day as the iQOO 16 and Xiaomi 18 Pro. The date is now on OPPO India's website and the launch pages on **Amazon.in** and **Flipkart**, as reported by 91mobiles, TelecomTalk and The Tech Outlook, and a ₹10 pre-reservation pass is open on those stores. OPPO's teasers confirm a 50MP quad-camera setup with a **50MP 3.5x telephoto**, 4K 60fps HDR video, ColorOS 17 and an IP69K rating. It hasn't said which of these the cheaper Reno 17c gets. Prices are not announced; the ₹57,000 to ₹80,000 figures you may see are leaks. OPPO will share them on launch day.
+
 **Update, December 29:** The **Redmi Note 17 Aura Edition 5G** launches in India on **January 5, 2027**. Redmi India announced the date on X on December 22, and teaser pages are live on **Amazon.in** and Xiaomi's India website, as reported by Beebom, 91mobiles and The Tech Outlook. So far Redmi has only shown the design: two colours with a vegan leather back, a curved screen and a square camera module with a gold ring. Specs, the launch time and the price are not official; the ₹35,000 to ₹42,000 figures you may see are leaks. Also, for the **iQOO 16s** (launching January 7), iQOO India CEO Nipun Marya told the media at a Delhi briefing that it will cost between **₹60,000 and ₹70,000**, per 91mobiles and Gizbot. The exact price and whether that includes offers come on launch day.
 
 **Update, December 28:** The **Nothing Phone (4c)** launched in India today in one version, **4GB + 128GB at ₹23,999**, in black, white and blue, as reported by Beebom, Gizbot and TelecomTalk. The first sale is on **January 8, 2027** (12 noon per TelecomTalk) on **Flipkart**; Gizbot also lists Croma, Reliance Digital and Vijay Sales. Gizbot reports a **₹2,000 bank card offer** that brings it to ₹21,999. Confirmed specs are modest for the price: a Dimensity 6300 chip, a 6.67-inch **HD+ LCD** at 120Hz, a 50MP main camera, a 5,200mAh battery with 18W charging, and Android 16 with 2 OS updates and 4 years of security patches. It keeps a headphone jack and microSD slot. Compare it with our [best phones under ₹20,000](/best-phones-under-20000-india/) before you pay ₹22,000 to ₹24,000 for an HD+ screen.
@@ -144,6 +152,7 @@ November looks like a flagship month in India. Motorola's Signature 27 was expec
 | Xiaomi 18 Pro | January 7, 2027 (announced by Xiaomi India on December 10) | Confirmed; Amazon.in page live; launched globally on November 17 (from €1,399) | Not announced; estimates say ₹1 lakh or more |
 | Redmi Note 17 Aura Edition 5G | January 5, 2027 (announced by Redmi India on December 22) | Confirmed; Amazon.in and Xiaomi India teaser pages live | Not announced; leaks say ₹35,000 to ₹42,000 |
 | Nothing Phone (4c) | Launched December 28 (sale January 8, 2027) | Launched; Flipkart (and some offline stores) | ₹23,999 (4GB + 128GB); ₹21,999 with bank offer |
+| OPPO Reno 17 and Reno 17c | January 7, 2027 (date on OPPO India site, Amazon.in and Flipkart) | Confirmed; ₹10 pre-reservation on Amazon.in and Flipkart | Not announced; leaks say ₹57,000 to ₹80,000 |
 
 Apart from the Edge 70 Neo, the Vivo X500 series, the Signature 27, the V80 FE and the Phone (4c), India prices are still unannounced, so treat any "India price" you see before launch day as an estimate.
 
