@@ -14,8 +14,8 @@
 #  post  = optional link to one of our own articles about the phone.
 # ------------------------------------------------------------
 
-updated: "December 2026"
-last_updated: 2026-12-26
+updated: "January 2027"
+last_updated: 2027-01-01
 
 phones:
   # ---------- Under ₹15,000 ----------
@@ -88,7 +88,7 @@ phones:
   - name: Poco C81
     brand: Poco
     os: android
-    price: 13999
+    price: 13499
     chip: Unisoc T7250
     screen: 6.9" LCD, 120Hz
     size: 6.9
@@ -133,27 +133,10 @@ phones:
     updates: 1
     fiveg: false
     query: Realme P4s Lite
-  - name: POCO M7 Pro 5G
-    brand: Poco
-    os: android
-    price: 14999
-    chip: MediaTek Dimensity 7025 Ultra
-    screen: 6.67" FHD+ AMOLED, 120Hz
-    size: 6.67
-    mah: 5110
-    charge: 45W
-    cam: 50MP main with OIS
-    gaming: 2
-    camera: 3
-    display: 3
-    updates: 2
-    fiveg: true
-    query: POCO M7 Pro 5G 6GB 128GB
-    post: /best-phones-under-15000-india/
   - name: Infinix Note 50x 5G+
     brand: Infinix
     os: android
-    price: 13499
+    price: 14999
     chip: MediaTek Dimensity 7300 Ultimate
     screen: 6.67" HD+ LCD, 120Hz
     size: 6.67
@@ -167,27 +150,10 @@ phones:
     fiveg: true
     query: Infinix Note 50x 5G
     post: /best-phones-under-15000-india/
-  - name: Samsung Galaxy F16 5G
-    brand: Samsung
-    os: android
-    price: 12499
-    chip: MediaTek Dimensity 6300
-    screen: 6.7" FHD+ AMOLED, 90Hz
-    size: 6.7
-    mah: 5000
-    charge: 25W
-    cam: 50MP triple
-    gaming: 2
-    camera: 2
-    display: 3
-    updates: 4
-    fiveg: true
-    query: Samsung Galaxy F16 5G
-    post: /best-phones-under-15000-india/
   - name: Moto G37
     brand: Motorola
     os: android
-    price: 14877
+    price: 14859
     chip: MediaTek Dimensity 6400
     screen: 6.7" HD+ LCD, 120Hz
     size: 6.7
@@ -255,7 +221,7 @@ phones:
   - name: Poco M8x 5G
     brand: Poco
     os: android
-    price: 18309
+    price: 18299
     chip: Snapdragon 4 Gen 5
     screen: 6.9" LCD, 120Hz
     size: 6.9
@@ -268,26 +234,10 @@ phones:
     updates: 2
     fiveg: true
     query: Poco M8x 5G
-  - name: Vivo T5 Lite 5G
-    brand: Vivo
-    os: android
-    price: 17999
-    chip: MediaTek Dimensity 6300
-    screen: 6.74" LCD, 120Hz
-    size: 6.74
-    mah: 6500
-    charge: 44W
-    cam: 50MP main
-    gaming: 2
-    camera: 2
-    display: 2
-    updates: 2
-    fiveg: true
-    query: Vivo T5 Lite 5G
   - name: Oppo K14x 5G
     brand: Oppo
     os: android
-    price: 16799
+    price: 16499
     chip: MediaTek Dimensity 6300
     screen: 6.75" LCD, 120Hz
     size: 6.75
@@ -303,7 +253,7 @@ phones:
   - name: Realme Narzo 100x 5G
     brand: Realme
     os: android
-    price: 19999
+    price: 19759
     chip: MediaTek Dimensity 6300
     screen: 6.8" LCD, 144Hz
     size: 6.8
@@ -318,6 +268,22 @@ phones:
     query: Realme Narzo 100x 5G
 
   # ---------- ₹20,000 – ₹30,000 ----------
+  - name: Vivo T5 Lite 5G
+    brand: Vivo
+    os: android
+    price: 20084
+    chip: MediaTek Dimensity 6300
+    screen: 6.74" LCD, 120Hz
+    size: 6.74
+    mah: 6500
+    charge: 44W
+    cam: 50MP main
+    gaming: 2
+    camera: 2
+    display: 2
+    updates: 2
+    fiveg: true
+    query: Vivo T5 Lite 5G
   - name: Poco X8
     brand: Poco
     os: android
@@ -334,26 +300,10 @@ phones:
     updates: 3
     fiveg: true
     query: Poco X8 5G
-  - name: Samsung Galaxy M47
-    brand: Samsung
-    os: android
-    price: 27037
-    chip: Snapdragon 6 Gen 3
-    screen: 6.65" FHD+ AMOLED, 120Hz
-    size: 6.65
-    mah: 6000
-    charge: 45W
-    cam: 50MP main
-    gaming: 3
-    camera: 3
-    display: 3
-    updates: 5
-    fiveg: true
-    query: Samsung Galaxy M47
   - name: Realme Narzo Power 5G
     brand: Realme
     os: android
-    price: 30427
+    price: 29945
     chip: MediaTek Dimensity 7400 Ultra
     screen: 6.8" 1.5K AMOLED, 144Hz
     size: 6.8
@@ -384,12 +334,60 @@ phones:
     updates: 3
     fiveg: true
     query: Nothing Phone 4b
+  - name: Samsung Galaxy F70 Pro 5G
+    brand: Samsung
+    os: android
+    price: 26080
+    chip: Snapdragon 6 Gen 3
+    screen: 6.7" FHD+ Super AMOLED, 120Hz
+    size: 6.7
+    mah: 6000
+    charge: 45W
+    cam: 50MP main with OIS
+    gaming: 3
+    camera: 3
+    display: 3
+    updates: 5
+    fiveg: true
+    query: Samsung Galaxy F70 Pro 5G
+  - name: Redmi Note 15 5G
+    brand: Xiaomi
+    os: android
+    price: 28999
+    chip: Snapdragon 6 Gen 3
+    screen: 6.77" FHD+ curved AMOLED, 120Hz
+    size: 6.77
+    mah: 5520
+    charge: 45W
+    cam: 108MP main with OIS
+    gaming: 3
+    camera: 3
+    display: 3
+    updates: 4
+    fiveg: true
+    query: Redmi Note 15 5G
 
   # ---------- ₹30,000 – ₹45,000 ----------
+  - name: Samsung Galaxy M47
+    brand: Samsung
+    os: android
+    price: 30990
+    chip: Snapdragon 6 Gen 3
+    screen: 6.65" FHD+ AMOLED, 120Hz
+    size: 6.65
+    mah: 6000
+    charge: 45W
+    cam: 50MP main
+    gaming: 3
+    camera: 3
+    display: 3
+    updates: 5
+    fiveg: true
+    query: Samsung Galaxy M47
   - name: Motorola Edge 70 Fusion
     brand: Motorola
     os: android
-    price: 31199
+    price: 30989
     chip: Snapdragon 7s Gen 4
     screen: 6.8" AMOLED, 144Hz
     size: 6.8
@@ -406,7 +404,7 @@ phones:
   - name: Realme P4s 5G
     brand: Realme
     os: android
-    price: 32350
+    price: 32100
     chip: MediaTek Dimensity 7400 Ultra
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -438,7 +436,7 @@ phones:
   - name: Nothing Phone (4a)
     brand: Nothing
     os: android
-    price: 36998
+    price: 37397
     chip: Snapdragon 7s Gen 4
     screen: 6.78" AMOLED, 120Hz
     size: 6.78
@@ -470,7 +468,7 @@ phones:
   - name: Motorola Edge 70 Pro
     brand: Motorola
     os: android
-    price: 40449
+    price: 41890
     chip: MediaTek Dimensity 8500 Extreme
     screen: 6.8" 1.5K AMOLED, 144Hz
     size: 6.8
@@ -487,7 +485,7 @@ phones:
   - name: Motorola Edge 70 Neo
     brand: Motorola
     os: android
-    price: 38190
+    price: 36340
     chip: Snapdragon 7s Gen 3
     screen: 6.78" 1.5K AMOLED, 144Hz
     size: 6.78
@@ -521,7 +519,7 @@ phones:
   - name: OnePlus Nord 6
     brand: OnePlus
     os: android
-    price: 46999
+    price: 48999
     chip: Snapdragon 8s Gen 4
     screen: 6.78" AMOLED, 165Hz
     size: 6.78
@@ -537,7 +535,7 @@ phones:
   - name: Poco X8 Pro Max
     brand: Poco
     os: android
-    price: 50890
+    price: 48799
     chip: MediaTek Dimensity 9500s
     screen: 6.83" AMOLED, 120Hz
     size: 6.83
@@ -554,7 +552,7 @@ phones:
   - name: Google Pixel 10a
     brand: Google
     os: android
-    price: 51999
+    price: 52500
     chip: Google Tensor G4
     screen: 6.3" pOLED, 120Hz
     size: 6.3
@@ -588,7 +586,7 @@ phones:
   - name: Motorola Edge 70 Max
     brand: Motorola
     os: android
-    price: 57499
+    price: 59999
     chip: Snapdragon 8 Gen 5
     screen: 6.8" QHD+ AMOLED, 144Hz
     size: 6.8
@@ -636,7 +634,7 @@ phones:
   - name: OnePlus 15R
     brand: OnePlus
     os: android
-    price: 64999
+    price: 64899
     chip: Snapdragon 8 Gen 5
     screen: 6.83" 1.5K AMOLED, 165Hz
     size: 6.83
@@ -670,7 +668,7 @@ phones:
   - name: Samsung Galaxy S26 FE
     brand: Samsung
     os: android
-    price: 66847
+    price: 71933
     chip: Samsung Exynos 2500
     screen: 6.7" AMOLED, 120Hz
     size: 6.7
@@ -705,7 +703,7 @@ phones:
   - name: Google Pixel 11
     brand: Google
     os: android
-    price: 78399
+    price: 78800
     chip: Google Tensor G6
     screen: 6.3" OLED, 120Hz
     size: 6.3
@@ -845,24 +843,6 @@ phones:
     fiveg: true
     note: The most complete Android phone, with S Pen
     query: Samsung Galaxy S26 Ultra
-  - name: Vivo X300 Ultra
-    brand: Vivo
-    os: android
-    price: 159999
-    chip: Snapdragon 8 Elite Gen 5
-    screen: 6.82" LTPO AMOLED, 144Hz
-    size: 6.82
-    mah: 6600
-    battery_score: 4
-    charge: 90W
-    cam: 50MP main + 200MP periscope
-    gaming: 5
-    camera: 5
-    display: 5
-    updates: 4
-    fiveg: true
-    note: Camera-first flagship with natural colours
-    query: Vivo X300 Ultra
   - name: Apple iPhone 18 Pro
     brand: Apple
     os: ios
@@ -953,3 +933,21 @@ phones:
     note: Apple's first foldable; eSIM only
     query: Apple iPhone Duo
     post: /apple-iphone-duo-launched-india-price-specs-sale-date/
+  - name: Motorola Signature 27
+    brand: Motorola
+    os: android
+    price: 134999
+    chip: Snapdragon 8 Elite Extreme Gen 6
+    screen: 6.78" 1.5K tandem OLED, 120Hz
+    size: 6.78
+    mah: 7000
+    battery_score: 5
+    charge: 90W wired, 50W wireless
+    cam: 50MP main with OIS + 200MP periscope
+    gaming: 5
+    camera: 5
+    display: 5
+    updates: 5
+    fiveg: true
+    query: Motorola Signature 27
+    post: /motorola-signature-27-launch-us-price-specs/
