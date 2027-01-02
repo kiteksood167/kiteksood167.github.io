@@ -19,23 +19,22 @@ sources:
     url: "https://www.notebookcheck.net/Anker-s-compact-GaN-charger-with-smart-display-drops-to-lowest-ever-price-on-Amazon.1488000.0.html"
   - name: "Android Authority: UGREEN Nexode Air 65W charger 40% off (Dec 1, 2026)"
     url: "https://www.androidauthority.com/ugreen-nexode-air-65w-deal-3741772/"
+  - name: "Android Authority: Anker 100W Max charger 34% off at $45.99 (Dec 21, 2026)"
+    url: "https://androidauthority.com/anker-100w-max-charger-deal-3748756/"
   - name: "Prices: Amazon.com listings and deal posts, November-December 2026"
+date: 2027-01-02 18:30:00 +0530
+image: /assets/images/best-usb-c-laptop-charger.jpg
+image_alt: "An Apple 30W USB-C charger next to a much smaller Anker GaN charger"
+image_credit: 'Photo: <a href="https://commons.wikimedia.org/wiki/File:Silicon_vs_GaN_30W_USB-C_chargers.jpg" rel="nofollow noopener">4300streetcar / Wikimedia Commons</a>, CC BY 4.0'
+
 ---
-<!-- OWNER QUESTIONS:
-1. Which charger do you use for your laptop every day, and which one for your OnePlus 9RT? Is it the charger that came in the box or one you bought later?
-2. Do you carry one charger for both laptop and phone when you go out? If yes, which one, and does it charge both properly at the same time?
-3. How many watts do you really need for your work laptop? Have you ever used a smaller charger (like a 30W or phone charger) on it, and what happened?
-4. Has a cheap charger or cable ever failed, got very hot, or charged very slowly for you? What was it and what did you learn?
-5. Do you use a USB-C hub with pass-through charging on your desk? Did it change which charger you needed?
-6. If a friend asked you for one charger at $30, at $50 and at $80, what would you tell them and why?
-7. What do you care about most in a charger: size, number of ports, brand, price, or a display showing the watts?
-8. What is one mistake you see people make when they buy a laptop charger?
--->
 The charger that came with your laptop is often not the one you want on your desk or in your bag. A new MacBook Neo ships with a slow 20W brick, MacBooks in the UK and EU ship with no charger at all, and many people want one small charger that handles the laptop and the phone together. The good news is that a $25–$50 GaN charger from Anker or Ugreen now does that job well, as long as you buy the right wattage.
 
 <!--more-->
 
 This guide covers how many watts your laptop really needs, what the fine print about "shared" power means, and which chargers are worth buying right now at US prices.
+
+*A quick note: we haven't tested these chargers ourselves. The picks are based on specs, current Amazon.com prices and published reviews. My own experience with laptop and phone chargers is in the Our take section below.*
 
 ## How many watts does your laptop need?
 
@@ -84,7 +83,7 @@ If you want one charger for the laptop and phone in your bag, a 65W three-port m
 
 A 100W charger is the one to get if you have a MacBook Pro 14", or if you want full-speed laptop and phone charging at the same time.
 
-{% include buy.html name="Anker 100W 3-Port GaN Charger with Smart Display" query="Anker 100W 3 port GaN charger smart display" store="us" note="Shows watts per port on a small screen; $46 on sale in December (list $69.99)" %}
+{% include buy.html name="Anker 100W 3-Port GaN Charger with Smart Display" query="Anker 100W 3 port GaN charger smart display" store="us" note="Shows watts per port on a small screen; around $46 on sale in late December (list $69.99)" %}
 
 {% include buy.html name="UGREEN Nexode 100W 4-Port USB-C Charger" query="UGREEN Nexode 100W 4 port GaN charger" store="us" note="3x USB-C + 1x USB-A; around $43 on sale, $54.99 list" %}
 
@@ -104,7 +103,39 @@ If you want Apple's own brick, the 35W Dual USB-C Port Compact Power Adapter ($5
 
 ## Our take
 
-<!-- Owner's answers go here after he approves them. -->
+Here's what I actually use and what I'd tell a friend.
+
+**Which charger do you use for your laptop and your phone?**
+
+I use the original Apple charger that came with my MacBook Pro M1. For my OnePlus 9RT, I use the original charger from the box. The phone charges quite fast, it gets to full in about 30 minutes.
+
+**Do you carry one charger for both laptop and phone when you go out?**
+
+Usually I use separate chargers for both. If I take the laptop and the phone with me, I carry both chargers too. So far I haven't needed one charger for both.
+
+**How many watts does your laptop need? Have you ever used a smaller charger?**
+
+I only use the original charger with my MacBook. I have never used a small phone charger on it for regular use. It's better to use a charger that matches what your laptop needs, so charging doesn't get slow.
+
+**Has a cheap charger or cable ever failed or got hot for you?**
+
+No major problem so far. I mostly use original chargers. In my opinion, you should avoid the very cheap options when it comes to chargers and cables.
+
+**Do you use a USB-C hub with pass-through charging on your desk?**
+
+Yes, I use a USB-C hub with my MacBook. It makes it easy to connect an external monitor and other devices. For charging, I still use the MacBook's original charger.
+
+**If a friend asked you for a charger at $30, $50 and $80, what would you tell them?**
+
+First I would check how many watts their laptop or phone needs. At $30 you can get a basic charger from a good brand. At $50 you can get one with multiple ports, and at $80 I would look at better quality and higher wattage. Don't buy a charger just by looking at the price.
+
+**What matters most to you in a charger?**
+
+For me, the most important things are quality, brand and wattage. A charger should be safe and should charge the device at the proper speed. If it's small, it's also more convenient for travel.
+
+**What is one mistake people make when they buy a laptop charger?**
+
+Many people buy a charger just by looking at the price and the watts. They don't check if it's compatible with their laptop. Before buying, always check the wattage, compatibility and brand.
 
 **Related reading:** [USB-C Hub for Your Laptop: What to Buy and What to Skip (2026)](/usb-c-hub-for-laptop-what-to-buy/) · [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/) · [Best Monitor for Coding and Working From Home (2026)](/best-monitor-for-coding-work-from-home/)
 

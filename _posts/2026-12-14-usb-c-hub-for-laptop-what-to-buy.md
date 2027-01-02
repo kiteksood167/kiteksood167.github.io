@@ -118,7 +118,7 @@ First I check which ports the hub has and whether it is compatible with my lapto
 
 I would tell them to buy a basic USB-C hub from a good brand instead of a very cheap one. First check that it has HDMI, USB and charging support. Don't buy a hub just by looking at how many ports it has.
 
-**Related reading:** [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/) · [Best Wireless Mouse for Work and Coding (2026)](/best-wireless-mouse-for-work/) · [Best Monitor for Coding and Working From Home](/best-monitor-for-coding-work-from-home/)
+**Related reading:** [MacBook Neo vs MacBook Air M5: Which Should You Buy in 2026?](/macbook-neo-vs-macbook-air-m5/) · [Best Wireless Mouse for Work and Coding (2026)](/best-wireless-mouse-for-work/) · [Best Monitor for Coding and Working From Home](/best-monitor-for-coding-work-from-home/) · [Best USB-C Laptop Chargers for MacBook and Windows Laptops (2027)](/best-usb-c-laptop-charger/)
 
 ## The bottom line
 
